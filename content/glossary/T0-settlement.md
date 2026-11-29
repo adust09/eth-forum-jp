@@ -5,7 +5,7 @@ aliases:
   - Instant settlement
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **T+0決済（即時決済）**

@@ -4,7 +4,7 @@ aliases:
   - 追記専用
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **追記専用**

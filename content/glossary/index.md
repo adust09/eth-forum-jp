@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -482,6 +482,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/cross-resource-pricing-constraints|cross-resource pricing constraints]] — リソース間価格制約
 - [[glossary/cross-shard-messaging|cross-shard messaging]] — クロスシャードメッセージング
 - [[glossary/Cryptanalytically-Relevant-Quantum-Computer|Cryptanalytically Relevant Quantum Computer]] — 暗号解読関連量子コンピュータ (CRQC)
+- [[glossary/Crypto-Profile|Crypto Profile]] — 暗号プロファイル
 - [[glossary/Cryptographic-Amnesia|Cryptographic Amnesia]] — 暗号学的健忘
 - [[glossary/Cryptographic-Isolation|Cryptographic Isolation]] — 暗号的隔離
 - [[glossary/Cumulative-EIP-712-vouchers|Cumulative EIP-712 vouchers]] — 累積型EIP-712バウチャー
@@ -571,6 +572,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Disclosure-Record|Disclosure Record]] — 開示記録
 - [[glossary/Disclosure-Stream|Disclosure Stream]] — 開示ストリーム
 - [[glossary/Disclosure-Subject|Disclosure Subject]] — 開示対象
+- [[glossary/Disclosure-View|Disclosure View]] — 開示ビュー
 - [[glossary/discrete-logarithm|discrete logarithm]] — 離散対数
 - [[glossary/discv5|discv5]] — discv5 (ディスカバリーv5)
 - [[glossary/Dislocation-value|Dislocation value]] — ディスロケーション・バリュー（乖離価値）
@@ -809,6 +811,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Fee-setting-rule|Fee-setting rule]] — 手数料設定ルール
 - [[glossary/Feedback-network|Feedback network]] — フィードバックネットワーク
 - [[glossary/FHE-Computation-Verification|FHE Computation Verification]] — FHE計算検証 (Fully Homomorphic Encryption 計算検証)
+- [[glossary/FHE-Interaction-Framework|FHE Interaction Framework]] — FHEインタラクションフレームワーク (FHE-IF)
 - [[glossary/FHEVM|FHEVM]] — FHEVM (Fully Homomorphic Encryption Virtual Machine)
 - [[glossary/fill|fill]] — 約定
 - [[glossary/Final|Final]] — ファイナル (EIP/ERC)
@@ -1037,6 +1040,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Keccak-GKR|Keccak GKR]] — Keccak GKR
 - [[glossary/keccak256-hash|keccak256 hash]] — Keccak-256ハッシュ
 - [[glossary/key-encapsulation-mechanism|key encapsulation mechanism]] — 鍵カプセル化メカニズム (KEM)
+- [[glossary/Key-Epoch|Key Epoch]] — 鍵エポック
 - [[glossary/Key-Publisher|Key Publisher]] — 鍵発行者
 - [[glossary/Key-Publisher-Priority-List|Key Publisher Priority List]] — 鍵発行者優先リスト
 - [[glossary/Key-Release-Optionality|Key Release Optionality]] — 鍵リリースオプション性
@@ -1543,6 +1547,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Proposer-Boost|Proposer Boost]] — プロポーザーブースト
 - [[glossary/Proprietary-AMM|Proprietary AMM]] — プロプライエタリAMM (PropAMM)
 - [[glossary/Protected-Accounts|Protected Accounts]] — プロテクトアカウント
+- [[glossary/Protected-Object|Protected Object]] — 保護されたオブジェクト
 - [[glossary/protected-peer-pools|protected peer pools]] — 保護されたピアプール
 - [[glossary/Protocol-Interaction-Manifest|Protocol Interaction Manifest]] — プロトコルインタラクションマニフェスト (PIM)
 - [[glossary/Protocol-Maturity|Protocol Maturity]] — プロトコル成熟度

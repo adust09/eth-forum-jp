@@ -5,7 +5,7 @@ aliases:
   - sealed-bid format
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **封印入札オークション**

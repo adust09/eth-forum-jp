@@ -5,7 +5,7 @@ aliases:
   - CRQC
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **暗号解読関連量子コンピュータ (CRQC)**
