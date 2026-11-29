@@ -4,7 +4,7 @@ aliases:
   - 修正履歴 (Correction Provenance)
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **修正履歴 (Correction Provenance)**

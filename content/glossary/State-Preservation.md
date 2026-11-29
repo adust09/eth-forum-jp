@@ -4,7 +4,7 @@ aliases:
   - 状態保存 (State Preservation)
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **状態保存 (State Preservation)**

@@ -4,7 +4,7 @@ aliases:
   - 抑止入札
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **抑止入札**

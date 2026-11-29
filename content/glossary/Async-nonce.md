@@ -5,7 +5,7 @@ aliases:
   - Asynchronous nonce
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **非同期Nonce (Async nonce)**

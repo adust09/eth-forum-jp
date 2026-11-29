@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -20349,3 +20349,49 @@ description: |
 - auto_source_url: https://ethereum-magicians.org/t/erc-8519-post-quantum-validator-and-builder-keystore/30525
 - desc: |
   Ethereumのバリデータとビルダーがポスト量子暗号鍵を安全に管理するためのキーストアの仕様。将来の量子コンピュータによる攻撃から鍵を保護することを目的としている。
+
+## FHE Interaction Framework
+- ja: FHEインタラクションフレームワーク (FHE-IF)
+- aliases: [FHE-IF]
+- related: [Fully Homomorphic Encryption]
+- auto_added: 2026-11-29
+- auto_source_topic_id: 30542
+- auto_source_url: https://ethereum-magicians.org/t/erc-8525-fhe-interaction-framework-fhe-if/30542
+- desc: |
+  複数の関係者が完全に準同型暗号化された（FHE）オブジェクト上で計算を行い、誰も途中で復号せずに情報を特定のオーディエンスにリリースするためのフレームワーク。オブジェクトの識別、結合、認証、記録、拒否の方法を定義します。
+
+## Protected Object
+- ja: 保護されたオブジェクト
+- related: [Fully Homomorphic Encryption, FHE Interaction Framework]
+- auto_added: 2026-11-29
+- auto_source_topic_id: 30542
+- auto_source_url: https://ethereum-magicians.org/t/erc-8525-fhe-interaction-framework-fhe-if/30542
+- desc: |
+  FHEインタラクションフレームワークにおいて、完全に準同型暗号化された状態で、複数の関係者によって計算、更新されるデータオブジェクト。誰も途中で復号することなく処理されます。
+
+## Crypto Profile
+- ja: 暗号プロファイル
+- related: [FHE Interaction Framework, Fully Homomorphic Encryption]
+- auto_added: 2026-11-29
+- auto_source_topic_id: 30542
+- auto_source_url: https://ethereum-magicians.org/t/erc-8525-fhe-interaction-framework-fhe-if/30542
+- desc: |
+  FHEインタラクションフレームワークにおいて、保護されたオブジェクトに対する計算方法を定義する意味論的契約。データセマンティクス、エンコーディング、プログラム、正当性条件、制限、セキュリティステートメント、互換性などを含みます。
+
+## Key Epoch
+- ja: 鍵エポック
+- related: [FHE Interaction Framework, Fully Homomorphic Encryption]
+- auto_added: 2026-11-29
+- auto_source_topic_id: 30542
+- auto_source_url: https://ethereum-magicians.org/t/erc-8525-fhe-interaction-framework-fhe-if/30542
+- desc: |
+  FHEインタラクションフレームワークにおいて、鍵のマテリアル、アクセス構造、保持者、リリース定足数を定義する概念。アクティブ、リタイア、取り消しなどのステータスを持ち、以前のオブジェクトの引き継ぎ方法（保持、変換、リセット）を宣言します。
+
+## Disclosure View
+- ja: 開示ビュー
+- related: [FHE Interaction Framework, Privacy]
+- auto_added: 2026-11-29
+- auto_source_topic_id: 30542
+- auto_source_url: https://ethereum-magicians.org/t/erc-8525-fhe-interaction-framework-fhe-if/30542
+- desc: |
+  FHEインタラクションフレームワークにおいて、特定のオーディエンスにリリースされる情報の内容を定義するもの。どのオブジェクトから、どのプログラムによって、どの完全な出力で情報が提供されるかを指定し、プライバシーの境界を定めます。

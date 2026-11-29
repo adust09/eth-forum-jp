@@ -4,7 +4,7 @@ aliases:
   - 決定論的RISC-Vインタープリタ
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **決定論的RISC-Vインタープリタ**

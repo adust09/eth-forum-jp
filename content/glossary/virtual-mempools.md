@@ -5,7 +5,7 @@ aliases:
   - sharded mempools
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **仮想メモリプール**

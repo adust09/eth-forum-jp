@@ -4,7 +4,7 @@ aliases:
   - 実行可能な市場価格 (Executable market price)
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **実行可能な市場価格 (Executable market price)**

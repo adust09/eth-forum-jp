@@ -5,7 +5,7 @@ aliases:
   - Inclusion List committee
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **IL委員会 (インクルージョンリスト委員会)**

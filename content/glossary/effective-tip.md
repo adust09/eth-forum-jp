@@ -4,7 +4,7 @@ aliases:
   - 実効チップ
 tags:
   - glossary
-date: '2026-11-28'
+date: '2026-11-29'
 ---
 
 **実効チップ**
