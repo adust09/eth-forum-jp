@@ -4,7 +4,7 @@ aliases:
   - トランザクションの同一性 (Transaction identity)
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **トランザクションの同一性 (Transaction identity)**

@@ -4,7 +4,7 @@ aliases:
   - RANDAOターゲットスロット攻撃
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **RANDAOターゲットスロット攻撃**

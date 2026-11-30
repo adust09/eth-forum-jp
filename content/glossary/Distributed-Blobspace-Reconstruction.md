@@ -4,7 +4,7 @@ aliases:
   - 分散型ブロブスペース再構築 (Distributed Blobspace Reconstruction)
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **分散型ブロブスペース再構築 (Distributed Blobspace Reconstruction)**

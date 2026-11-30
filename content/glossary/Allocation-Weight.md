@@ -4,7 +4,7 @@ aliases:
   - 配分ウェイト
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **配分ウェイト**
@@ -18,7 +18,7 @@ Unrigプロトコルにおいて、各参加者のプリンシパルとリスク
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-11-29-unrig-a-prediction-market-protocol-that-needs-no-liquidity-and-cant-be-rigged-26313|Unrig: 流動性を必要とせず、操作不可能な予測市場プロトコル]]（2026-11-29）
 
 ## 元の表記（英語）
 

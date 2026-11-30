@@ -4,7 +4,7 @@ aliases:
   - 宣言的クレーム (Declarative claims)
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **宣言的クレーム (Declarative claims)**

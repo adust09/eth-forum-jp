@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -20395,3 +20395,157 @@ description: |
 - auto_source_url: https://ethereum-magicians.org/t/erc-8525-fhe-interaction-framework-fhe-if/30542
 - desc: |
   FHEインタラクションフレームワークにおいて、特定のオーディエンスにリリースされる情報の内容を定義するもの。どのオブジェクトから、どのプログラムによって、どの完全な出力で情報が提供されるかを指定し、プライバシーの境界を定めます。
+
+## Community Sovereign Voting
+- ja: コミュニティ主権投票
+- related: [Outcome Determination System]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 26313
+- auto_source_url: https://ethresear.ch/t/unrig-a-prediction-market-protocol-that-needs-no-liquidity-and-cant-be-rigged/26313
+- desc: |
+  Unrigプロトコル内で結果決定を支援するために言及されている特定の投票メカニズム。市場の最終的な結果をコミュニティの合意に基づいて決定する役割を果たす。
+
+## EIP Coordinator
+- ja: EIPコーディネーター
+- related: [EIP editor, EIP]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30553
+- auto_source_url: https://ethereum-magicians.org/t/eip-editing-office-hour-eip-erc-meeting-121-december-1-2026/30553
+- desc: |
+  Ethereum Improvement Proposal (EIP)のプロセスを管理し、EIPエディターの作業を調整する役割。EIPの品質と一貫性を維持し、コミュニティからの提案を円滑に進める責任を負う。
+
+## cell proofs
+- ja: セル証明
+- related: [Data Availability Sampling, DAS, Erasure Coding, Blob]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30552
+- auto_source_url: https://ethereum-magicians.org/t/rpc-standards-39-november-30-2026/30552
+- desc: |
+  データ可用性サンプリング（DAS）において、ブロックのデータが利用可能であることを検証するために使用される証明。ブロックデータを小さなセルに分割し、その一部をサンプリングして検証する際に、特定のセルが正しくエンコードされていることを示す。
+
+## precompile overrides
+- ja: プリコンパイル上書き
+- related: [Precompile, EVM, eth_simulateV1]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30552
+- auto_source_url: https://ethereum-magicians.org/t/rpc-standards-39-november-30-2026/30552
+- desc: |
+  Ethereumの実行環境において、特定のブロック範囲やトランザクションに対して、既存のプリコンパイルコントラクトの動作を一時的に変更または上書きする機能。主にテストやシミュレーションの目的で使用される。
+
+## engine_newPayloadV5
+- ja: engine_newPayloadV5
+- related: [Engine API, Execution Payload, Consensus Layer, Execution Layer]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30552
+- auto_source_url: https://ethereum-magicians.org/t/rpc-standards-39-november-30-2026/30552
+- desc: |
+  Ethereumの実行クライアントとコンセンサスクライアント間のEngine APIで、新しい実行ペイロードをコンセンサスレイヤーに提出するためのメソッドのバージョン5。ブロックの提案と構築プロセスにおいて重要な役割を果たす。
+
+## getPayloadV6
+- ja: getPayloadV6
+- related: [Engine API, Execution Payload, Consensus Layer, Execution Layer]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30552
+- auto_source_url: https://ethereum-magicians.org/t/rpc-standards-39-november-30-2026/30552
+- desc: |
+  Ethereumの実行クライアントとコンセンサスクライアント間のEngine APIで、コンセンサスレイヤーが実行レイヤーから特定のブロックの実行ペイロードを取得するためのメソッドのバージョン6。ブロックの最終化と伝播に利用される。
+
+## struct logger
+- ja: 構造化ロガー
+- related: [EVM, Debug API, callTracer, opcode tracer]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30552
+- auto_source_url: https://ethereum-magicians.org/t/rpc-standards-39-november-30-2026/30552
+- desc: |
+  EthereumのデバッグAPIにおいて、EVMの実行ステップを構造化された形式で記録・出力する機能。トランザクションの実行フロー、状態変更、ガス消費などを詳細に分析するために利用される。
+
+## Cryptographic Proof Attachment
+- ja: 暗号証明のアタッチメント（Cryptographic Proof Attachment）
+- related: [Cryptographic Proof, On-chain Asset, Dependency DAG]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30541
+- auto_source_url: https://ethereum-magicians.org/t/erc-8524-cryptographic-proof-attachment/30541
+- desc: |
+  オンチェーン資産に暗号証明アーティファクトを紐付け、それらの依存関係をDAGとして構成するための標準的なインターフェースを指します。このメカニズムにより、オフチェーンで生成された証明をオンチェーンで参照・検証できるようになります。
+
+## Bounded Dependency DAGs
+- ja: 境界付き依存関係DAG（Bounded Dependency DAGs）
+- related: [DAG, Proof Composition]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30541
+- auto_source_url: https://ethereum-magicians.org/t/erc-8524-cryptographic-proof-attachment/30541
+- desc: |
+  暗号証明間の依存関係を表現するための、最大依存数（例: 16）が定められた有向非巡回グラフです。これにより、証明の構成と検証が可能になり、複雑な証明ロジックをモジュール化して管理できます。
+
+## Proof Commitment
+- ja: 証明コミットメント（Proof Commitment）
+- related: [Commitment, Cryptographic Proof]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30541
+- auto_source_url: https://ethereum-magicians.org/t/erc-8524-cryptographic-proof-attachment/30541
+- desc: |
+  オフチェーンの暗号証明のハッシュなど、固定形状のコミットメントをオンチェーンの資産にバインドするための概念です。証明自体の内容を直接オンチェーンに置かずに、その存在と完全性を保証し、ストレージコストを削減します。
+
+## B-hybrid Metadata Layout
+- ja: Bハイブリッドメタデータレイアウト（B-hybrid Metadata Layout）
+- related: [Metadata, On-chain Storage]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30541
+- auto_source_url: https://ethereum-magicians.org/t/erc-8524-cryptographic-proof-attachment/30541
+- desc: |
+  メタデータを効率的に保存するためのレイアウト設計です。完全なメタデータはイベントとして発行される一方で、オンチェーンにはそのハッシュ、ワードアラインされた先頭部分、および長さのみが永続化されます。これにより、オンチェーンストレージを最適化します。
+
+## Compact Pointers
+- ja: コンパクトポインタ（Compact Pointers）
+- related: [IPFS, Arweave, Off-chain Data]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30541
+- auto_source_url: https://ethereum-magicians.org/t/erc-8524-cryptographic-proof-attachment/30541
+- desc: |
+  IPFSやArweaveのCID、アテステーションのUIDなど、オフチェーンに保存されたデータや証明を参照するための簡潔な識別子です。オンチェーンストレージのコストを削減しつつ、オフチェーンデータの参照を可能にします。
+
+## AI Cell Completeness Framework
+- ja: AIセル完全性フレームワーク (ACCF)
+- aliases: [ACCF]
+- related: [AI Cell, cell-complete]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30539
+- auto_source_url: https://ethereum-magicians.org/t/erc-8523-ai-cell-completeness-framework-accf/30539
+- desc: |
+  AIユニットが独立した参加者として信頼できる状態（セル完全性）を定義し、そのライフサイクル全体でこの状態が維持されることを保証するためのERCドラフト。インフラ、プロトコル、経済の3つの軸で要件を定める。
+
+## cell-complete
+- ja: セル完全な
+- related: [AI Cell, AI Cell Completeness Framework]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30539
+- auto_source_url: https://ethereum-magicians.org/t/erc-8523-ai-cell-completeness-framework-accf/30539
+- desc: |
+  AI Cell Completeness Framework (ACCF) において、AIユニットが宣言された境界、職務、構成、プロファイル、および指定された時間において、インフラ、プロトコル、経済の3つの要件セットをすべて満たしている状態。この状態のユニットはAI Cellと呼ばれる。
+
+## AI Cell
+- ja: AIセル
+- related: [cell-complete, AI Cell Completeness Framework]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30539
+- auto_source_url: https://ethereum-magicians.org/t/erc-8523-ai-cell-completeness-framework-accf/30539
+- desc: |
+  AI Cell Completeness Framework (ACCF) において、セル完全な状態にあるAIユニットを指す。独立して動作し、維持・管理され、ルールに従い、経済的に自立できる能力を持つ。
+
+## Unit Descriptor
+- ja: ユニット記述子
+- related: [AI Cell Completeness Framework, Cell Manifest]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30539
+- auto_source_url: https://ethereum-magicians.org/t/erc-8523-ai-cell-completeness-framework-accf/30539
+- desc: |
+  AI Cell Completeness Framework (ACCF) の主要なオブジェクトの一つ。AIユニットが「誰であるか」「何に責任を持つか」「どのように制御されるか」を定義する。
+
+## Cell Manifest
+- ja: セルマニフェスト
+- related: [AI Cell Completeness Framework, Unit Descriptor]
+- auto_added: 2026-11-30
+- auto_source_topic_id: 30539
+- auto_source_url: https://ethereum-magicians.org/t/erc-8523-ai-cell-completeness-framework-accf/30539
+- desc: |
+  AI Cell Completeness Framework (ACCF) の主要なオブジェクトの一つ。AIユニットの構成、状態材料、依存関係、および個別にコミットされたエントリでの承認を記述する。

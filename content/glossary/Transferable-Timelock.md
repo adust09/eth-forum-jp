@@ -4,7 +4,7 @@ aliases:
   - 譲渡可能なタイムロック (Transferable Timelock)
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **譲渡可能なタイムロック (Transferable Timelock)**

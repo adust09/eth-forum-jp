@@ -4,7 +4,7 @@ aliases:
   - インデクサー
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **インデクサー**
@@ -18,7 +18,7 @@ date: '2026-11-29'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/magicians-2026-11-28-erc-8524-cryptographic-proof-attachment-30541|ERC-8524: 暗号証明のアタッチメント]]（2026-11-28）
 
 ## 元の表記（英語）
 

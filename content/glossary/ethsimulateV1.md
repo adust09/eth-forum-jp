@@ -4,7 +4,7 @@ aliases:
   - eth_simulateV1 (RPCメソッド)
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **eth_simulateV1 (RPCメソッド)**
@@ -18,6 +18,7 @@ Ethereumの実行層APIにおけるRPCメソッドの一つで、トランザク
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-11-29-rpc-standards-39-november-30-2026-30552|RPC標準 #39、2026年11月30日]]（2026-11-29）
 - [[posts/magicians-2026-11-10-rpc-standards-38-november-16-2026-30331|RPC標準 #38、2026年11月16日]]（2026-11-10）
 - [[posts/magicians-2026-10-19-rpc-standards-37-october-19-2026-30008|RPC標準 #37、2026年10月19日]]（2026-10-19）
 - [[posts/magicians-2026-10-13-frame-transaction-breakout-7-oct-20-2026-29961|フレームトランザクション分科会 #7、2026年10月20日]]（2026-10-13）

@@ -4,7 +4,7 @@ aliases:
   - targetGasLimit (目標ガス制限)
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **targetGasLimit (目標ガス制限)**
@@ -19,7 +19,7 @@ Ethereumブロックのガス制限の目標値。EIP-1559で導入され、ブ�
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/magicians-2026-11-29-rpc-standards-39-november-30-2026-30552|RPC標準 #39、2026年11月30日]]（2026-11-29）
 
 ## 元の表記（英語）
 

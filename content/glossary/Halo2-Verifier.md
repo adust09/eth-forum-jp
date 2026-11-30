@@ -4,7 +4,7 @@ aliases:
   - Halo2検証者
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **Halo2検証者**
