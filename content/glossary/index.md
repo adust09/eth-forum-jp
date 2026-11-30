@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -100,6 +100,8 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/AI-Agent-Proof-of-Safety-Attestation|AI Agent Proof-of-Safety Attestation]] — AIエージェントの安全性証明アテステーション
 - [[glossary/AI-agent-verification-stack|AI agent verification stack]] — AIエージェント検証スタック
 - [[glossary/AI-agents|AI agents]] — AIエージェント
+- [[glossary/AI-Cell|AI Cell]] — AIセル
+- [[glossary/AI-Cell-Completeness-Framework|AI Cell Completeness Framework]] — AIセル完全性フレームワーク (ACCF)
 - [[glossary/AI-Dispute-Resolution-Framework|AI Dispute Resolution Framework]] — AI紛争解決フレームワーク
 - [[glossary/AI-inference-input-provenance|AI inference input provenance]] — AI推論入力の来歴
 - [[glossary/AI-Inference-Token-Onchain|AI Inference Token Onchain]] — AI推論トークンオンチェーン
@@ -196,6 +198,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Autonomous-Self-Refunding-Merchant-Settlement|Autonomous Self-Refunding Merchant Settlement]] — 自律型自己返金マーチャント決済（ERC-8482）
 - [[glossary/Available-Chain|Available Chain]] — 利用可能なチェーン（Available Chain）
 - [[glossary/Available-value|Available value]] — 利用可能な価値
+- [[glossary/B-hybrid-Metadata-Layout|B-hybrid Metadata Layout]] — Bハイブリッドメタデータレイアウト（B-hybrid Metadata Layout）
 - [[glossary/Btree|B+tree]] — B+ツリー
 - [[glossary/BabyJubJub-ElGamal|BabyJubJub ElGamal]] — BabyJubJubエルガマル暗号 (BabyJubJub ElGamal)
 - [[glossary/Backup-Wallet|Backup Wallet]] — バックアップウォレット
@@ -273,6 +276,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Bottleneck-handover-result|Bottleneck-handover result]] — ボトルネック引き継ぎ結果
 - [[glossary/Bounded-Agent-Actions|Bounded Agent Actions]] — 制限付きエージェントアクション (ERC-1833)
 - [[glossary/Bounded-BSGS-discrete-log|Bounded BSGS discrete log]] — 範囲限定BSGS離散対数 (Bounded BSGS discrete log)
+- [[glossary/Bounded-Dependency-DAGs|Bounded Dependency DAGs]] — 境界付き依存関係DAG（Bounded Dependency DAGs）
 - [[glossary/bounded-mandate|bounded mandate]] — 制限付きマンデート
 - [[glossary/Bounded-Storage-Credit-and-Debit|Bounded Storage Credit and Debit]] — バウンドストレージクレジットおよびデビット
 - [[glossary/bounded-execution|bounded-execution]] — 制限付き実行
@@ -332,7 +336,10 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Causal-Coupling-of-State|Causal Coupling of State]] — 状態の因果的結合
 - [[glossary/CBOR|CBOR]] — CBOR (Concise Binary Object Representation)
 - [[glossary/CCIP-Read|CCIP-Read]] — CCIP-Read
+- [[glossary/Cell-Manifest|Cell Manifest]] — セルマニフェスト
 - [[glossary/Cell-Mask|Cell Mask]] — セルマスク
+- [[glossary/cell-proofs|cell proofs]] — セル証明
+- [[glossary/cell-complete|cell-complete]] — セル完全な
 - [[glossary/cell-level-deltas|cell-level deltas]] — セルレベルデルタ
 - [[glossary/Cells-message|Cells message]] — Cellsメッセージ
 - [[glossary/Censorship-Lever|Censorship Lever]] — 検閲レバー
@@ -391,8 +398,10 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Committee-Signature|Committee Signature]] — 委員会署名
 - [[glossary/common-execution-envelope|common execution envelope]] — 共通実行エンベロープ
 - [[glossary/common-value-auction-model|common-value auction model]] — 共通価値オークションモデル
+- [[glossary/Community-Sovereign-Voting|Community Sovereign Voting]] — コミュニティ主権投票
 - [[glossary/commutative-tier|commutative tier]] — 可換ティア
 - [[glossary/Compact-Block|Compact Block]] — コンパクトブロック
+- [[glossary/Compact-Pointers|Compact Pointers]] — コンパクトポインタ（Compact Pointers）
 - [[glossary/compaction-amplification|compaction amplification]] — コンパクション増幅
 - [[glossary/Competing-correction-branches|Competing correction branches]] — 競合する修正ブランチ
 - [[glossary/Complete-set-operations|Complete-set operations]] — 完全セット操作
@@ -485,6 +494,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Crypto-Profile|Crypto Profile]] — 暗号プロファイル
 - [[glossary/Cryptographic-Amnesia|Cryptographic Amnesia]] — 暗号学的健忘
 - [[glossary/Cryptographic-Isolation|Cryptographic Isolation]] — 暗号的隔離
+- [[glossary/Cryptographic-Proof-Attachment|Cryptographic Proof Attachment]] — 暗号証明のアタッチメント（Cryptographic Proof Attachment）
 - [[glossary/Cumulative-EIP-712-vouchers|Cumulative EIP-712 vouchers]] — 累積型EIP-712バウチャー
 - [[glossary/cure|cure]] — 返済（キュア）
 - [[glossary/Curious-Nodes|Curious Nodes]] — 好奇心旺盛なノード (Honest-but-Curious Observers)
@@ -621,6 +631,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/EIP|EIP]] — EIP（Ethereum 改善提案）
 - [[glossary/EIP-as-a-unit|EIP as a unit]] — EIPの単位化
 - [[glossary/EIP-Board|EIP Board]] — EIPボード
+- [[glossary/EIP-Coordinator|EIP Coordinator]] — EIPコーディネーター
 - [[glossary/EIP-Editing-Office-Hours|EIP Editing Office Hours]] — EIP編集オフィスアワー
 - [[glossary/EIP-Editor|EIP Editor]] — EIPエディター
 - [[glossary/EIP-Editors|EIP Editors]] — EIPエディター
@@ -667,6 +678,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Engine-API|Engine API]] — エンジンAPI
 - [[glossary/engineexchangeCapabilities|engine_exchangeCapabilities]] — engine_exchangeCapabilities (Engine API)
 - [[glossary/engineforkchoiceUpdated|engine_forkchoiceUpdated]] — engine_forkchoiceUpdated (Engine APIメソッド)
+- [[glossary/enginenewPayloadV5|engine_newPayloadV5]] — engine_newPayloadV5
 - [[glossary/ENR|ENR]] — Ethereumノードレコード (ENR)
 - [[glossary/Enshrinement|Enshrinement]] — プロトコルへの組み込み (Enshrinement)
 - [[glossary/envelope-gossip-validation|envelope gossip validation]] — エンベロープゴシップ検証
@@ -888,6 +900,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Gentle-Methodology|Gentle Methodology]] — ジェントルメソドロジー
 - [[glossary/GetCells-message|GetCells message]] — GetCellsメッセージ
 - [[glossary/getLogs|getLogs]] — getLogs (RPCメソッド)
+- [[glossary/getPayloadV6|getPayloadV6]] — getPayloadV6
 - [[glossary/GKR|GKR]] — GKR (Grand Product Argument)
 - [[glossary/Glamsterdam|Glamsterdam]] — グラムステルダム
 - [[glossary/Gloas|Gloas]] — グロアス (Gloas)
@@ -1487,6 +1500,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Pre-seeded-Encrypted-Execution-Payloads|Pre-seeded Encrypted Execution Payloads]] — 事前シード型暗号化実行ペイロード
 - [[glossary/Pre-seeding|Pre-seeding]] — プリシーディング
 - [[glossary/pre-sign-check|pre-sign check]] — 事前署名チェック
+- [[glossary/precompile-overrides|precompile overrides]] — プリコンパイル上書き
 - [[glossary/Precompile-target|Precompile target]] — プリコンパイルターゲット
 - [[glossary/Precomputed-MSMs|Precomputed MSMs]] — 事前計算された多点スカラー乗算 (MSM)
 - [[glossary/Precondition|Precondition]] — 前提条件
@@ -1527,6 +1541,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Progressive-containers|Progressive containers]] — プログレッシブコンテナ
 - [[glossary/ProgressiveBitlist|ProgressiveBitlist]] — プログレッシブビットリスト
 - [[glossary/proof-aggregation|proof aggregation]] — 証明集約
+- [[glossary/Proof-Commitment|Proof Commitment]] — 証明コミットメント（Proof Commitment）
 - [[glossary/Proof-envelope|Proof envelope]] — 証明エンベロープ
 - [[glossary/Proof-Object-Transport|Proof Object Transport]] — プルーフオブジェクト転送
 - [[glossary/proof-of-chain|proof of chain]] — チェーンの証明
@@ -1945,6 +1960,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Stress-Action|Stress Action]] — ストレスアクション
 - [[glossary/Strict-role-alternation|Strict role alternation]] — 厳格な役割交代
 - [[glossary/Strict-Cap-Call-Opcode|Strict-Cap Call Opcode]] — 厳格な上限付きコールオペコード
+- [[glossary/struct-logger|struct logger]] — 構造化ロガー
 - [[glossary/Structural-Extraction|Structural Extraction]] — 構造的抽出
 - [[glossary/Structural-Invariant|Structural Invariant]] — 構造的不変条件
 - [[glossary/Structural-OEV-Elimination|Structural OEV Elimination]] — 構造的OEV排除 (Oracle Extractable Value排除)
@@ -2101,6 +2117,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Uniform-clearing-price|Uniform clearing price]] — 均一清算価格
 - [[glossary/uniform-clearing-prices|uniform clearing prices]] — 統一清算価格
 - [[glossary/Unit-Definition|Unit Definition]] — ユニット定義
+- [[glossary/Unit-Descriptor|Unit Descriptor]] — ユニット記述子
 - [[glossary/Universal-coordination-tree|Universal coordination tree]] — ユニバーサル調整ツリー
 - [[glossary/unlocked-balance|unlocked balance]] — アンロックされた残高
 - [[glossary/Unmeasured-contribution|Unmeasured contribution]] — 未測定の貢献

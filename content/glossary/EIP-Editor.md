@@ -6,7 +6,7 @@ aliases:
   - Associate EIP Editors
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **EIPエディター**
@@ -19,6 +19,8 @@ Ethereum Improvement Proposal (EIP) のレビュー、編集、および管理�
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-11-30-eip-editing-office-hour-eip-erc-meeting-121-december-1-2026-30553|EIP編集オフィスアワー（EIP + ERC）ミーティング #121、2026年12月1日]]（2026-11-30）
+- [[posts/magicians-2026-11-28-erc-8524-cryptographic-proof-attachment-30541|ERC-8524: 暗号証明のアタッチメント]]（2026-11-28）
 - [[posts/magicians-2026-10-26-eip-editing-office-hour-eip-erc-meeting-118-october-27-2026-30083|EIP編集オフィスアワー (EIP + ERC) ミーティング #118、2026年10月27日]]（2026-10-26）
 - [[posts/magicians-2026-10-26-eipip-meeting-132-nov-18-2026-30084|EIPIP会議 #132、2026年11月18日]]（2026-10-26）
 - [[posts/magicians-2026-10-17-dividend-paying-equity-token-29991|配当支払い型エクイティトークン]]（2026-10-17）

@@ -4,7 +4,7 @@ aliases:
   - ホールペイロードゴシップ (Whole-payload gossip)
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **ホールペイロードゴシップ (Whole-payload gossip)**

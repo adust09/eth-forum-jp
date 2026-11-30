@@ -4,7 +4,7 @@ aliases:
   - クロー問題
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **クロー問題**

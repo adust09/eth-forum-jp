@@ -4,7 +4,7 @@ aliases:
   - 状態差分
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **状態差分**

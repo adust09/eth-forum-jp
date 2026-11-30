@@ -5,7 +5,7 @@ aliases:
   - Post-Quantum Consensus Layer
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **PQコンセンサスレイヤー (Post-Quantum Consensus Layer)**

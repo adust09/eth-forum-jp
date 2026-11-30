@@ -5,7 +5,7 @@ aliases:
   - Asynchronous nonce
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **非同期Nonce (Async nonce)**
@@ -21,6 +21,7 @@ date: '2026-11-29'
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-11-29-rpc-standards-39-november-30-2026-30552|RPC標準 #39、2026年11月30日]]（2026-11-29）
 - [[posts/ethresear-2026-10-28-ephemeral-rollup-the-new-l1-5-of-ethereum-26187|エフェメラルロールアップ：イーサリアムの新たな「L1.5」]]（2026-10-28）
 - [[posts/ethresear-2026-10-14-measuring-priority-fees-positions-and-transaction-classification-of-ethereum-blocks-july-2025-to-october-2026-26156|イーサリアムブロックにおける優先手数料、ポジション、トランザクション分類の測定：2025年7月から2026年10月]]（2026-10-14）
 

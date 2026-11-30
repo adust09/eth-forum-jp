@@ -4,7 +4,7 @@ aliases:
   - tokenURI (関数)
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **tokenURI (関数)**

@@ -4,7 +4,7 @@ aliases:
   - メモリ層
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **メモリ層**

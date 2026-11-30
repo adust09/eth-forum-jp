@@ -4,7 +4,7 @@ aliases:
   - 受諾権限
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **受諾権限**

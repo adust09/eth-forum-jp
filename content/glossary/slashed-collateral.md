@@ -4,7 +4,7 @@ aliases:
   - スラッシュされた担保（slashed collateral）
 tags:
   - glossary
-date: '2026-11-29'
+date: '2026-11-30'
 ---
 
 **スラッシュされた担保（slashed collateral）**
