@@ -4,7 +4,7 @@ aliases:
   - Data URI (トークンメタデータにおける)
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **Data URI (トークンメタデータにおける)**

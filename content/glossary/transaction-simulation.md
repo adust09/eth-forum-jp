@@ -4,7 +4,7 @@ aliases:
   - トランザクションシミュレーション
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **トランザクションシミュレーション**
@@ -19,7 +19,7 @@ date: '2026-11-30'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/magicians-2026-12-01-ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority-30564|DAOにおけるAIエージェント：エージェントの権限の境界はどうあるべきか？]]（2026-12-01）
 
 ## 元の表記（英語）
 

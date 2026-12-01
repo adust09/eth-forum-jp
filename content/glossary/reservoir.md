@@ -5,7 +5,7 @@ aliases:
   - state gas reservoir
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **レザバー（ステートガス貯蔵庫）**

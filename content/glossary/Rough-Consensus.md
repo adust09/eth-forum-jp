@@ -4,7 +4,7 @@ aliases:
   - 大まかな合意 (Rough Consensus)
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **大まかな合意 (Rough Consensus)**

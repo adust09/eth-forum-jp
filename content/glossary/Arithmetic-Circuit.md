@@ -4,7 +4,7 @@ aliases:
   - 算術回路
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **算術回路**
@@ -18,7 +18,7 @@ date: '2026-11-30'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-01-some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news-26316|最近の格子暗号のニュースを踏まえたFHE（および難読化）の将来に関する非コンセンサス的な楽観的予測]]（2026-12-01）
 
 ## 元の表記（英語）
 

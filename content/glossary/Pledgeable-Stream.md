@@ -5,7 +5,7 @@ aliases:
   - pledgeable creator fee stream
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **担保可能なストリーム (Pledgeable Stream)**

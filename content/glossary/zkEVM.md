@@ -5,7 +5,7 @@ aliases:
   - Zero-Knowledge Ethereum Virtual Machine
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **zkEVM (ゼロ知識イーサリアム仮想マシン)**
@@ -20,6 +20,7 @@ date: '2026-11-30'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-11-30-should-we-account-for-the-extractor-caused-security-loss-26314|エクストラクターに起因するセキュリティ損失を考慮すべきか？]]（2026-11-30）
 - [[posts/magicians-2026-11-25-ethlabs-position-on-glamsterdam-30518|Ethlabsのグラムステルダムに関する見解]]（2026-11-25）
 - [[posts/ethresear-2026-10-28-ephemeral-rollup-the-new-l1-5-of-ethereum-26187|エフェメラルロールアップ：イーサリアムの新たな「L1.5」]]（2026-10-28）
 - [[posts/magicians-2026-10-27-app-layer-input-on-eips-and-the-roadmap-staking-and-oracles-30104|EIPとロードマップに関するアプリケーション層からの意見：ステーキングとオラクル]]（2026-10-27）

@@ -4,7 +4,7 @@ aliases:
   - AIエージェント
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **AIエージェント**
@@ -18,6 +18,7 @@ date: '2026-11-30'
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-12-01-ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority-30564|DAOにおけるAIエージェント：エージェントの権限の境界はどうあるべきか？]]（2026-12-01）
 - [[posts/magicians-2026-11-28-erc-8523-ai-cell-completeness-framework-accf-30539|ERC-8523: AIセル完全性フレームワーク (ACCF)]]（2026-11-28）
 - [[posts/magicians-2026-11-25-ethlabs-position-on-glamsterdam-30518|Ethlabsのグラムステルダムに関する見解]]（2026-11-25）
 - [[posts/magicians-2026-11-20-erc-8507-agent-allowlist-framework-aaf-30456|ERC-8507: エージェント許可リストフレームワーク (AAF)]]（2026-11-20）

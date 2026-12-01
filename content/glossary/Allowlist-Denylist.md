@@ -6,7 +6,7 @@ aliases:
   - Blacklist
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **許可リスト / 拒否リスト (Allowlist / Denylist)**

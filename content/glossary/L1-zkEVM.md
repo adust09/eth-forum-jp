@@ -5,7 +5,7 @@ aliases:
   - L1 zkEVM
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **L1-zkEVM (レイヤー1 zkEVM)**

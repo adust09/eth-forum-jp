@@ -5,7 +5,7 @@ aliases:
   - ASF
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **エージェント安全フレームワーク (ASF)**

@@ -5,7 +5,7 @@ aliases:
   - ROM
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **ランダムオラクルモデル**
@@ -18,7 +18,7 @@ date: '2026-11-30'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-11-30-should-we-account-for-the-extractor-caused-security-loss-26314|エクストラクターに起因するセキュリティ損失を考慮すべきか？]]（2026-11-30）
 
 ## 元の表記（英語）
 
