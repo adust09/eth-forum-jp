@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -79,6 +79,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Agent-Safety-Framework|Agent Safety Framework]] — エージェント安全フレームワーク (ASF)
 - [[glossary/Agent-Service-Discovery|Agent Service Discovery]] — エージェントサービスディスカバリ
 - [[glossary/Agent-Service-Order-Amendments|Agent Service Order Amendments]] — エージェントサービス注文修正
+- [[glossary/Agent-swarms|Agent swarms]] — エージェントスウォーム（AIエージェント群）
 - [[glossary/Agent-Task-Stack|Agent Task Stack]] — エージェントタスクスタック
 - [[glossary/Agent-Trust-Systems|Agent Trust Systems]] — エージェント信頼システム
 - [[glossary/agent-driven-impact-analysis|agent-driven impact analysis]] — エージェント駆動型影響分析 (agent-driven impact analysis)
@@ -92,6 +93,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Aggregate-degrees|Aggregate degrees]] — 集約度 (Aggregate degrees)
 - [[glossary/Aggregate-outgoing-cap|Aggregate outgoing cap]] — 合計送金上限
 - [[glossary/Aggregate-Proof|Aggregate Proof]] — 集約証明
+- [[glossary/aggregate-signatures|aggregate signatures]] — 集約署名
 - [[glossary/Aggregated-Proof-Propagation|Aggregated Proof Propagation]] — 集約された証明の伝播 (Aggregated Proof Propagation)
 - [[glossary/Aggregator|Aggregator]] — アグリゲーター
 - [[glossary/Aggregator-signatures|Aggregator signatures]] — アグリゲーター署名
@@ -185,6 +187,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Authority-Boundary|Authority Boundary]] — 権限境界
 - [[glossary/Authority-circuit|Authority circuit]] — 認証回路 (Authority Circuit)
 - [[glossary/Authority-Continuity|Authority Continuity]] — 権限の継続性
+- [[glossary/Authority-design-problem|Authority design problem]] — 権限設計問題
 - [[glossary/authority-drift|authority drift]] — 権限ドリフト
 - [[glossary/Authority-Root|Authority Root]] — 権限ルート
 - [[glossary/Authority-Visibility-Gap|Authority Visibility Gap]] — 権限可視性ギャップ
@@ -220,6 +223,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Batch-hash|Batch hash]] — バッチハッシュ
 - [[glossary/Batch-Publishing|Batch Publishing]] — バッチパブリッシング
 - [[glossary/Batch-FIFO|Batch-FIFO]] — バッチFIFO (Batch-FIFO)
+- [[glossary/Batched-Hiding|Batched Hiding]] — バッチ隠蔽
 - [[glossary/Beacon-Block-Reporting-Field|Beacon Block Reporting Field]] — ビーコンブロック報告フィールド
 - [[glossary/Beacon-chain-randomness|Beacon chain randomness]] — ビーコンチェーンのランダム性
 - [[glossary/beacon-slot|beacon slot]] — ビーコンスロット
@@ -232,6 +236,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Bid-commitment|Bid commitment]] — ビッドコミットメント (Bid commitment)
 - [[glossary/bid-tick|bid tick]] — ビッドティック
 - [[glossary/Bidding-War-for-Block-Position|Bidding War for Block Position]] — ブロックポジション獲得競争
+- [[glossary/Bigkey-Cryptography|Bigkey Cryptography]] — ビッグキー暗号
 - [[glossary/billing-credits|billing credits]] — 請求クレジット
 - [[glossary/Binary-Nonce|Binary Nonce]] — バイナリノンス
 - [[glossary/binary-state-tree|binary state tree]] — バイナリステートツリー
@@ -243,6 +248,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Biometric-ZK-proof|Biometric ZK-proof]] — 生体認証ZK証明
 - [[glossary/BIP-39-mnemonic|BIP-39 mnemonic]] — BIP-39ニーモニック
 - [[glossary/bisection|bisection]] — バイセクション（二分探索）
+- [[glossary/bit-security|bit security]] — ビットセキュリティ
 - [[glossary/Bitcoin-header-derived-settlement-index|Bitcoin-header-derived settlement index]] — Bitcoinヘッダー由来決済インデックス
 - [[glossary/Bitmask|Bitmask]] — ビットマスク（挙動フラグの）
 - [[glossary/Bitstring-Status-List|Bitstring Status List]] — ビットストリングステータスリスト
@@ -934,6 +940,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Hash-chain-RANDAO|Hash-chain RANDAO]] — ハッシュチェーンRANDAO
 - [[glossary/HAVE-bitmaps|HAVE bitmaps]] — HAVEビットマップ
 - [[glossary/Head-vote-timing-game|Head-vote timing game]] — ヘッド投票タイミングゲーム
+- [[glossary/Header-Stem|Header Stem (EIP-8297)]] — ヘッダーステム (EIP-8297)
 - [[glossary/Hegota|Hegota]] — ヘゴタ
 - [[glossary/Hegot|Hegotá]] — ヘゴタ (Hegotá)
 - [[glossary/heterogeneous-recursion|heterogeneous recursion]] — 異種再帰
@@ -1001,6 +1008,8 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Index-Based-Multi-Facet-Proxy|Index-Based Multi-Facet Proxy]] — インデックスベース多面ファセットプロキシ
 - [[glossary/Indexed-Cell-Requests|Indexed Cell Requests]] — インデックス付きセルリクエスト
 - [[glossary/Indexer|Indexer]] — インデクサー
+- [[glossary/indirect-prompt-injection|indirect prompt injection]] — 間接プロンプトインジェクション
+- [[glossary/Indistinguishability-Obfuscation|Indistinguishability Obfuscation]] — 識別不能性難読化 (iO)
 - [[glossary/Indistinguishability-of-keys|Indistinguishability of keys]] — 鍵の不可分性 (IK-CCA, ANO-CCA)
 - [[glossary/Inference-Programs|Inference Programs]] — 推論プログラム
 - [[glossary/Inference-Receipts|Inference Receipts]] — 推論レシート (Inference Receipts)
@@ -1066,6 +1075,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Keystore|Keystore]] — キーストア
 - [[glossary/keystore-backed-account|keystore-backed account]] — キーストアに裏打ちされたアカウント
 - [[glossary/Know-Your-Agent-Framework|Know-Your-Agent Framework]] — Know-Your-Agent (KYA) フレームワーク
+- [[glossary/knowledge-extractor|knowledge extractor]] — 知識抽出器
 - [[glossary/Knowledge-soundness|Knowledge soundness]] — 知識健全性
 - [[glossary/KoalaBear-prime-field|KoalaBear prime field]] — KoalaBear素体
 - [[glossary/KoalaBear-quintic-extension-field|KoalaBear quintic extension field]] — KoalaBear五次拡大体
@@ -1109,6 +1119,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/leanVM|leanVM]] — leanVM
 - [[glossary/leanWOTS|leanWOTS]] — leanWOTS (署名アルゴリズム)
 - [[glossary/leanxmss|leanxmss]] — leanXMSS
+- [[glossary/Learning-With-Errors|Learning With Errors]] — 学習誤差問題 (LWE)
 - [[glossary/legacy-gas-schedule|legacy gas schedule]] — レガシーガススケジュール
 - [[glossary/legalHash|legalHash]] — legalHash (法的ハッシュ)
 - [[glossary/Lender-hooks|Lender hooks]] — 貸し手フック
@@ -1170,6 +1181,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/mandate-inheritance|mandate inheritance]] — 委任の継承
 - [[glossary/Manifest|Manifest]] — マニフェスト
 - [[glossary/manual-merkle-proofing|manual merkle proofing]] — 手動Merkle証明検証（manual Merkle proofing）
+- [[glossary/Mapping|Mapping (Solidity)]] — マッピング (Solidity)
 - [[glossary/Market-microstructure-with-on-chain-data|Market microstructure with on-chain data]] — オンチェーンデータを用いた市場ミクロ構造分析
 - [[glossary/markout|markout]] — マークアウト
 - [[glossary/MATCHA|MATCHA]] — MATCHA (Mempool Account Transaction Capacity from Historical Activity)
@@ -1373,6 +1385,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Ownership-Reconstruction|Ownership Reconstruction]] — 所有権の再構築 (Ownership Reconstruction)
 - [[glossary/P2P-networking|P2P networking]] — P2Pネットワーキング
 - [[glossary/Packed-flag-lanes|Packed flag lanes]] — パックドフラッグレーン
+- [[glossary/Page-based-Storage-Scheme|Page-based Storage Scheme]] — ページベースストレージスキーム
 - [[glossary/Pair-wise-KEM-SAP|Pair-wise-KEM-SAP]] — ペアワイズKEM-SAP
 - [[glossary/Pairing-friendly-curve|Pairing-friendly curve]] — ペアリングフレンドリー曲線
 - [[glossary/Panic-State|Panic State]] — パニック状態
@@ -1831,6 +1844,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/signing-prefix|signing prefix]] — 署名プレフィックス
 - [[glossary/Silence-pays-the-fulfiller|Silence pays the fulfiller]] — 沈黙は履行者への支払いとなる
 - [[glossary/Silent-One-Shot-threshold-encryption|Silent, One-Shot threshold encryption]] — サイレント・ワンショット閾値暗号 (Silent, One-Shot threshold encryption)
+- [[glossary/Silver-p2p|Silver p2p]] — Silver P2P
 - [[glossary/Simple-Serialize|Simple Serialize]] — シンプルシリアライズ
 - [[glossary/Simulation-Binding|Simulation Binding]] — シミュレーションバインディング
 - [[glossary/SimulationResult|SimulationResult]] — シミュレーション結果
@@ -1946,6 +1960,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/stealth-meta-address|stealth meta-address]] — ステルスメタアドレス
 - [[glossary/Stealth-Name-Resolution|Stealth Name Resolution]] — ステルス名解決
 - [[glossary/Steganographic-Point-Obfuscation|Steganographic Point Obfuscation]] — ステガノグラフィック点難読化
+- [[glossary/Stem|Stem (EIP-8297)]] — ステム (EIP-8297)
 - [[glossary/Stepwise-approach|Stepwise approach]] — ステップワイズアプローチ
 - [[glossary/sticky-haltseen-flag|sticky halt_seen flag]] — スティッキーハルト検出フラグ
 - [[glossary/Stochastic-Exit|Stochastic Exit]] — 確率的脱出
@@ -1954,6 +1969,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Stop-pull|Stop-pull]] — ストッププル
 - [[glossary/Storage-Layout-Metadata|Storage Layout Metadata]] — ストレージレイアウトメタデータ
 - [[glossary/Storage-proof|Storage proof]] — ストレージ証明
+- [[glossary/Storage-Slot|Storage Slot]] — ストレージスロット
 - [[glossary/storage-to-account-cascade|storage-to-account cascade]] — ストレージからアカウントへのカスケード
 - [[glossary/Storage-touching-limit-check|Storage-touching limit check]] — ストレージ参照型利用制限チェック
 - [[glossary/Stratified-Cohort-Sortition|Stratified Cohort Sortition]] — 階層化コホート抽選
@@ -2177,6 +2193,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Verkle-Trees|Verkle Trees]] — Verkleツリー
 - [[glossary/Versioned-Opcodes|Versioned Opcodes]] — バージョン付きオペコード
 - [[glossary/Vietoris-Rips-construction|Vietoris-Rips construction]] — ヴィエトリス・リップス構成
+- [[glossary/Virtual-Black-Box-Obfuscation|Virtual Black-Box Obfuscation (lite)]] — 仮想ブラックボックス難読化 (VBB-lite)
 - [[glossary/virtual-mempools|virtual mempools]] — 仮想メモリプール
 - [[glossary/VOPS-Profiles|VOPS Profiles]] — VOPSプロファイル (Validity-Only Partial Statelessness Profiles)
 - [[glossary/VRF|VRF]] — 検証可能乱数関数 (VRF)

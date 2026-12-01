@@ -4,7 +4,7 @@ aliases:
   - ファイナル (EIP/ERC)
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **ファイナル (EIP/ERC)**

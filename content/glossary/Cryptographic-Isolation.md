@@ -4,7 +4,7 @@ aliases:
   - 暗号的隔離
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **暗号的隔離**

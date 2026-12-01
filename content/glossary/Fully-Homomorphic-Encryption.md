@@ -5,7 +5,7 @@ aliases:
   - FHE
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **完全準同型暗号 (FHE)**
@@ -19,6 +19,7 @@ date: '2026-11-30'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-01-some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news-26316|最近の格子暗号のニュースを踏まえたFHE（および難読化）の将来に関する非コンセンサス的な楽観的予測]]（2026-12-01）
 - [[posts/magicians-2026-11-28-erc-8525-fhe-interaction-framework-fhe-if-30542|ERC-8525: FHEインタラクションフレームワーク (FHE-IF)]]（2026-11-28）
 - [[posts/ethresear-2026-11-18-encrypted-account-a-pin-that-lives-in-the-contract-26265|暗号化されたアカウント: コントラクト内に存在するPIN]]（2026-11-18）
 - [[posts/ethresear-2026-10-28-ephemeral-rollup-the-new-l1-5-of-ethereum-26187|エフェメラルロールアップ：イーサリアムの新たな「L1.5」]]（2026-10-28）

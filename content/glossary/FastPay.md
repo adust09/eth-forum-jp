@@ -4,7 +4,7 @@ aliases:
   - FastPay (高速決済プロトコル)
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **FastPay (高速決済プロトコル)**

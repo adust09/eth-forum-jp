@@ -4,7 +4,7 @@ aliases:
   - 選択証明
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **選択証明**

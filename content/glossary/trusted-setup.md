@@ -4,7 +4,7 @@ aliases:
   - トラステッドセットアップ（信頼できる設定）
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **トラステッドセットアップ（信頼できる設定）**
@@ -19,6 +19,7 @@ date: '2026-11-30'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-01-some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news-26316|最近の格子暗号のニュースを踏まえたFHE（および難読化）の将来に関する非コンセンサス的な楽観的予測]]（2026-12-01）
 - [[posts/ethresear-2026-11-11-seam-verifying-zcash-headers-on-base-with-eip-152-and-proving-shielded-payments-without-linking-the-chains-26239|Seam: EIP-152を用いてBase上でZcashヘッダーを検証し、チェーンをリンクせずにシールドされた支払いを証明する]]（2026-11-11）
 - [[posts/ethresear-2026-10-14-rapidblocks-with-split-proofs-execution-proofs-that-outlive-their-state-26157|分割証明によるRapidblocks: ステートよりも長く存続する実行証明]]（2026-10-14）
 - [[posts/ethresear-2026-08-16-ethereum-lessons-from-a-live-end-to-end-pq-proof-native-protocol-25730|ライブなエンドツーエンドのポスト量子プルーフネイティブプロトコルから得られたイーサリアムの教訓]]（2026-08-16）

@@ -5,7 +5,7 @@ aliases:
   - MPT
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **マークルパトリシアトライ (MPT)**
@@ -20,6 +20,7 @@ Ethereumのステート、トランザクション、レシートを効率的か
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-11-30-exploring-grouping-storage-slots-in-the-database-layer-26315|データベース層におけるストレージスロットのグループ化の探求]]（2026-11-30）
 - [[posts/magicians-2026-11-28-erc-8524-cryptographic-proof-attachment-30541|ERC-8524: 暗号証明のアタッチメント]]（2026-11-28）
 - [[posts/ethresear-2026-10-14-rapidblocks-with-split-proofs-execution-proofs-that-outlive-their-state-26157|分割証明によるRapidblocks: ステートよりも長く存続する実行証明]]（2026-10-14）
 - [[posts/ethresear-2026-10-08-exposing-an-isa-for-post-quantum-proofs-on-ethereum-26136|Ethereumにおけるポスト量子証明のためのISA公開]]（2026-10-08）

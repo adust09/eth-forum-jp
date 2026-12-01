@@ -4,7 +4,7 @@ aliases:
   - ビルダー側集約 (Builder-side aggregation)
 tags:
   - glossary
-date: '2026-11-30'
+date: '2026-12-01'
 ---
 
 **ビルダー側集約 (Builder-side aggregation)**

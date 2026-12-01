@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -20549,3 +20549,161 @@ description: |
 - auto_source_url: https://ethereum-magicians.org/t/erc-8523-ai-cell-completeness-framework-accf/30539
 - desc: |
   AI Cell Completeness Framework (ACCF) の主要なオブジェクトの一つ。AIユニットの構成、状態材料、依存関係、および個別にコミットされたエントリでの承認を記述する。
+
+## Learning With Errors
+- ja: 学習誤差問題 (LWE)
+- aliases: [LWE]
+- related: [Ring LWE, Module LWE, Plain LWE, lattice-based schemes]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26316
+- auto_source_url: https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316
+- desc: |
+  格子ベース暗号の基礎となる数学的問題。ノイズを含む線形方程式系を解く困難性に基づき、量子耐性暗号の候補として研究されている。Ring LWEやModule LWEなどの派生形がある。
+
+## Indistinguishability Obfuscation
+- ja: 識別不能性難読化 (iO)
+- aliases: [iO]
+- related: [Obfuscation, Virtual Black-Box Obfuscation]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26316
+- auto_source_url: https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316
+- desc: |
+  プログラムの機能は保ちつつ、その内部構造や実装の詳細を、機能が同じ別のプログラムと区別できないように隠蔽する暗号技術。非常に強力な難読化の概念であり、その実現は困難とされている。
+
+## Virtual Black-Box Obfuscation (lite)
+- ja: 仮想ブラックボックス難読化 (VBB-lite)
+- aliases: [VBB-lite]
+- related: [Obfuscation, Indistinguishability Obfuscation]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26316
+- auto_source_url: https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316
+- desc: |
+  プログラムの難読化に関するセキュリティ概念の一つで、難読化されたプログラムが、そのプログラムをブラックボックスとしてアクセスするのと同程度の情報しか漏洩しないことを意味する。VBBの緩和されたバージョン。
+
+## Bigkey Cryptography
+- ja: ビッグキー暗号
+- related: [Obfuscation, Fully Homomorphic Encryption]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26316
+- auto_source_url: https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316
+- desc: |
+  暗号システムのセキュリティが、鍵や暗号化されたオブジェクトの巨大なサイズに由来するという暗号設計のパラダイム。攻撃者の計算能力がオブジェクトのサイズに対して限定される場合に有効とされる。
+
+## Batched Hiding
+- ja: バッチ隠蔽
+- related: [Obfuscation, Local Mixing, Tensor Products Obfuscation]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26316
+- auto_source_url: https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316
+- desc: |
+  巨大な数学的オブジェクト内に複数の演算やロジックゲートを並行して隠蔽する手法。個々の隠蔽対象が互いにノイズとして機能し、効率的に多数の計算を同時に保護することを目指す。
+
+## Storage Slot
+- ja: ストレージスロット
+- related: [EVM, Contract Storage, State Trie]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26315
+- auto_source_url: https://ethresear.ch/t/exploring-grouping-storage-slots-in-the-database-layer/26315
+- desc: |
+  Ethereum Virtual Machine (EVM) において、スマートコントラクトがデータを永続的に保存するために使用する32バイトの記憶領域です。各コントラクトには最大2^256個のスロットが割り当てられ、コンパイラによってデータの配置が決定されます。
+
+## Mapping (Solidity)
+- ja: マッピング (Solidity)
+- related: [Solidity, Contract Storage, Hash-derived Position]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26315
+- auto_source_url: https://ethresear.ch/t/exploring-grouping-storage-slots-in-the-database-layer/26315
+- desc: |
+  Solidityにおけるキーと値のペアを格納するためのデータ構造です。キーのハッシュ値に基づいてストレージスロットが決定されるため、通常、各エントリはストレージ内で孤立した位置に配置されることが多いです。
+
+## Page-based Storage Scheme
+- ja: ページベースストレージスキーム
+- related: [EIP-6800, EIP-8297, Storage Slot]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26315
+- auto_source_url: https://ethresear.ch/t/exploring-grouping-storage-slots-in-the-database-layer/26315
+- desc: |
+  ストレージスロットを固定サイズの「ページ」または「グループ」にまとめて扱うことで、ディスクI/Oの効率化やキャッシュ利用の最適化を目指すストレージ設計思想です。EIP-6800やEIP-8297などで提案されています。
+
+## Stem (EIP-8297)
+- ja: ステム (EIP-8297)
+- related: [EIP-8297, Partitioned Binary Trie, Storage Slot]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26315
+- auto_source_url: https://ethresear.ch/t/exploring-grouping-storage-slots-in-the-database-layer/26315
+- desc: |
+  EIP-8297で提案されているPartitioned Binary Trieにおけるストレージスロットのグループ化単位です。256個の連続するストレージスロットを一つのステムとして扱い、ツリー構造内で兄弟関係として配置されます。
+
+## Header Stem (EIP-8297)
+- ja: ヘッダーステム (EIP-8297)
+- related: [EIP-8297, Account Abstraction, Stem (EIP-8297)]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26315
+- auto_source_url: https://ethresear.ch/t/exploring-grouping-storage-slots-in-the-database-layer/26315
+- desc: |
+  EIP-8297で提案されるPartitioned Binary Trieにおいて、アカウントの残高、nonce、コードハッシュなどのヘッダー情報と、最初の64個のストレージスロットを格納する特別なステムです。アカウントデータと密接に関連するスロットを効率的に管理します。
+
+## aggregate signatures
+- ja: 集約署名
+- aliases: [non-interactive multi-signature]
+- related: [hash-based signatures, SNARKs, knowledge extractor]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26314
+- auto_source_url: https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314
+- desc: |
+  複数の個別の署名を1つの短い署名にまとめることができるスキーム。SNARKsを用いて、複数のハッシュベース署名を効率的に検証するために利用される。
+
+## knowledge extractor
+- ja: 知識抽出器
+- aliases: [extractor]
+- related: [SNARKs, knowledge soundness]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26314
+- auto_source_url: https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314
+- desc: |
+  SNARKsのセキュリティ証明において、有効な証明から証人（witness）を抽出する仮想的なアルゴリズム。その実行時間は、集約署名スキームの証明可能なセキュリティレベルに直接影響を与える。
+
+## bit security
+- ja: ビットセキュリティ
+- related: [random oracle model, strong unforgeability]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 26314
+- auto_source_url: https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314
+- desc: |
+  暗号スキームのセキュリティ強度を示す指標で、攻撃者がスキームを破るために必要な計算量と成功確率の関係を定義する。通常、2^λの計算量で成功確率が1/2^λとなる場合にλビットセキュリティと表現される。
+
+## indirect prompt injection
+- ja: 間接プロンプトインジェクション
+- related: [prompt injection attack, adversarial prompt injection attack]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 30564
+- auto_source_url: https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564
+- desc: |
+  AIエージェントが外部のコンテンツ（フォーラム投稿、提案書、SNS投稿など）を読み込んだ際に、その中に隠された悪意のある指示をコマンドとして解釈し、DAOに損害を与える行動を取る攻撃手法。通常のコンテンツが攻撃ベクトルとなる。
+
+## Agent swarms
+- ja: エージェントスウォーム（AIエージェント群）
+- related: [AI agent]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 30564
+- auto_source_url: https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564
+- desc: |
+  複数のAIエージェントが協調して、リサーチ、ナラティブ作成、提案提出、トークン取引、ガバナンス監視、トランザクション実行などの複雑なタスクを行う状態。DAOにおける新たなリスクとして、協調的な攻撃や誤ったコンセンサス形成の可能性を指摘される。
+
+## Authority design problem
+- ja: 権限設計問題
+- related: [AI agent, mechanism design]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 30564
+- auto_source_url: https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564
+- desc: |
+  AIエージェントに与える権限の範囲と制御に関する設計上の課題。特にWeb3環境において、エージェントが自律的にトランザクション署名や資金移動などの行動を起こす際に、価値、受取人、頻度などに対する厳格な制御が不足している場合に発生する問題。
+
+## Silver p2p
+- ja: Silver P2P
+- related: [P2P networking]
+- auto_added: 2026-12-01
+- auto_source_topic_id: 30557
+- auto_source_url: https://ethereum-magicians.org/t/p2p-networking-12-december-02-2026/30557
+- desc: |
+  EthereumのP2Pネットワーキングに関する特定のプロトコルまたはイニシアチブ。Vlad氏によって提案または開発されている。
