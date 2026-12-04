@@ -7,7 +7,7 @@ aliases:
   - Transfer-Derived Staking
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **ホールディングタイム自動ステーキング**

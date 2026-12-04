@@ -4,7 +4,7 @@ aliases:
   - 分割証明 (Split proofs)
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **分割証明 (Split proofs)**

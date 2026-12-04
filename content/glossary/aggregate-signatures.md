@@ -5,7 +5,7 @@ aliases:
   - non-interactive multi-signature
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **集約署名**
@@ -20,7 +20,7 @@ date: '2026-12-01'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/magicians-2026-12-03-eip-8530-post-quantum-consensus-signatures-30592|EIP-8530: ポスト量子コンセンサス署名]]（2026-12-03）
 
 ## 元の表記（英語）
 

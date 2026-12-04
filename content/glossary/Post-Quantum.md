@@ -5,7 +5,7 @@ aliases:
   - PQ
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **ポスト量子 (PQ)**
@@ -18,6 +18,8 @@ date: '2026-12-01'
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-12-03-eip-8530-post-quantum-consensus-signatures-30592|EIP-8530: ポスト量子コンセンサス署名]]（2026-12-03）
+- [[posts/ethresear-2026-12-02-quantum-recoverability-formally-verified-in-lean-26324|Leanによる量子回復可能性の形式検証]]（2026-12-02）
 - [[posts/magicians-2026-11-30-eip-editing-office-hour-eip-erc-meeting-121-december-1-2026-30553|EIP編集オフィスアワー（EIP + ERC）ミーティング #121、2026年12月1日]]（2026-11-30）
 - [[posts/ethresear-2026-11-27-paths-to-post-quantum-execution-in-hegota-an-experimental-comparison-26304|Hegotáにおけるポスト量子実行への道筋：実験的比較]]（2026-11-27）
 - [[posts/magicians-2026-11-26-a-better-pipeline-toward-pq-and-censorship-resistant-ethereum-30522|PQと検閲耐性イーサリアムに向けたより良いパイプライン]]（2026-11-26）

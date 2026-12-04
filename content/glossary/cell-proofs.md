@@ -4,7 +4,7 @@ aliases:
   - セル証明
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **セル証明**

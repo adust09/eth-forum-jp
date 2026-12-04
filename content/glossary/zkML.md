@@ -5,7 +5,7 @@ aliases:
   - Zero-Knowledge Machine Learning
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **ゼロ知識機械学習 (zkML)**

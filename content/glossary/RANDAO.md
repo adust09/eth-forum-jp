@@ -4,7 +4,7 @@ aliases:
   - RANDAO
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **RANDAO**
@@ -18,6 +18,7 @@ Ethereumのコンセンサス層で使用される、検証可能な乱数生成
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-02-quantum-recoverability-formally-verified-in-lean-26324|Leanによる量子回復可能性の形式検証]]（2026-12-02）
 - [[posts/magicians-2026-07-05-hash-chain-randao-28942|ハッシュチェーンRANDAO]]（2026-07-05）
 - [[posts/ethresear-2026-07-01-is-the-slot-0-reorg-cost-fixable-epbs-attestation-deadline-study-25338|スロット0のリオーグコストは修正可能か？ePBSアテステーションデッドライン調査]]（2026-07-01）
 

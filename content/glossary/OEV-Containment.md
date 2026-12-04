@@ -5,7 +5,7 @@ aliases:
   - Structural OEV containment
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **OEV封じ込め (OEV Containment)**

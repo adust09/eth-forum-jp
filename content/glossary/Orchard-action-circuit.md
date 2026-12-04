@@ -4,7 +4,7 @@ aliases:
   - Orchardアクション回路
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **Orchardアクション回路**

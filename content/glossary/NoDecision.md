@@ -4,7 +4,7 @@ aliases:
   - 裁定不能
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **裁定不能**

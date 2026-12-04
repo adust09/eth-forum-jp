@@ -5,7 +5,7 @@ aliases:
   - NTT
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **数論変換 (NTT)**

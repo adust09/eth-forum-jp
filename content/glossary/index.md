@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -45,6 +45,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/accounting-actions|accounting actions]] — 会計アクション
 - [[glossary/accounting-invariant|accounting invariant]] — 会計不変条件
 - [[glossary/Accounts-only-nodes|Accounts-only nodes]] — アカウントオンリーノード
+- [[glossary/ACE-GF|ACE-GF]] — ACE-GF (Atomic Cryptographic Entity Generative Framework)
 - [[glossary/action-lexical-classification|action lexical classification]] — アクション語彙分類
 - [[glossary/action-taxonomy|action taxonomy]] — アクション分類体系
 - [[glossary/Action-scoped|Action-scoped]] — アクションスコープ
@@ -203,6 +204,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Available-value|Available value]] — 利用可能な価値
 - [[glossary/B-hybrid-Metadata-Layout|B-hybrid Metadata Layout]] — Bハイブリッドメタデータレイアウト（B-hybrid Metadata Layout）
 - [[glossary/Btree|B+tree]] — B+ツリー
+- [[glossary/BabyBear|BabyBear]] — BabyBear素数体
 - [[glossary/BabyJubJub-ElGamal|BabyJubJub ElGamal]] — BabyJubJubエルガマル暗号 (BabyJubJub ElGamal)
 - [[glossary/Backup-Wallet|Backup Wallet]] — バックアップウォレット
 - [[glossary/BAL-data|BAL data]] — BALデータ (Bytecode Access Listデータ)
@@ -264,6 +266,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Block-track|Block track]] — ブロックトラック (Block track)
 - [[glossary/block-utilisation|block utilisation]] — ブロック利用率
 - [[glossary/block-delay-attack|block-delay attack]] — ブロック遅延攻撃
+- [[glossary/block-Hadamard|block-Hadamard]] — ブロックアダマール変換 (block-Hadamard)
 - [[glossary/Block-Level-Access-Lists|Block-Level Access Lists]] — ブロックレベルアクセスリスト (BAL)
 - [[glossary/BLOCKHASH|BLOCKHASH]] — BLOCKHASH (オペコード)
 - [[glossary/BLOCKID-opcode|BLOCKID opcode]] — BLOCKID オペコード
@@ -498,6 +501,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/cross-shard-messaging|cross-shard messaging]] — クロスシャードメッセージング
 - [[glossary/Cryptanalytically-Relevant-Quantum-Computer|Cryptanalytically Relevant Quantum Computer]] — 暗号解読関連量子コンピュータ (CRQC)
 - [[glossary/Crypto-Profile|Crypto Profile]] — 暗号プロファイル
+- [[glossary/cryptographic-agility|cryptographic agility]] — 暗号学的アジリティ
 - [[glossary/Cryptographic-Amnesia|Cryptographic Amnesia]] — 暗号学的健忘
 - [[glossary/Cryptographic-Isolation|Cryptographic Isolation]] — 暗号的隔離
 - [[glossary/Cryptographic-Proof-Attachment|Cryptographic Proof Attachment]] — 暗号証明のアタッチメント（Cryptographic Proof Attachment）
@@ -1204,6 +1208,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Merkle-proof|Merkle proof]] — マークル証明
 - [[glossary/Merkle-Damgard-construction|Merkle-Damgard construction]] — Merkle-Damgard構造 (マークル・ダムガード構造)
 - [[glossary/Merkle-Patricia-Trie|Merkle-Patricia Trie]] — マークルパトリシアトライ (MPT)
+- [[glossary/Mersenne-31|Mersenne-31]] — Mersenne-31素数体
 - [[glossary/Mesh-sync-protocol|Mesh sync protocol]] — メッシュ同期プロトコル
 - [[glossary/MetadataSet|MetadataSet (event)]] — MetadataSet（イベント）
 - [[glossary/metering-design|metering design]] — メータリング設計
@@ -1559,6 +1564,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Proof-Object-Transport|Proof Object Transport]] — プルーフオブジェクト転送
 - [[glossary/proof-of-chain|proof of chain]] — チェーンの証明
 - [[glossary/Proof-of-Cloud|Proof of Cloud]] — プルーフ・オブ・クラウド
+- [[glossary/proof-of-inference|proof of inference]] — 推論証明 (proof of inference)
 - [[glossary/Proof-of-Personhood|Proof of Personhood]] — 人間性証明 (Proof of Personhood)
 - [[glossary/Proof-Profile|Proof Profile]] — 証明プロファイル (Proof Profile)
 - [[glossary/proof-carrying-computation|proof-carrying computation]] — 証明付き計算 (Proof-Carrying Computation)
@@ -1730,6 +1736,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Role-Based-Timelock-Operation|Role-Based Timelock Operation]] — ロールベース・タイムロック操作
 - [[glossary/Rollup|Rollup]] — ロールアップ
 - [[glossary/Rollup-withdrawal-proof|Rollup withdrawal proof]] — ロールアップ引き出し証明
+- [[glossary/Root-Entropy-Value|Root Entropy Value]] — ルートエントロピー値 (REV)
 - [[glossary/Root-hashes-of-index-tables|Root hashes of index tables]] — インデックステーブルのルートハッシュ
 - [[glossary/Rough-Consensus|Rough Consensus]] — 大まかな合意 (Rough Consensus)
 - [[glossary/routing-index|routing index]] — ルーティングインデックス
@@ -1766,6 +1773,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/SDEBIT|SDEBIT]] — SDEBIT（ストレージデビット）
 - [[glossary/SEACAST|SEACAST]] — SEACAST (高速ブロードキャストプロトコル)
 - [[glossary/Seal|Seal]] — シール（証明）
+- [[glossary/sealed-artifact|sealed artifact]] — シールドアーティファクト
 - [[glossary/Sealed-Transactions|Sealed Transactions]] — 確定済みトランザクション（封印済みトランザクション）
 - [[glossary/sealed-bid-auction|sealed-bid auction]] — 封印入札オークション
 - [[glossary/Sealed-Bid-Award-Mechanism|Sealed-Bid Award Mechanism]] — 封印入札型落札メカニズム
@@ -2025,6 +2033,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Task-Token|Task Token]] — タスクトークン
 - [[glossary/TBA-Custody-Pattern|TBA Custody Pattern]] — TBAカストディパターン (Token Bound Account Custody Pattern)
 - [[glossary/TCREATE|TCREATE]] — TCREATEオペコード
+- [[glossary/teacher-forced-top-1-agreement|teacher-forced top-1 agreement]] — 教示的トップ1一致率 (teacher-forced top-1 agreement)
 - [[glossary/Telomere|Telomere (reproduction counter)]] — テロメア（複製カウンター）
 - [[glossary/Temporal-Invariant|Temporal Invariant]] — 時間的不変条件
 - [[glossary/Temporal-Liquidity-Authorization|Temporal Liquidity Authorization]] — テンポラル・リクイディティ承認 (TLA)

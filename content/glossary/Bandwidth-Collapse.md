@@ -4,7 +4,7 @@ aliases:
   - 帯域幅崩壊
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **帯域幅崩壊**

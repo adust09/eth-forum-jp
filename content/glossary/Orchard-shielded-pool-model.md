@@ -5,7 +5,7 @@ aliases:
   - Orchard shielded pool
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **Orchardシールドプールモデル**
@@ -20,6 +20,7 @@ Zcashプロトコル仕様で定義されているプライバシー保護メカ
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-02-quantum-recoverability-formally-verified-in-lean-26324|Leanによる量子回復可能性の形式検証]]（2026-12-02）
 - [[posts/magicians-2026-06-15-perc20-private-token-standard-28796|pERC20: プライベートトークン標準]]（2026-06-15）
 
 ## 元の表記（英語）

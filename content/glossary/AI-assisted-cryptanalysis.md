@@ -4,7 +4,7 @@ aliases:
   - AI支援型暗号解読
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **AI支援型暗号解読**
