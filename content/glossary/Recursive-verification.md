@@ -4,7 +4,7 @@ aliases:
   - 再帰的検証 (Recursive Verification)
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **再帰的検証 (Recursive Verification)**

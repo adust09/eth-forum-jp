@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-01
+last_updated: 2026-12-04
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -20707,3 +20707,87 @@ description: |
 - auto_source_url: https://ethereum-magicians.org/t/p2p-networking-12-december-02-2026/30557
 - desc: |
   EthereumのP2Pネットワーキングに関する特定のプロトコルまたはイニシアチブ。Vlad氏によって提案または開発されている。
+
+## ACE-GF
+- ja: ACE-GF (Atomic Cryptographic Entity Generative Framework)
+- aliases: [Atomic Cryptographic Entity Generative Framework]
+- related: [cryptographic agility, post-quantum cryptography]
+- auto_added: 2026-12-04
+- auto_source_topic_id: 26330
+- auto_source_url: https://ethresear.ch/t/separating-identity-from-algorithm-ace-gf-and-cryptographic-agility-for-the-post-quantum-era/26330
+- desc: |
+  暗号学的アイデンティティと個別のアルゴリズムを分離し、単一のシークレットルートから決定論的かつ隔離されたキーを導出するフレームワーク。アルゴリズムの追加や耐量子移行においてアイデンティティを変更する必要をなくす。
+
+## Root Entropy Value
+- ja: ルートエントロピー値 (REV)
+- aliases: [REV]
+- related: [ACE-GF, hierarchical key derivation]
+- auto_added: 2026-12-04
+- auto_source_topic_id: 26330
+- auto_source_url: https://ethresear.ch/t/separating-identity-from-algorithm-ace-gf-and-cryptographic-agility-for-the-post-quantum-era/26330
+- desc: |
+  アイデンティティの根幹となる256ビットのランダム値。平文として保存されることはなく、資格情報から派生した鍵で暗号化されたシールドアーティファクトの内部にのみ存在する。
+
+## cryptographic agility
+- ja: 暗号学的アジリティ
+- related: [ACE-GF, post-quantum cryptography]
+- auto_added: 2026-12-04
+- auto_source_topic_id: 26330
+- auto_source_url: https://ethresear.ch/t/separating-identity-from-algorithm-ace-gf-and-cryptographic-agility-for-the-post-quantum-era/26330
+- desc: |
+  システム全体を変更することなく、暗号アルゴリズム（署名方式やハッシュ関数など）を新しいものに移行・換装できる特性。ポスト量子暗号への移行において重要な概念とされる。
+
+## sealed artifact
+- ja: シールドアーティファクト
+- related: [Root Entropy Value, Argon2id]
+- auto_added: 2026-12-04
+- auto_source_topic_id: 26330
+- auto_source_url: https://ethresear.ch/t/separating-identity-from-algorithm-ace-gf-and-cryptographic-agility-for-the-post-quantum-era/26330
+- desc: |
+  ルートエントロピー値などの機密データを、資格情報から派生した鍵を用いて暗号化および認証された状態で安全に保存するための構造化されたデータパッケージ。
+
+## proof of inference
+- ja: 推論証明 (proof of inference)
+- aliases: [proof of correct inference]
+- related: [zero-knowledge proof, verified inference]
+- auto_added: 2026-12-04
+- auto_source_topic_id: 26328
+- auto_source_url: https://ethresear.ch/t/how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic/26328
+- desc: |
+  機械学習モデルの推論計算が特定の回路やパイプラインに従って正確に実行されたことを検証するためのゼロ知識証明。
+
+## teacher-forced top-1 agreement
+- ja: 教示的トップ1一致率 (teacher-forced top-1 agreement)
+- related: [held-out argmax agreement]
+- auto_added: 2026-12-04
+- auto_source_topic_id: 26328
+- auto_source_url: https://ethresear.ch/t/how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic/26328
+- desc: |
+  浮動小数点モデルの正解コンテキストを入力した際、量子化された整数モデルの推論結果のグリード出力がトップ1で一致する割合。
+
+## BabyBear
+- ja: BabyBear素数体
+- related: [Mersenne-31, 31-bit prime fields]
+- auto_added: 2026-12-04
+- auto_source_topic_id: 26328
+- auto_source_url: https://ethresear.ch/t/how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic/26328
+- desc: |
+  SNARKやSTARKなどのゼロ知識証明システムで効率的な演算を行うために利用される、31ビットの特殊な素数体（p = 2^31 - 2^27 + 1）。
+
+## Mersenne-31
+- ja: Mersenne-31素数体
+- related: [BabyBear, 31-bit prime fields]
+- auto_added: 2026-12-04
+- auto_source_topic_id: 26328
+- auto_source_url: https://ethresear.ch/t/how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic/26328
+- desc: |
+  効率的なゼロ知識証明の構築に適した、メルセンヌ素数に基づく31ビットの有限体（p = 2^31 - 1）。
+
+## block-Hadamard
+- ja: ブロックアダマール変換 (block-Hadamard)
+- related: [Hadamard rotation]
+- auto_added: 2026-12-04
+- auto_source_topic_id: 26328
+- auto_source_url: https://ethresear.ch/t/how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic/26328
+- desc: |
+  ニューラルネットワークの量子化において、外れ値チャネルの影響を軽減し精度を維持するために適用される関数保存型の直交変換手法。

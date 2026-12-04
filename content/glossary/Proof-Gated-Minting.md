@@ -4,7 +4,7 @@ aliases:
   - 証明ゲート付きミント (Proof-Gated Minting)
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **証明ゲート付きミント (Proof-Gated Minting)**

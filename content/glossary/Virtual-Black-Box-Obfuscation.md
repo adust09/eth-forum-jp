@@ -5,7 +5,7 @@ aliases:
   - VBB-lite
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **仮想ブラックボックス難読化 (VBB-lite)**

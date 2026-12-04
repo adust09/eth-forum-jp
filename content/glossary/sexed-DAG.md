@@ -4,7 +4,7 @@ aliases:
   - 性別付きDAG (sexed DAG)
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **性別付きDAG (sexed DAG)**

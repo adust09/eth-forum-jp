@@ -4,7 +4,7 @@ aliases:
   - EmergencyStateChanged（緊急状態変更イベント）
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **EmergencyStateChanged（緊急状態変更イベント）**

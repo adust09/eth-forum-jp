@@ -5,7 +5,7 @@ aliases:
   - Per-share dividend
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **1株当たり配当額 (スケール込み)**

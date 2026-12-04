@@ -5,7 +5,7 @@ aliases:
   - TCB
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **信頼された計算基盤 (TCB)**
@@ -19,7 +19,7 @@ date: '2026-12-01'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-02-quantum-recoverability-formally-verified-in-lean-26324|Leanによる量子回復可能性の形式検証]]（2026-12-02）
 
 ## 元の表記（英語）
 

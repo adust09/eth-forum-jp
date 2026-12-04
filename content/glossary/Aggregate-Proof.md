@@ -4,7 +4,7 @@ aliases:
   - 集約証明
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **集約証明**

@@ -6,7 +6,7 @@ aliases:
   - bpo2
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **BPO (Blob Pre-Confirmation)**

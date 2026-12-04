@@ -6,7 +6,7 @@ aliases:
   - ZK proof
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **ゼロ知識証明**
@@ -21,6 +21,7 @@ date: '2026-12-01'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-03-how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic-26328|整数LLMの忠実度はどれほどか？シフト演算のみの整数演算を用いた TinyLlama-1.1B での事前登録済み測定]]（2026-12-03）
 - [[posts/magicians-2026-11-28-erc-8524-cryptographic-proof-attachment-30541|ERC-8524: 暗号証明のアタッチメント]]（2026-11-28）
 - [[posts/magicians-2026-11-28-erc-8525-fhe-interaction-framework-fhe-if-30542|ERC-8525: FHEインタラクションフレームワーク (FHE-IF)]]（2026-11-28）
 - [[posts/magicians-2026-11-20-erc-8507-agent-allowlist-framework-aaf-30456|ERC-8507: エージェント許可リストフレームワーク (AAF)]]（2026-11-20）

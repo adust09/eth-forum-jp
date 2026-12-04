@@ -4,7 +4,7 @@ aliases:
   - EIP編集オフィスアワー
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **EIP編集オフィスアワー**

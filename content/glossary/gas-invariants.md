@@ -4,7 +4,7 @@ aliases:
   - ガス不変量
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **ガス不変量**

@@ -4,7 +4,7 @@ aliases:
   - 休眠状態
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **休眠状態**

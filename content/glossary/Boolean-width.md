@@ -5,7 +5,7 @@ aliases:
   - w_a
 tags:
   - glossary
-date: '2026-12-01'
+date: '2026-12-04'
 ---
 
 **ブーリアン幅**
