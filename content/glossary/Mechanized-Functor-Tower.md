@@ -4,7 +4,7 @@ aliases:
   - 機械化された関手塔 (Mechanized Functor Tower)
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **機械化された関手塔 (Mechanized Functor Tower)**

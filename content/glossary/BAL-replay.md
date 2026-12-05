@@ -4,7 +4,7 @@ aliases:
   - BALリプレイ (Block Access List リプレイ)
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **BALリプレイ (Block Access List リプレイ)**

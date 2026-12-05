@@ -4,7 +4,7 @@ aliases:
   - 加重ビザンチンフォールトトレランス (Weighted BFT)
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **加重ビザンチンフォールトトレランス (Weighted BFT)**

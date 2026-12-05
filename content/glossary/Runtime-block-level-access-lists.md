@@ -5,7 +5,7 @@ aliases:
   - BALs
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **ランタイムブロックレベルアクセスリスト**
@@ -21,6 +21,7 @@ EIP-7999の下で、実行およびステートアクティビティによって
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-04-post-quantum-stealth-payments-after-glamsterdam-measured-erc-8441-costs-and-a-one-slot-registry-commitment-26337|Glamsterdam後のポスト量子ステルス決済：測定されたERC-8441のコストと1スロットのレジストリコミットメント]]（2026-12-04）
 - [[posts/magicians-2026-11-25-ethlabs-position-on-glamsterdam-30518|Ethlabsのグラムステルダムに関する見解]]（2026-11-25）
 - [[posts/magicians-2026-10-09-eip-8247-ancestor-indexed-bals-29926|EIP-8247: 祖先インデックス付きBAL]]（2026-10-09）
 - [[posts/ethresear-2026-09-21-post-glamsterdam-one-dimensional-fee-market-and-comparison-with-eip-7999-26062|ポスト・グラムステルダムの一次元手数料市場とEIP-7999との比較]]（2026-09-21）

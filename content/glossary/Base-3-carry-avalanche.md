@@ -4,7 +4,7 @@ aliases:
   - 基数3桁上げ連鎖 (Base-3 carry avalanche)
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **基数3桁上げ連鎖 (Base-3 carry avalanche)**

@@ -5,7 +5,7 @@ aliases:
   - Multi-Party Computation
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **MPC (マルチパーティ計算)**

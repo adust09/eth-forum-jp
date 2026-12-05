@@ -7,7 +7,7 @@ aliases:
   - Checked α
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **チェック済み算術型 (EthCLLib)**

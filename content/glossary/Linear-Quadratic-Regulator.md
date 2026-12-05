@@ -5,7 +5,7 @@ aliases:
   - LQR
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **線形二次レギュレータ (LQR)**

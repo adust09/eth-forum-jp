@@ -6,7 +6,7 @@ aliases:
   - Associate EIP Editors
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **EIPエディター**

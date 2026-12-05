@@ -6,7 +6,7 @@ aliases:
   - warm access costs
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **コールド/ウォームアクセスコスト**

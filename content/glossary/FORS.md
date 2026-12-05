@@ -5,7 +5,7 @@ aliases:
   - Forest of Random Subsets
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **FORS（フォレスト・オブ・ランダム・サブセット）**

@@ -5,7 +5,7 @@ aliases:
   - Rollup Improvement Proposal
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **Rollup Improvement Proposal (RIP)**
