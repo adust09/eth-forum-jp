@@ -4,7 +4,7 @@ aliases:
   - 非系統的MDSパンクチャリング (Non-Systematic MDS Puncturing)
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **非系統的MDSパンクチャリング (Non-Systematic MDS Puncturing)**

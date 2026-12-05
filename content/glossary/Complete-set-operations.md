@@ -6,7 +6,7 @@ aliases:
   - merge
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **完全セット操作**

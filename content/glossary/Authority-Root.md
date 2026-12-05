@@ -4,7 +4,7 @@ aliases:
   - 権限ルート
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **権限ルート**

@@ -5,7 +5,7 @@ aliases:
   - ZK-LLM Inference Proofs
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **LLM推論のゼロ知識証明**

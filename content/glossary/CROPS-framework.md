@@ -5,7 +5,7 @@ aliases:
   - CROPS dimension
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **CROPSフレームワーク**

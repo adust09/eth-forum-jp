@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -1210,6 +1210,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Merkle-Patricia-Trie|Merkle-Patricia Trie]] — マークルパトリシアトライ (MPT)
 - [[glossary/Mersenne-31|Mersenne-31]] — Mersenne-31素数体
 - [[glossary/Mesh-sync-protocol|Mesh sync protocol]] — メッシュ同期プロトコル
+- [[glossary/meta-address|meta-address]] — メタアドレス
 - [[glossary/MetadataSet|MetadataSet (event)]] — MetadataSet（イベント）
 - [[glossary/metering-design|metering design]] — メータリング設計
 - [[glossary/metering-layer|metering layer]] — 計測レイヤー
@@ -1664,6 +1665,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Reference-Relative-Slippage-Bounds|Reference-Relative Slippage Bounds]] — 参照相対スリッページ制限
 - [[glossary/register-confirmed-holder-record|register-confirmed holder record]] — レジスタで確認されたホルダー記録
 - [[glossary/Registration-gap|Registration gap]] — 登録ギャップ
+- [[glossary/registry-commitment|registry commitment]] — レジストリコミットメント
 - [[glossary/Registry-bound-statement|Registry-bound statement]] — レジストリ結合型ステートメント
 - [[glossary/Regulated-Agent-Mandate|Regulated Agent Mandate]] — 規制されたエージェントの委任 (ERC-8226)
 - [[glossary/Regulated-Asset-Claim|Regulated Asset Claim]] — 規制資産クレーム
@@ -1967,6 +1969,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Stealth-Attribute-Based-Broadcast-Encryption|Stealth Attribute-Based Broadcast Encryption]] — ステルス属性ベースブロードキャスト暗号 (Stealth ABBE)
 - [[glossary/stealth-meta-address|stealth meta-address]] — ステルスメタアドレス
 - [[glossary/Stealth-Name-Resolution|Stealth Name Resolution]] — ステルス名解決
+- [[glossary/stealth-payments|stealth payments]] — ステルス決済
 - [[glossary/Steganographic-Point-Obfuscation|Steganographic Point Obfuscation]] — ステガノグラフィック点難読化
 - [[glossary/Stem|Stem (EIP-8297)]] — ステム (EIP-8297)
 - [[glossary/Stepwise-approach|Stepwise approach]] — ステップワイズアプローチ

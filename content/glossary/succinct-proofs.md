@@ -4,7 +4,7 @@ aliases:
   - 簡潔な証明
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **簡潔な証明**

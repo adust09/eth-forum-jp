@@ -4,7 +4,7 @@ aliases:
   - Devcon都市名
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **Devcon都市名**

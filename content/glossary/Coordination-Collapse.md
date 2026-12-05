@@ -4,7 +4,7 @@ aliases:
   - 協調崩壊
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **協調崩壊**

@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -20791,3 +20791,30 @@ description: |
 - auto_source_url: https://ethresear.ch/t/how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic/26328
 - desc: |
   ニューラルネットワークの量子化において、外れ値チャネルの影響を軽減し精度を維持するために適用される関数保存型の直交変換手法。
+
+## stealth payments
+- ja: ステルス決済
+- related: [stealth address, ERC-5564]
+- auto_added: 2026-12-05
+- auto_source_topic_id: 26337
+- auto_source_url: https://ethresear.ch/t/post-quantum-stealth-payments-after-glamsterdam-measured-erc-8441-costs-and-a-one-slot-registry-commitment/26337
+- desc: |
+  受取人のプライバシーを保護するために、送信者が毎回一意の使い捨てアドレス（ステルスアドレス）を生成して送金を行う仕組み。ブロックチェーン上の取引履歴から受取人の身元や残高が追跡されるのを防ぐために利用される。
+
+## meta-address
+- ja: メタアドレス
+- related: [stealth address, ERC-6538]
+- auto_added: 2026-12-05
+- auto_source_topic_id: 26337
+- auto_source_url: https://ethresear.ch/t/post-quantum-stealth-payments-after-glamsterdam-measured-erc-8441-costs-and-a-one-slot-registry-commitment/26337
+- desc: |
+  ステルスアドレスの生成に必要な公開鍵やビュータグなどを束ねた識別子であり、受取人が自身の公開プロフィールとして事前にレジストリに登録しておく情報。送信者はこのメタアドレスを参照して毎回異なるワンタイムアドレスを派生させる。
+
+## registry commitment
+- ja: レジストリコミットメント
+- related: [commitment tree, state expiry]
+- auto_added: 2026-12-05
+- auto_source_topic_id: 26337
+- auto_source_url: https://ethresear.ch/t/post-quantum-stealth-payments-after-glamsterdam-measured-erc-8441-costs-and-a-one-slot-registry-commitment/26337
+- desc: |
+  オンチェーンのレジストリに大容量のデータを直接保存する代わりにハッシュ値（コミットメント）のみを記録し、実際のデータ本体はログやオフチェーンに逃がすことでストレージコストを大幅に削減する設計パターン。

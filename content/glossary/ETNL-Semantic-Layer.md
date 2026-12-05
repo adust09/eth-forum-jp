@@ -5,7 +5,7 @@ aliases:
   - Execution Trace Normalization Layer
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **ETNLセマンティックレイヤー (実行トレース正規化レイヤー)**

@@ -5,7 +5,7 @@ aliases:
   - Encrypted Execution Payloads
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **事前シード型暗号化実行ペイロード**

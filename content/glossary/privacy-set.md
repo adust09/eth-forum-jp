@@ -4,7 +4,7 @@ aliases:
   - プライバシーセット
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **プライバシーセット**
@@ -18,7 +18,7 @@ date: '2026-12-04'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-03-a-quantum-adversary-shrinks-tornado-cash-anonymity-set-by-7x-26329|量子敵対者が Tornado Cash の匿名セットを 7 倍縮小させる]]（2026-12-03）
 
 ## 元の表記（英語）
 

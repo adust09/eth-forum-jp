@@ -4,7 +4,7 @@ aliases:
   - 段階的廃止
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **段階的廃止**

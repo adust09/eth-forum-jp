@@ -5,7 +5,7 @@ aliases:
   - Post-Quantum Ethereum
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **耐量子イーサリアム (PQ Ethereum)**

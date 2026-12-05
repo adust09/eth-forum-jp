@@ -5,7 +5,7 @@ aliases:
   - KZG
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **KZGコミットメント**
@@ -19,6 +19,7 @@ date: '2026-12-04'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-03-a-quantum-adversary-shrinks-tornado-cash-anonymity-set-by-7x-26329|量子敵対者が Tornado Cash の匿名セットを 7 倍縮小させる]]（2026-12-03）
 - [[posts/ethresear-2026-11-18-reveal-a-key-not-a-payload-sending-the-epbs-payload-before-the-reveal-26264|ペイロードではなく鍵を公開する：公開前にePBSペイロードを送信する]]（2026-11-18）
 - [[posts/magicians-2026-11-01-eip-8479-post-quantum-peerdas-and-variable-size-blobs-30167|EIP-8479: 量子耐性PeerDASと可変サイズブロブ]]（2026-11-01）
 - [[posts/ethresear-2026-09-03-rowdas-eip-8371-distributed-blob-reconstruction-measured-25897|RowDAS (EIP-8371): 分散型ブロブ再構築、測定済み]]（2026-09-03）

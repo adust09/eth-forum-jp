@@ -4,7 +4,7 @@ aliases:
   - 再帰的STARKトランザクション事前承認
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **再帰的STARKトランザクション事前承認**

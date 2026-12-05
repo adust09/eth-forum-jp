@@ -4,7 +4,7 @@ aliases:
   - グロアス (Gloas)
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **グロアス (Gloas)**

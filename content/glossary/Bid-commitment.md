@@ -4,7 +4,7 @@ aliases:
   - ビッドコミットメント (Bid commitment)
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **ビッドコミットメント (Bid commitment)**

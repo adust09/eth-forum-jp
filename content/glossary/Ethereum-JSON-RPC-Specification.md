@@ -4,7 +4,7 @@ aliases:
   - Ethereum JSON-RPC仕様
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **Ethereum JSON-RPC仕様**

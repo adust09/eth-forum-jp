@@ -4,7 +4,7 @@ aliases:
   - Sumcheck次数
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **Sumcheck次数**

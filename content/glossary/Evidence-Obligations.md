@@ -4,7 +4,7 @@ aliases:
   - 証拠義務
 tags:
   - glossary
-date: '2026-12-04'
+date: '2026-12-05'
 ---
 
 **証拠義務**
