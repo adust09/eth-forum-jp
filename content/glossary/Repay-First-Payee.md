@@ -5,7 +5,7 @@ aliases:
   - Agent Repay-First Payee
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **返済優先受取人 (Repay-First Payee)**

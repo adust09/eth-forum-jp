@@ -5,7 +5,7 @@ aliases:
   - Execution Layer Breakout
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **ELブレイクアウト（実行層ブレイクアウト）**

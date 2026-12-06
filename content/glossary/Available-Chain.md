@@ -4,7 +4,7 @@ aliases:
   - 利用可能なチェーン（Available Chain）
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **利用可能なチェーン（Available Chain）**

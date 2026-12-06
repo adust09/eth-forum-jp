@@ -6,7 +6,7 @@ aliases:
   - Builder
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **ブロック構築**
@@ -22,6 +22,7 @@ date: '2026-12-05'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-05-state-of-stealth-payment-readiness-across-22-ethereum-wallets-26345|22種類のイーサリアムウォレットにおけるステルス決済の対応状況]]（2026-12-05）
 - [[posts/ethresear-2026-11-27-paths-to-post-quantum-execution-in-hegota-an-experimental-comparison-26304|Hegotáにおけるポスト量子実行への道筋：実験的比較]]（2026-11-27）
 - [[posts/magicians-2026-11-27-erc-8519-post-quantum-validator-and-builder-keystore-30525|ERC-8519: ポスト量子バリデータおよびビルダーのキーストア]]（2026-11-27）
 - [[posts/ethresear-2026-11-25-focil-and-ethereums-pq-transition-26292|FOCILとイーサリアムのPQ移行]]（2026-11-25）

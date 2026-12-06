@@ -4,7 +4,7 @@ aliases:
   - 離散対数
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **離散対数**
@@ -18,6 +18,7 @@ date: '2026-12-05'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-05-state-of-stealth-payment-readiness-across-22-ethereum-wallets-26345|22種類のイーサリアムウォレットにおけるステルス決済の対応状況]]（2026-12-05）
 - [[posts/ethresear-2026-12-03-a-quantum-adversary-shrinks-tornado-cash-anonymity-set-by-7x-26329|量子敵対者が Tornado Cash の匿名セットを 7 倍縮小させる]]（2026-12-03）
 
 ## 元の表記（英語）

@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -20818,3 +20818,69 @@ description: |
 - auto_source_url: https://ethresear.ch/t/post-quantum-stealth-payments-after-glamsterdam-measured-erc-8441-costs-and-a-one-slot-registry-commitment/26337
 - desc: |
   オンチェーンのレジストリに大容量のデータを直接保存する代わりにハッシュ値（コミットメント）のみを記録し、実際のデータ本体はログやオフチェーンに逃がすことでストレージコストを大幅に削減する設計パターン。
+
+## MIGRA
+- ja: MIGRA
+- related: [post-quantum reserve, MODE_PQ]
+- auto_added: 2026-12-06
+- auto_source_topic_id: 26347
+- auto_source_url: https://ethresear.ch/t/a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts/26347
+- desc: |
+  アカウントのアドレスを変更することなく、古典的な署名方式からポスト量子暗号による承認方式へと永久に切り替えるためのチェーン非依存の操作。
+
+## MODE_PQ
+- ja: MODE_PQ
+- related: [MIGRA, post-quantum reserve]
+- auto_added: 2026-12-06
+- auto_source_topic_id: 26347
+- auto_source_url: https://ethresear.ch/t/a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts/26347
+- desc: |
+  ネットワークコピーにおいて、古典的な署名パスをすべて無効化し、ポスト量子暗号による承認モードへと恒久的に移行した状態を示すフラグまたはステータス。
+
+## quantum canary
+- ja: 量子カナリア
+- related: [post-quantum, MIGRA]
+- auto_added: 2026-12-06
+- auto_source_topic_id: 26347
+- auto_source_url: https://ethresear.ch/t/a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts/26347
+- desc: |
+  量子コンピュータの脅威を自動的に検知して量子耐性への移行を促す仕組みのことで、現状の設計には自動的なものは存在せず、ユーザーの判断による手動の移行が必要となる。
+
+## ACVP
+- ja: ACVP (Automated Cryptographic Validation Protocol)
+- aliases: [Automated Cryptographic Validation Protocol]
+- related: [SLH-DSA, FIPS 205]
+- auto_added: 2026-12-06
+- auto_source_topic_id: 26347
+- auto_source_url: https://ethresear.ch/t/a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts/26347
+- desc: |
+  NISTが提供する自動暗号検証プロトコルであり、実装の正当性をテストするためにSLH-DSAなどの検証器のテストベクトルとして利用される。
+
+## stealth address
+- ja: ステルスアドレス (stealth address)
+- aliases: [stealth addresses]
+- related: [erc-5564, erc-6538]
+- auto_added: 2026-12-06
+- auto_source_topic_id: 26345
+- auto_source_url: https://ethresear.ch/t/state-of-stealth-payment-readiness-across-22-ethereum-wallets/26345
+- desc: |
+  送信者が受取人の公開鍵から毎回異なる一意のワンタイムアドレスを生成し、プライバシーを保護しながら送受信を行う仕組みです。
+
+## erc-8441
+- ja: ERC-8441
+- related: [erc-5564, post-quantum]
+- auto_added: 2026-12-06
+- auto_source_topic_id: 26345
+- auto_source_url: https://ethresear.ch/t/state-of-stealth-payment-readiness-across-22-ethereum-wallets/26345
+- desc: |
+  ML-KEM-768とsecp256k1を組み合わせたハイブリッド方式により、将来の量子コンピューター攻撃に対する耐性を持たせたステルスアドレスのアナウンス拡張提案です。
+
+## announcer
+- ja: アナウンサー (announcer)
+- aliases: [canonical announcer]
+- related: [erc-5564, stealth address]
+- auto_added: 2026-12-06
+- auto_source_topic_id: 26345
+- auto_source_url: https://ethresear.ch/t/state-of-stealth-payment-readiness-across-22-ethereum-wallets/26345
+- desc: |
+  ステルスアドレス送金時に、受取人がオンチェーンでトランザクションを検知できるように公開アナウンスメントを発行・記録するためのコントラクトやモジュールです。

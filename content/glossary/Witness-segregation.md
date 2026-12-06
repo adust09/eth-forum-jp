@@ -4,7 +4,7 @@ aliases:
   - 証人分離 (Witness segregation)
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **証人分離 (Witness segregation)**

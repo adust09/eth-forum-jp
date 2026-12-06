@@ -5,7 +5,7 @@ aliases:
   - VOPS
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **バリディティオンリー部分ステートレス性 (VOPS)**
