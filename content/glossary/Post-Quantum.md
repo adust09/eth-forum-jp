@@ -5,7 +5,7 @@ aliases:
   - PQ
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **ポスト量子 (PQ)**
@@ -18,6 +18,8 @@ date: '2026-12-05'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-05-a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts-26347|Ethereumアカウント向けの単体SLH-DSA検証器と休眠型ポスト量子リザーブ]]（2026-12-05）
+- [[posts/ethresear-2026-12-05-state-of-stealth-payment-readiness-across-22-ethereum-wallets-26345|22種類のイーサリアムウォレットにおけるステルス決済の対応状況]]（2026-12-05）
 - [[posts/magicians-2026-12-03-eip-8530-post-quantum-consensus-signatures-30592|EIP-8530: ポスト量子コンセンサス署名]]（2026-12-03）
 - [[posts/ethresear-2026-12-02-quantum-recoverability-formally-verified-in-lean-26324|Leanによる量子回復可能性の形式検証]]（2026-12-02）
 - [[posts/magicians-2026-11-30-eip-editing-office-hour-eip-erc-meeting-121-december-1-2026-30553|EIP編集オフィスアワー（EIP + ERC）ミーティング #121、2026年12月1日]]（2026-11-30）

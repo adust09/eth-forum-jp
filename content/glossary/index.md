@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -50,6 +50,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/action-taxonomy|action taxonomy]] — アクション分類体系
 - [[glossary/Action-scoped|Action-scoped]] — アクションスコープ
 - [[glossary/Active-state|Active state]] — アクティブステート
+- [[glossary/ACVP|ACVP]] — ACVP (Automated Cryptographic Validation Protocol)
 - [[glossary/adaptive-curve-rate-model|adaptive curve rate model]] — 適応曲線金利モデル
 - [[glossary/adaptor-signatures|adaptor signatures]] — アダプター署名
 - [[glossary/Address-poisoning|Address poisoning]] — アドレスポイズニング
@@ -133,6 +134,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/anchoring|anchoring]] — アンカリング
 - [[glossary/Announcement-event|Announcement event]] — Announcementイベント
 - [[glossary/announcement-reference|announcement reference]] — アナウンスメント参照
+- [[glossary/announcer|announcer]] — アナウンサー (announcer)
 - [[glossary/Anonymous-transaction|Anonymous transaction]] — 匿名トランザクション
 - [[glossary/Anti-ossification-incentives|Anti-ossification incentives]] — オシフィケーション防止インセンティブ
 - [[glossary/app-chain|app chain]] — アプリケーションチェーン
@@ -727,6 +729,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/ERC-8049|ERC-8049]] — ERC-8049
 - [[glossary/ERC-8263|ERC-8263]] — ERC-8263 (オンチェーン証明レイヤー)
 - [[glossary/ERC-8278|ERC-8278]] — ERC-8278 (サービス支払いルート)
+- [[glossary/erc-8441|erc-8441]] — ERC-8441
 - [[glossary/ERC-8451|ERC-8451]] — ERC-8451
 - [[glossary/ERC-8517|ERC-8517]] — ERC-8517
 - [[glossary/Escalating-gas-for-repeated-calls|Escalating gas for repeated calls]] — 繰り返し呼び出しに対するガス料金エスカレーション
@@ -1222,6 +1225,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/MEV-opportunity-attribution-problem|MEV opportunity attribution problem]] — MEV機会帰属問題
 - [[glossary/Microstructure-Design|Microstructure Design]] — マイクロストラクチャー設計
 - [[glossary/mid-session-choice-mutability|mid-session choice mutability]] — セッション中選択変更可能性
+- [[glossary/MIGRA|MIGRA]] — MIGRA
 - [[glossary/Migration-Guard|Migration Guard]] — マイグレーションガード
 - [[glossary/minAmountOut|minAmountOut]] — 最小出力量 (minAmountOut)
 - [[glossary/minHash|minHash]] — minHash (ミニハッシュ)
@@ -1238,6 +1242,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/ML-KEM-768|ML-KEM-768]] — ML-KEM-768
 - [[glossary/Mode-0-wrapper|Mode 0 wrapper]] — モード0ラッパー
 - [[glossary/Mode-1-wrapper|Mode 1 wrapper]] — モード1ラッパー
+- [[glossary/MODEPQ|MODE_PQ]] — MODE_PQ
 - [[glossary/Modular-smart-accounts|Modular smart accounts]] — モジュラー型スマートアカウント (Modular Smart Accounts)
 - [[glossary/Modular-Trust-Architecture|Modular Trust Architecture]] — モジュラー信頼アーキテクチャ
 - [[glossary/Module|Module]] — モジュール
@@ -1613,6 +1618,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Quadratic-Concentration-Reserve|Quadratic Concentration Reserve]] — 二次集中化準備金
 - [[glossary/quantum-attack|quantum attack]] — 量子攻撃
 - [[glossary/Quantum-Bridge-Shield|Quantum Bridge Shield]] — 量子ブリッジシールド
+- [[glossary/quantum-canary|quantum canary]] — 量子カナリア
 - [[glossary/Quantum-emergency|Quantum emergency]] — 量子緊急事態
 - [[glossary/Quantum-preimage|Quantum preimage]] — 量子的原像（耐性）
 - [[glossary/Quantum-Random-Oracle-Model|Quantum Random Oracle Model]] — 量子ランダムオラクルモデル（QROM）
@@ -1965,6 +1971,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Static-control-flow|Static control flow]] — 静的制御フロー
 - [[glossary/Static-data|Static data]] — 静的データ
 - [[glossary/Static-Data-Component|Static-Data Component]] — 静的データコンポーネント (Static-Data Component)
+- [[glossary/stealth-address|stealth address]] — ステルスアドレス (stealth address)
 - [[glossary/Stealth-Address-Protocol|Stealth Address Protocol]] — ステルスアドレスプロトコル (SAP)
 - [[glossary/Stealth-Attribute-Based-Broadcast-Encryption|Stealth Attribute-Based Broadcast Encryption]] — ステルス属性ベースブロードキャスト暗号 (Stealth ABBE)
 - [[glossary/stealth-meta-address|stealth meta-address]] — ステルスメタアドレス

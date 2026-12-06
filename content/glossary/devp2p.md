@@ -4,7 +4,7 @@ aliases:
   - devp2p (Ethereum P2Pネットワークプロトコル)
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **devp2p (Ethereum P2Pネットワークプロトコル)**

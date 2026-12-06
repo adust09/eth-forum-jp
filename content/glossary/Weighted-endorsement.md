@@ -4,7 +4,7 @@ aliases:
   - 加重型承認 (Weighted endorsement)
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **加重型承認 (Weighted endorsement)**

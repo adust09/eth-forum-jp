@@ -5,7 +5,7 @@ aliases:
   - Elliptic Curve Diffie-Hellman
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **楕円曲線ディフィー・ヘルマン鍵共有 (ECDH)**
@@ -19,6 +19,7 @@ date: '2026-12-05'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-05-state-of-stealth-payment-readiness-across-22-ethereum-wallets-26345|22種類のイーサリアムウォレットにおけるステルス決済の対応状況]]（2026-12-05）
 - [[posts/magicians-2026-11-14-update-patching-the-stateful-tier-1-error-caching-vulnerability-via-half-radius-i-entropy-new-ethereum-2-0-use-cases-30397|更新: 半径ξ_iエントロピーと新たなEthereum 2.0ユースケースによるステートフルなTier-1エラーキャッシュ脆弱性のパッチ適用]]（2026-11-14）
 - [[posts/magicians-2026-10-17-post-quantum-stateless-steganography-mtu-bounds-bridging-p2p-censorship-resistance-to-quantum-networks-29995|ポスト量子ステートレスステガノグラフィーとMTU境界：P2P検閲耐性を量子ネットワークへ橋渡しする]]（2026-10-17）
 

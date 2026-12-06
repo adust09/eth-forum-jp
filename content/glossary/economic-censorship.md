@@ -4,7 +4,7 @@ aliases:
   - 経済的検閲
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **経済的検閲**

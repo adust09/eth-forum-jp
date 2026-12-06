@@ -4,7 +4,7 @@ aliases:
   - 実行API (Execution APIs)
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **実行API (Execution APIs)**
@@ -18,7 +18,7 @@ Ethereumの実行層（Execution Layer）とやり取りするためのAPI群。
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-05-state-of-stealth-payment-readiness-across-22-ethereum-wallets-26345|22種類のイーサリアムウォレットにおけるステルス決済の対応状況]]（2026-12-05）
 
 ## 元の表記（英語）
 

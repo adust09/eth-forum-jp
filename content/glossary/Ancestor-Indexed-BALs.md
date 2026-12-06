@@ -4,7 +4,7 @@ aliases:
   - 祖先インデックス付きBALs
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **祖先インデックス付きBALs**

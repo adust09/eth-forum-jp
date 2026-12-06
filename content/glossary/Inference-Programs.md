@@ -6,7 +6,7 @@ aliases:
   - Actually Smart Contracts
 tags:
   - glossary
-date: '2026-12-05'
+date: '2026-12-06'
 ---
 
 **推論プログラム**
