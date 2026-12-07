@@ -5,7 +5,7 @@ aliases:
   - SCRNNs
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **化学量論的制約付きリカレントニューラルネットワーク (SCRNNs)**

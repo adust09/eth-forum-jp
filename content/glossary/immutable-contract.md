@@ -4,7 +4,7 @@ aliases:
   - 不変コントラクト
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **不変コントラクト**
@@ -18,6 +18,7 @@ date: '2026-12-06'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-06-does-smart-contracts-concept-still-make-sense-26357|スマートコントラクトという概念はまだ意味を持つのか？]]（2026-12-06）
 - [[posts/ethresear-2026-10-08-exposing-an-isa-for-post-quantum-proofs-on-ethereum-26136|Ethereumにおけるポスト量子証明のためのISA公開]]（2026-10-08）
 
 ## 元の表記（英語）

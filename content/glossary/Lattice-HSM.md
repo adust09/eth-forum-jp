@@ -4,7 +4,7 @@ aliases:
   - 格子HSM (Hardware Security Module)
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **格子HSM (Hardware Security Module)**

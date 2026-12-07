@@ -5,7 +5,7 @@ aliases:
   - Payload Propagation Time
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **ペイロード転送時間**

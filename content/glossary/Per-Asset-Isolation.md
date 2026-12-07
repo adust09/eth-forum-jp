@@ -5,7 +5,7 @@ aliases:
   - isolation of unconnected domains
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **アセットごとの分離**

@@ -5,7 +5,7 @@ aliases:
   - AOB
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **アトミック・オーナーシップ・ブロックチェーン（AOB）**

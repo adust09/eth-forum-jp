@@ -5,7 +5,7 @@ aliases:
   - DS
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **分散型ステート**
