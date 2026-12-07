@@ -4,7 +4,7 @@ aliases:
   - 強制退出
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **強制退出**

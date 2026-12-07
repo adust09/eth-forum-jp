@@ -5,7 +5,7 @@ aliases:
   - QROM
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **量子ランダムオラクルモデル（QROM）**

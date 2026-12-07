@@ -4,7 +4,7 @@ aliases:
   - EVM64命令セット
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **EVM64命令セット**

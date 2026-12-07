@@ -5,7 +5,7 @@ aliases:
   - application space
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **論理的アプリケーションスペース**

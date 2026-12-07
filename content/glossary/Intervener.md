@@ -4,7 +4,7 @@ aliases:
   - 介入者
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **介入者**

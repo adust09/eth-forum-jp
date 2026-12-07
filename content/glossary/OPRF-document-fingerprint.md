@@ -4,7 +4,7 @@ aliases:
   - OPRF文書フィンガープリント（OPRF document fingerprint）
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **OPRF文書フィンガープリント（OPRF document fingerprint）**

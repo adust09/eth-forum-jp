@@ -4,7 +4,7 @@ aliases:
   - BLS12曲線
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **BLS12曲線**

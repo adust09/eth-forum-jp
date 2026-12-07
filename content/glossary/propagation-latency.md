@@ -4,7 +4,7 @@ aliases:
   - 伝播遅延
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **伝播遅延**

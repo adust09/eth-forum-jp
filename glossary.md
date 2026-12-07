@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -20884,3 +20884,21 @@ description: |
 - auto_source_url: https://ethresear.ch/t/state-of-stealth-payment-readiness-across-22-ethereum-wallets/26345
 - desc: |
   ステルスアドレス送金時に、受取人がオンチェーンでトランザクションを検知できるように公開アナウンスメントを発行・記録するためのコントラクトやモジュールです。
+
+## Permit2
+- ja: Permit2
+- related: [EIP-2612, permit]
+- auto_added: 2026-12-07
+- auto_source_topic_id: 26358
+- auto_source_url: https://ethresear.ch/t/in-place-account-migration-leaves-ecdsa-authority-alive-in-tokens-seaport-and-safe-a-behavioral-census/26358
+- desc: |
+  Uniswapによって開発されたトークン承認管理システム。安全かつ柔軟なオフチェーン署名によるトークン転送や期限付き許可を複数のコントラクト間で共有できるようにする。
+
+## EIP-8151
+- ja: EIP-8151
+- related: [ecrecover, EIP-7702]
+- auto_added: 2026-12-07
+- auto_source_topic_id: 26358
+- auto_source_url: https://ethresear.ch/t/in-place-account-migration-leaves-ecdsa-authority-alive-in-tokens-seaport-and-safe-a-behavioral-census/26358
+- desc: |
+  アカウントがコードを持っている場合にecrecoverの挙動を制限し、量子耐性への移行期における脆弱性を防ぐための提案。

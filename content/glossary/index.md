@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -658,6 +658,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/EIP-7702|EIP-7702]] — EIP-7702
 - [[glossary/EIP-7928|EIP-7928]] — EIP-7928
 - [[glossary/EIP-8037|EIP-8037]] — EIP-8037 (二次元ガス)
+- [[glossary/EIP-8151|EIP-8151]] — EIP-8151
 - [[glossary/EIP-8288|EIP-8288]] — EIP-8288
 - [[glossary/EIP-8363|EIP-8363]] — EIP-8363
 - [[glossary/EIP-8411|EIP-8411]] — EIP-8411
@@ -1451,6 +1452,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Permissioned-Token|Permissioned Token]] — パーミッションドトークン
 - [[glossary/Permissionless-authenticators|Permissionless authenticators]] — パーミッションレス・オーセンティケーター
 - [[glossary/permissionlessness|permissionlessness]] — パーミッションレス性
+- [[glossary/Permit2|Permit2]] — Permit2
 - [[glossary/persistence-diagram|persistence diagram]] — パーシステンス図
 - [[glossary/persistent-homology|persistent homology]] — パーシステントホモロジー
 - [[glossary/Persistent-Identity-Token|Persistent Identity Token]] — 永続的アイデンティティトークン (PIP)

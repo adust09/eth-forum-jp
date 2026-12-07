@@ -4,7 +4,7 @@ aliases:
   - 集約された証明の伝播 (Aggregated Proof Propagation)
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **集約された証明の伝播 (Aggregated Proof Propagation)**

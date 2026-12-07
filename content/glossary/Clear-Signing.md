@@ -4,7 +4,7 @@ aliases:
   - クリア署名
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **クリア署名**

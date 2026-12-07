@@ -4,7 +4,7 @@ aliases:
   - PropAMM (プロップAMM)
 tags:
   - glossary
-date: '2026-12-06'
+date: '2026-12-07'
 ---
 
 **PropAMM (プロップAMM)**
