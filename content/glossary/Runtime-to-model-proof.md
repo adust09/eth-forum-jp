@@ -5,7 +5,7 @@ aliases:
   - runtime_link
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **ランタイム・モデル間証明**

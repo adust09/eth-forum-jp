@@ -4,7 +4,7 @@ aliases:
   - 管理的無効化 (Administrative invalidation)
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **管理的無効化 (Administrative invalidation)**

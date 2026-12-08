@@ -4,7 +4,7 @@ aliases:
   - 署名集約
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **署名集約**

@@ -4,7 +4,7 @@ aliases:
   - 減衰再委譲
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **減衰再委譲**

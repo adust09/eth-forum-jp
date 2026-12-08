@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -20902,3 +20902,21 @@ description: |
 - auto_source_url: https://ethresear.ch/t/in-place-account-migration-leaves-ecdsa-authority-alive-in-tokens-seaport-and-safe-a-behavioral-census/26358
 - desc: |
   アカウントがコードを持っている場合にecrecoverの挙動を制限し、量子耐性への移行期における脆弱性を防ぐための提案。
+
+## completeness of the participant set
+- ja: 参加者セットの完全性
+- related: [ballot secrecy, eligibility]
+- auto_added: 2026-12-08
+- auto_source_topic_id: 26363
+- auto_source_url: https://ethresear.ch/t/completeness-of-the-participant-set-how-do-you-account-for-the-ones-who-never-submit/26363
+- desc: |
+  投票などのプロトコルにおいて、記録された参加者全員がもれなくカウントされ、かつそれ以外の不正な参加者が含まれていないことを保証する要件。提出しなかった者も含めて検証対象とすることの難しさが議論される。
+
+## tally completeness
+- ja: 集計の完全性
+- related: [completeness of the participant set]
+- auto_added: 2026-12-08
+- auto_source_topic_id: 26363
+- auto_source_url: https://ethresear.ch/t/completeness-of-the-participant-set-how-do-you-account-for-the-ones-who-never-submit/26363
+- desc: |
+  提出されたすべての有効な投票用紙が一部のみ抜き取られることなく最終結果に反映されていることを指す性質。参加者セットの完全性とは区別される。

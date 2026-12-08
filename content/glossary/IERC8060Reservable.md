@@ -4,7 +4,7 @@ aliases:
   - IERC8060Reservable
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **IERC8060Reservable**

@@ -5,7 +5,7 @@ aliases:
   - Minimum Anti-Collusion Infrastructure
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **MACI (Minimum Anti-Collusion Infrastructure)**
@@ -19,6 +19,7 @@ date: '2026-12-07'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-07-completeness-of-the-participant-set-how-do-you-account-for-the-ones-who-never-submit-26363|参加者セットの完全性：提出を決して行わない人々をどのように説明するのか？]]（2026-12-07）
 - [[posts/ethresear-2026-10-27-proof-of-one-one-person-one-identity-polling-with-encrypted-ballots-design-and-reference-code-requesting-critical-review-26184|Proof of One: 暗号化された投票用紙による一人一票の投票システム — 設計と参照コード、批判的レビューを募集]]（2026-10-27）
 - [[posts/ethresear-2026-07-20-sovereign-space-when-values-need-architecture-25485|主権的空間：価値がアーキテクチャを必要とするとき]]（2026-07-20）
 - [[posts/ethresear-2026-07-02-designing-infrastructure-where-exploits-destroy-themselves-25348|エクスプロイトが自己破壊するインフラの設計]]（2026-07-02）

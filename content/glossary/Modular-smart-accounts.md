@@ -5,7 +5,7 @@ aliases:
   - Modular accounts
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **モジュラー型スマートアカウント (Modular Smart Accounts)**

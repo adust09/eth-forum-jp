@@ -5,7 +5,7 @@ aliases:
   - M_j
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **行動ベクトル**

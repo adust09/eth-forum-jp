@@ -6,7 +6,7 @@ aliases:
   - ERC-20 share token
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **配当支払い型株式トークン**

@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -416,6 +416,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/compaction-amplification|compaction amplification]] — コンパクション増幅
 - [[glossary/Competing-correction-branches|Competing correction branches]] — 競合する修正ブランチ
 - [[glossary/Complete-set-operations|Complete-set operations]] — 完全セット操作
+- [[glossary/completeness-of-the-participant-set|completeness of the participant set]] — 参加者セットの完全性
 - [[glossary/compliance-frozen-root|compliance frozen root]] — コンプライアンス凍結ルート
 - [[glossary/Compliance-Oracle|Compliance Oracle]] — コンプライアンスオラクル
 - [[glossary/Composition|Composition]] — 構成（ACDF）
@@ -2036,6 +2037,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/System-contract|System contract]] — システムコントラクト
 - [[glossary/T0-settlement|T+0 settlement]] — T+0決済（即時決済）
 - [[glossary/Tainted-inflows|Tainted inflows]] — 汚染された流入
+- [[glossary/tally-completeness|tally completeness]] — 集計の完全性
 - [[glossary/Tapered-Issuance-Burn|Tapered Issuance Burn]] — テーパー型発行量バーン
 - [[glossary/Target-validator-count|Target validator count]] — 目標バリデータ数
 - [[glossary/target-to-limit-ratio|target-to-limit ratio]] — 目標対制限比率

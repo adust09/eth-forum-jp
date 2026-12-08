@@ -5,7 +5,7 @@ aliases:
   - ACDF
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **エージェント集団意思決定フレームワーク (ACDF)**

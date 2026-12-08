@@ -5,7 +5,7 @@ aliases:
   - AMD
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **拡張メカニズム設計 (AMD)**

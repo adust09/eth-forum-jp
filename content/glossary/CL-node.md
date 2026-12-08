@@ -5,7 +5,7 @@ aliases:
   - Consensus Layer node
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **CLノード (コンセンサスレイヤーノード)**

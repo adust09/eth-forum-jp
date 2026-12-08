@@ -4,7 +4,7 @@ aliases:
   - EVMチェーン上のPoWチェーンリレー
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **EVMチェーン上のPoWチェーンリレー**

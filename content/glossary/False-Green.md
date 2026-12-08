@@ -4,7 +4,7 @@ aliases:
   - 偽陽性合意（False Green）
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **偽陽性合意（False Green）**

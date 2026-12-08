@@ -5,7 +5,7 @@ aliases:
   - ETL
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **イーサリアム透明性レイヤー (ETL)**

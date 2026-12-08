@@ -4,7 +4,7 @@ aliases:
   - 権限境界
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **権限境界**

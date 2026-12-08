@@ -4,7 +4,7 @@ aliases:
   - ポスト量子署名不要認証 (Post-quantum Signatureless Authorization)
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **ポスト量子署名不要認証 (Post-quantum Signatureless Authorization)**
