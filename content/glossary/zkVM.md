@@ -5,7 +5,7 @@ aliases:
   - Zero-Knowledge Virtual Machine
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **zkVM (Zero-Knowledge Virtual Machine)**

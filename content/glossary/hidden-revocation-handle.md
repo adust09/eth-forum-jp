@@ -4,7 +4,7 @@ aliases:
   - 隠された失効ハンドル（hidden revocation handle）
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **隠された失効ハンドル（hidden revocation handle）**

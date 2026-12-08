@@ -5,7 +5,7 @@ aliases:
   - PoF
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **偽造の価格 (PoF)**

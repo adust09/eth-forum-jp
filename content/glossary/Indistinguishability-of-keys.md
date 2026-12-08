@@ -6,7 +6,7 @@ aliases:
   - ANO-CCA
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **鍵の不可分性 (IK-CCA, ANO-CCA)**

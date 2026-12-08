@@ -4,7 +4,7 @@ aliases:
   - ガードコントラクト (Guard contract)
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **ガードコントラクト (Guard contract)**

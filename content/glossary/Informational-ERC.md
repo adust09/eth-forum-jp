@@ -6,7 +6,7 @@ aliases:
   - Informational track
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **情報提供ERC (Informational ERC)**

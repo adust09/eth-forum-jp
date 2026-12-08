@@ -6,7 +6,7 @@ aliases:
   - ZK proof
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **ゼロ知識証明**

@@ -5,7 +5,7 @@ aliases:
   - linear corrections
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **線形訂正チェーン (Linear correction chain)**

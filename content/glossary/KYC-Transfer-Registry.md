@@ -4,7 +4,7 @@ aliases:
   - KYC移転登録簿
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **KYC移転登録簿**

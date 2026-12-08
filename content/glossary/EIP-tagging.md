@@ -4,7 +4,7 @@ aliases:
   - EIPタグ付け
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **EIPタグ付け**

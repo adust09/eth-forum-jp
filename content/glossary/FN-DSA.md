@@ -6,7 +6,7 @@ aliases:
   - FIPS 206
 tags:
   - glossary
-date: '2026-12-07'
+date: '2026-12-08'
 ---
 
 **FN-DSA (Falcon)**
