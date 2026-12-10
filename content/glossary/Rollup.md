@@ -5,7 +5,7 @@ aliases:
   - L2 Rollup
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **ロールアップ**
@@ -21,6 +21,7 @@ L2 スケーリング手法。実行を L2 で行い、データ・証明・状�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-06-protocol-one-interop-without-added-trust-assumptions-26352|Protocol One: 追加の信頼仮定なしの相互運用性]]（2026-12-06）
 - [[posts/magicians-2026-11-28-erc-8524-cryptographic-proof-attachment-30541|ERC-8524: 暗号証明のアタッチメント]]（2026-11-28）
 - [[posts/magicians-2026-11-28-erc-8525-fhe-interaction-framework-fhe-if-30542|ERC-8525: FHEインタラクションフレームワーク (FHE-IF)]]（2026-11-28）
 - [[posts/ethresear-2026-11-25-optimal-dynamic-fees-for-l2s-a-vault-approach-26293|L2の最適な動的手数料: ボールトアプローチ]]（2026-11-25）

@@ -6,7 +6,7 @@ aliases:
   - ZK proof
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **ゼロ知識証明**
@@ -21,6 +21,8 @@ date: '2026-12-08'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-09-post-quantum-soundness-of-leanvm-a-58-bit-bound-in-a-two-oracle-qrom-and-what-is-still-open-26382|leanVMの耐量子安全性：2オラクルQROMにおける58ビットのバウンドと未解決の課題]]（2026-12-09）
+- [[posts/ethresear-2026-12-06-protocol-one-interop-without-added-trust-assumptions-26352|Protocol One: 追加の信頼仮定なしの相互運用性]]（2026-12-06）
 - [[posts/ethresear-2026-12-03-a-quantum-adversary-shrinks-tornado-cash-anonymity-set-by-7x-26329|量子敵対者が Tornado Cash の匿名セットを 7 倍縮小させる]]（2026-12-03）
 - [[posts/ethresear-2026-12-03-how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic-26328|整数LLMの忠実度はどれほどか？シフト演算のみの整数演算を用いた TinyLlama-1.1B での事前登録済み測定]]（2026-12-03）
 - [[posts/magicians-2026-11-28-erc-8524-cryptographic-proof-attachment-30541|ERC-8524: 暗号証明のアタッチメント]]（2026-11-28）

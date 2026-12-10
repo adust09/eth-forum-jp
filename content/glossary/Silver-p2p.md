@@ -4,7 +4,7 @@ aliases:
   - Silver P2P
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **Silver P2P**

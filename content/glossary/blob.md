@@ -4,7 +4,7 @@ aliases:
   - ブロブ
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **ブロブ**
@@ -18,6 +18,7 @@ EIP-4844 (Proto-Danksharding) で導入された、一時的に大量のデー�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-06-protocol-one-interop-without-added-trust-assumptions-26352|Protocol One: 追加の信頼仮定なしの相互運用性]]（2026-12-06）
 - [[posts/magicians-2026-11-29-rpc-standards-39-november-30-2026-30552|RPC標準 #39、2026年11月30日]]（2026-11-29）
 - [[posts/ethresear-2026-11-22-whats-a-block-and-how-big-can-it-get-26281|ブロックとは何か、そしてそのサイズはどれくらいになり得るか？]]（2026-11-22）
 - [[posts/ethresear-2026-11-18-reveal-a-key-not-a-payload-sending-the-epbs-payload-before-the-reveal-26264|ペイロードではなく鍵を公開する：公開前にePBSペイロードを送信する]]（2026-11-18）

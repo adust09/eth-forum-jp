@@ -4,7 +4,7 @@ aliases:
   - 検証タイル (Verifier Tile)
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **検証タイル (Verifier Tile)**

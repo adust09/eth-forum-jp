@@ -5,7 +5,7 @@ aliases:
   - note
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **ZK-UTXOノート**
@@ -20,6 +20,7 @@ ZK-SNARKsによって保護されたUTXO（未使用トランザクション出�
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
 - [[posts/magicians-2026-06-05-draft-erc-shielded-note-teleportation-28721|ドラフトERC: シールドされたノートのテレポート]]（2026-06-05）
 
 ## 元の表記（英語）

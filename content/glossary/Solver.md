@@ -4,7 +4,7 @@ aliases:
   - ソルバー
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **ソルバー**
@@ -18,6 +18,7 @@ date: '2026-12-08'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-06-protocol-one-interop-without-added-trust-assumptions-26352|Protocol One: 追加の信頼仮定なしの相互運用性]]（2026-12-06）
 - [[posts/magicians-2026-10-16-erc-8420-aa-compatible-solver-29989|ERC-8420: AA互換ソルバー]]（2026-10-16）
 
 ## 元の表記（英語）

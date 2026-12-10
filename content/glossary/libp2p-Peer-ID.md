@@ -4,7 +4,7 @@ aliases:
   - libp2pピアID
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **libp2pピアID**
@@ -18,7 +18,7 @@ libp2pネットワークにおいてノードを一意に識別するためのID
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-09-identifying-nodes-with-post-quantum-keys-26386|ポスト量子鍵によるノード識別]]（2026-12-09）
 
 ## 元の表記（英語）
 

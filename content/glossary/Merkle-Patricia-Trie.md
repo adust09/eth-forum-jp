@@ -5,7 +5,7 @@ aliases:
   - MPT
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **マークルパトリシアトライ (MPT)**
@@ -20,6 +20,7 @@ Ethereumのステート、トランザクション、レシートを効率的か
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
 - [[posts/ethresear-2026-12-02-quantum-recoverability-formally-verified-in-lean-26324|Leanによる量子回復可能性の形式検証]]（2026-12-02）
 - [[posts/ethresear-2026-11-30-exploring-grouping-storage-slots-in-the-database-layer-26315|データベース層におけるストレージスロットのグループ化の探求]]（2026-11-30）
 - [[posts/magicians-2026-11-28-erc-8524-cryptographic-proof-attachment-30541|ERC-8524: 暗号証明のアタッチメント]]（2026-11-28）

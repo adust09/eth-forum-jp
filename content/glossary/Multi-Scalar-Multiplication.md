@@ -5,7 +5,7 @@ aliases:
   - MSM
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **多点スカラー乗算 (MSM)**

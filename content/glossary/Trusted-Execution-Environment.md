@@ -5,7 +5,7 @@ aliases:
   - TEE
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **トラステッド実行環境 (TEE)**

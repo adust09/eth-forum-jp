@@ -4,7 +4,7 @@ aliases:
   - ハッシュベース署名
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **ハッシュベース署名**
@@ -19,6 +19,7 @@ date: '2026-12-08'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-10-sequential-unwrapped-permutation-combiners-vs-salted-xor-for-post-quantum-hash-signatures-lean-4-proofs-and-armv8-hardware-benchmarks-26389|順次ラップ解除型置換コンバイナー対ソルト付きXOR（ポスト量子ハッシュ署名向け）：Lean 4証明とARMv8ハードウェアベンチマーク]]（2026-12-10）
 - [[posts/ethresear-2026-12-05-a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts-26347|Ethereumアカウント向けの単体SLH-DSA検証器と休眠型ポスト量子リザーブ]]（2026-12-05）
 - [[posts/magicians-2026-12-03-eip-8530-post-quantum-consensus-signatures-30592|EIP-8530: ポスト量子コンセンサス署名]]（2026-12-03）
 - [[posts/ethresear-2026-11-30-should-we-account-for-the-extractor-caused-security-loss-26314|エクストラクターに起因するセキュリティ損失を考慮すべきか？]]（2026-11-30）

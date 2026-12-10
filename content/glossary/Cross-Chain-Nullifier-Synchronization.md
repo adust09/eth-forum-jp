@@ -4,7 +4,7 @@ aliases:
   - クロスチェーンNullifier同期
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **クロスチェーンNullifier同期**

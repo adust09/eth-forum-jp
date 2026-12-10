@@ -4,7 +4,7 @@ aliases:
   - 一方向状態
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **一方向状態**

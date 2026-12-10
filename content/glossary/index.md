@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -149,6 +149,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/ARD-Onchain-Kind|ARD Onchain Kind]] — ARD Onchainの種別
 - [[glossary/Arithmetic-Circuit|Arithmetic Circuit]] — 算術回路
 - [[glossary/Arithmetization-Oriented-Hash|Arithmetization-Oriented Hash]] — 算術化指向ハッシュ (AOハッシュ)
+- [[glossary/arithmetized-random-oracle|arithmetized random oracle]] — 算術化ランダムオラクル (Arithmetized Random Oracle)
 - [[glossary/Ashlar|Ashlar]] — アシュラー
 - [[glossary/Asset-Anchor-Registry|Asset Anchor Registry]] — 資産アンカーレジストリ
 - [[glossary/Asset-Class|Asset Class]] — 資産クラス (Asset Class)
@@ -185,6 +186,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Augmented-Mechanism-Design|Augmented Mechanism Design]] — 拡張メカニズム設計 (AMD)
 - [[glossary/authenticated-class-bank|authenticated class bank]] — 認証済みクラスバンク
 - [[glossary/AUTHENTICATOR-signature-scheme|AUTHENTICATOR signature scheme]] — AUTHENTICATOR署名スキーム
+- [[glossary/AuthKEM|AuthKEM]] — AuthKEM
 - [[glossary/Authoritative-Finality|Authoritative Finality]] — 権威ある最終性
 - [[glossary/Authoritative-register|Authoritative register]] — 権威あるレジスタ
 - [[glossary/Authority-Boundary|Authority Boundary]] — 権限境界
@@ -347,6 +349,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Causal-Coupling-of-State|Causal Coupling of State]] — 状態の因果的結合
 - [[glossary/CBOR|CBOR]] — CBOR (Concise Binary Object Representation)
 - [[glossary/CCIP-Read|CCIP-Read]] — CCIP-Read
+- [[glossary/CDHZ-framework|CDHZ framework]] — CDHZフレームワーク
 - [[glossary/Cell-Manifest|Cell Manifest]] — セルマニフェスト
 - [[glossary/Cell-Mask|Cell Mask]] — セルマスク
 - [[glossary/cell-proofs|cell proofs]] — セル証明
@@ -481,6 +484,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Core-Role-Set|Core Role Set]] — コアロールセット
 - [[glossary/Correction-Chain|Correction Chain]] — 修正チェーン
 - [[glossary/Correction-Provenance|Correction Provenance]] — 修正履歴 (Correction Provenance)
+- [[glossary/counter-manipulation-window|counter-manipulation window]] — 逆操作ウィンドウ (counter-manipulation window)
 - [[glossary/Counterfactual-analysis|Counterfactual analysis]] — 反実仮想分析
 - [[glossary/Counterfactual-Rejection-Event-Log|Counterfactual Rejection Event Log]] — 反実仮想拒否イベントログ (CREL)
 - [[glossary/counterfactual-replay|counterfactual replay]] — 反実仮想リプレイ
@@ -1017,6 +1021,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Index-Based-Multi-Facet-Proxy|Index-Based Multi-Facet Proxy]] — インデックスベース多面ファセットプロキシ
 - [[glossary/Indexed-Cell-Requests|Indexed Cell Requests]] — インデックス付きセルリクエスト
 - [[glossary/Indexer|Indexer]] — インデクサー
+- [[glossary/indifferentiability|indifferentiability]] — 非識別性 (indifferentiability)
 - [[glossary/indirect-prompt-injection|indirect prompt injection]] — 間接プロンプトインジェクション
 - [[glossary/Indistinguishability-Obfuscation|Indistinguishability Obfuscation]] — 識別不能性難読化 (iO)
 - [[glossary/Indistinguishability-of-keys|Indistinguishability of keys]] — 鍵の不可分性 (IK-CCA, ANO-CCA)
@@ -1036,6 +1041,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Intelligent-life|Intelligent life (for agents)]] — 知的生命体（エージェント向け）
 - [[glossary/Intent-Hash|Intent Hash]] — インテントハッシュ
 - [[glossary/intent-layer|intent layer]] — インテントレイヤー
+- [[glossary/intent-based|intent-based]] — インテントベース (intent-based)
 - [[glossary/Intent-based-execution|Intent-based execution]] — インテントベース実行
 - [[glossary/intentsolver-layer|intent/solver layer]] — インテント/ソルバー層
 - [[glossary/interface-discovery|interface discovery]] — インターフェース検出
@@ -1122,6 +1128,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Lean-4|Lean 4]] — Lean 4
 - [[glossary/Lean-Staking|Lean Staking]] — リーンステーキング
 - [[glossary/LeanDA-STARK|LeanDA STARK]] — LeanDA STARK
+- [[glossary/leanpcs|leanpcs]] — leanPCS
 - [[glossary/LeanSha256|LeanSha256]] — LeanSha256
 - [[glossary/leanSpec|leanSpec]] — leanSpec
 - [[glossary/leanSPHINCS|leanSPHINCS]] — leanSPHINCS（リーンSPHINCS）
@@ -1173,6 +1180,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Low-Degree-Extension|Low Degree Extension]] — 低次数拡張 (LDE)
 - [[glossary/Low-Risk-DeFi-Primitive|Low-Risk DeFi Primitive]] — 低リスクDeFiプリミティブ
 - [[glossary/LSM|LSM]] — LSM（ログ構造化マージツリー）
+- [[glossary/Luby-Rackoff|Luby-Rackoff]] — Luby-Rackoff構造 (Luby-Rackoff)
 - [[glossary/LUCID|LUCID]] — LUCID (EIP-8184)
 - [[glossary/Macaroons|Macaroons]] — マカルーン
 - [[glossary/Machine-register|Machine register]] — 機械レジスタ (EVM文脈)
@@ -1191,6 +1199,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Manifest|Manifest]] — マニフェスト
 - [[glossary/manual-merkle-proofing|manual merkle proofing]] — 手動Merkle証明検証（manual Merkle proofing）
 - [[glossary/Mapping|Mapping (Solidity)]] — マッピング (Solidity)
+- [[glossary/market-manipulation-threshold|market manipulation threshold]] — 市場操作しきい値 (market manipulation threshold)
 - [[glossary/Market-microstructure-with-on-chain-data|Market microstructure with on-chain data]] — オンチェーンデータを用いた市場ミクロ構造分析
 - [[glossary/markout|markout]] — マークアウト
 - [[glossary/MATCHA|MATCHA]] — MATCHA (Mempool Account Transaction Capacity from Historical Activity)
@@ -1222,7 +1231,9 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Metering-multiplier|Metering multiplier]] — メータリング乗数
 - [[glossary/Methodology-Transition|Methodology Transition]] — メソドロジー移行
 - [[glossary/Methodology-Versioning-Interface|Methodology-Versioning Interface]] — メソドロジーバージョン管理インターフェース
+- [[glossary/metric-cost-acceleration|metric cost acceleration]] — メトリクス費用加速性 (metric cost acceleration)
 - [[glossary/Metric-grammar|Metric grammar]] — メトリック文法
+- [[glossary/metric-manipulation-threshold|metric manipulation threshold]] — メトリクス操作しきい値 (metric manipulation threshold)
 - [[glossary/MEV|MEV]] — MEV（最大抽出可能価値）
 - [[glossary/MEV-opportunity-attribution-problem|MEV opportunity attribution problem]] — MEV機会帰属問題
 - [[glossary/Microstructure-Design|Microstructure Design]] — マイクロストラクチャー設計
@@ -1595,6 +1606,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Protocol-Interaction-Manifest|Protocol Interaction Manifest]] — プロトコルインタラクションマニフェスト (PIM)
 - [[glossary/Protocol-Maturity|Protocol Maturity]] — プロトコル成熟度
 - [[glossary/Protocol-Maturity-and-Ossification-Framework|Protocol Maturity and Ossification Framework]] — プロトコル成熟度と骨化フレームワーク
+- [[glossary/Protocol-One|Protocol One]] — プロトコル・ワン (Protocol One)
 - [[glossary/protocol-enshrined-shielded-pool|protocol-enshrined shielded pool]] — プロトコルに組み込まれたシールドプール
 - [[glossary/Protocol-level-bank-run|Protocol-level bank run]] — プロトコルレベルの取り付け騒ぎ
 - [[glossary/protocol-level-execution-budget|protocol-level execution budget]] — プロトコルレベルの実行予算
@@ -1618,6 +1630,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Purpose-Bound-Third-Party-Data-Consent|Purpose-Bound Third-Party Data Consent]] — 目的拘束型第三者データ同意 (Purpose-Bound Third-Party Data Consent)
 - [[glossary/Q-day|Q-day]] — Qデー (Q-day)
 - [[glossary/QR-only-initialization|QR-only initialization]] — QRコードのみによる初期化
+- [[glossary/QRPM|QRPM]] — 量子ランダム順列モデル (Quantum Random Permutation Model)
 - [[glossary/Quadratic-Concentration-Reserve|Quadratic Concentration Reserve]] — 二次集中化準備金
 - [[glossary/quantum-attack|quantum attack]] — 量子攻撃
 - [[glossary/Quantum-Bridge-Shield|Quantum Bridge Shield]] — 量子ブリッジシールド
@@ -1846,6 +1859,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Shared-container|Shared container]] — 共有コンテナ
 - [[glossary/Shielded-Note-Teleportation|Shielded Note Teleportation]] — シールドノートのテレポート
 - [[glossary/shielded-payment|shielded payment]] — シールド支払い
+- [[glossary/shielded-pool|shielded pool]] — シールドプール
 - [[glossary/shielded-pool-receipts|shielded pool receipts]] — シールドプールレシート
 - [[glossary/Shors-algorithm|Shor's algorithm]] — ショアのアルゴリズム
 - [[glossary/Shortfall-Trap|Shortfall Trap]] — 不足金トラップ
@@ -1919,6 +1933,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Split-proofs|Split proofs]] — 分割証明 (Split proofs)
 - [[glossary/Split-invariance-property|Split-invariance property]] — 分割不変性
 - [[glossary/splitter-contract|splitter contract]] — スプリッターコントラクト
+- [[glossary/sponge-construction|sponge construction]] — スポンジ構造 (sponge construction)
 - [[glossary/Sponge-mode|Sponge mode]] — スポンジ構造 (スポンジモード)
 - [[glossary/Sponsor-Shielded-Runway-Buffer|Sponsor Shielded Runway Buffer]] — スポンサーシールドランウェイバッファ
 - [[glossary/Sponsored-transaction|Sponsored transaction]] — スポンサードトランザクション
@@ -2010,6 +2025,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Subject-Linked-Compliance-Event-Log|Subject-Linked Compliance Event Log]] — 主体紐付け型コンプライアンスイベントログ
 - [[glossary/Subject-Linked-Impact-Snapshot-Log|Subject-Linked Impact Snapshot Log]] — 主題紐付けインパクトスナップショットログ (ERC)
 - [[glossary/Subject-Linked-NAV-Snapshot-Oracle|Subject-Linked NAV Snapshot Oracle]] — 主体リンク型NAVスナップショットオラクル
+- [[glossary/subjective-finality|subjective finality]] — 主観的ファイナリティ (subjective finality)
 - [[glossary/Subjective-Human-Oracle-Network|Subjective Human Oracle Network]] — 主観的ヒューマンオラクルネットワーク (SHON)
 - [[glossary/Subnets|Subnets]] — サブネット
 - [[glossary/Subordination|Subordination]] — 従属（関係）
@@ -2274,6 +2290,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Zilkworm|Zilkworm]] — Zilkworm
 - [[glossary/ZIP-32-subaccounts|ZIP-32 subaccounts]] — ZIP-32サブアカウント
 - [[glossary/ZK-Fraud-Proof|ZK Fraud Proof]] — ZK不正証明
+- [[glossary/ZK-Protocol-One|ZK Protocol One]] — ZKプロトコル・ワン (ZK Protocol One)
 - [[glossary/zk-shielding-layer|zk shielding layer]] — zkシーディング層 (zk shielding layer)
 - [[glossary/ZK-state-channel|ZK state channel]] — ZKステートチャネル
 - [[glossary/ZK-KYA-profile|ZK-KYA profile]] — ZK-KYAプロファイル

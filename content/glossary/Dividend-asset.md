@@ -4,7 +4,7 @@ aliases:
   - 配当資産
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **配当資産**

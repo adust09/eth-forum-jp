@@ -4,7 +4,7 @@ aliases:
   - ブリッジ (L2)
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **ブリッジ (L2)**
@@ -19,6 +19,7 @@ date: '2026-12-08'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-06-protocol-one-interop-without-added-trust-assumptions-26352|Protocol One: 追加の信頼仮定なしの相互運用性]]（2026-12-06）
 - [[posts/magicians-2026-11-02-how-arbitrums-freezes-send-transactions-from-an-address-without-its-key-30175|Arbitrumの凍結が、鍵なしでアドレスからトランザクションを送信する方法]]（2026-11-02）
 
 ## 元の表記（英語）
