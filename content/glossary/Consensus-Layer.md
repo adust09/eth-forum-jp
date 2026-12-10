@@ -5,7 +5,7 @@ aliases:
   - CL
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **コンセンサス層**
@@ -18,6 +18,7 @@ Ethereumの2つの主要な層のうちの1つで、ブロックのファイナ�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-09-identifying-nodes-with-post-quantum-keys-26386|ポスト量子鍵によるノード識別]]（2026-12-09）
 - [[posts/ethresear-2026-11-30-should-we-account-for-the-extractor-caused-security-loss-26314|エクストラクターに起因するセキュリティ損失を考慮すべきか？]]（2026-11-30）
 - [[posts/ethresear-2026-11-27-paths-to-post-quantum-execution-in-hegota-an-experimental-comparison-26304|Hegotáにおけるポスト量子実行への道筋：実験的比較]]（2026-11-27）
 - [[posts/magicians-2026-11-26-a-better-pipeline-toward-pq-and-censorship-resistant-ethereum-30522|PQと検閲耐性イーサリアムに向けたより良いパイプライン]]（2026-11-26）

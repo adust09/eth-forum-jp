@@ -5,7 +5,7 @@ aliases:
   - Module-Lattice-Based Key-Encapsulation Mechanism
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **ML-KEM (モジュール格子ベース鍵カプセル化メカニズム)**
@@ -20,6 +20,7 @@ NISTによって標準化された、モジュール格子ベースの鍵カプ�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-06-binding-a-one-time-stealth-address-to-a-pre-registered-pq-commitment-two-constructions-and-what-an-slh-dsa-backup-path-costs-on-a-7702-delegate-26353|ワンタイム・ステルスアドレスの事前登録済み耐量子 (Post-Quantum) コミットメントへのバインディング：2つの構築手法と、7702デリゲートにおけるSLH-DSAバックアップパスのコスト]]（2026-12-06）
 - [[posts/ethresear-2026-12-05-state-of-stealth-payment-readiness-across-22-ethereum-wallets-26345|22種類のイーサリアムウォレットにおけるステルス決済の対応状況]]（2026-12-05）
 - [[posts/ethresear-2026-11-27-stealth-addresses-after-secp256k1-falls-payer-clawback-signature-derived-keys-and-a-recovery-statement-for-erc-8441-outputs-26305|secp256k1の破綻後のステルスアドレス：支払い者による取り戻し、署名由来鍵、およびERC-8441出力のリカバリーステートメント]]（2026-11-27）
 - [[posts/magicians-2026-10-17-post-quantum-stateless-steganography-mtu-bounds-bridging-p2p-censorship-resistance-to-quantum-networks-29995|ポスト量子ステートレスステガノグラフィーとMTU境界：P2P検閲耐性を量子ネットワークへ橋渡しする]]（2026-10-17）

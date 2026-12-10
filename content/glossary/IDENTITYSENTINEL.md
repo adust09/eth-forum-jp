@@ -4,7 +4,7 @@ aliases:
   - IDENTITY_SENTINEL (アイデンティティ・センチネル)
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **IDENTITY_SENTINEL (アイデンティティ・センチネル)**

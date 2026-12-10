@@ -4,7 +4,7 @@ aliases:
   - 予測市場
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **予測市場**
@@ -18,6 +18,7 @@ date: '2026-12-08'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-09-addressing-the-self-fulfilling-manipulation-attack-against-futarchy-26388|フターキーに対する自己実現的操作攻撃への対策]]（2026-12-09）
 - [[posts/magicians-2026-10-12-private-stablecoin-on-ethereum-29946|イーサリアム上のプライベートステーブルコイン]]（2026-10-12）
 - [[posts/ethresear-2026-10-09-private-stablecoin-on-ethereum-26140|イーサリアム上のプライベートステーブルコイン]]（2026-10-09）
 

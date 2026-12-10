@@ -4,7 +4,7 @@ aliases:
   - プレERC（提案段階のERC）
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **プレERC（提案段階のERC）**

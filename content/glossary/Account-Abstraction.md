@@ -5,7 +5,7 @@ aliases:
   - AA
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **アカウント抽象化**
@@ -20,6 +20,7 @@ Ethereumにおけるユーザーアカウントの概念を抽象化し、スマ
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-06-binding-a-one-time-stealth-address-to-a-pre-registered-pq-commitment-two-constructions-and-what-an-slh-dsa-backup-path-costs-on-a-7702-delegate-26353|ワンタイム・ステルスアドレスの事前登録済み耐量子 (Post-Quantum) コミットメントへのバインディング：2つの構築手法と、7702デリゲートにおけるSLH-DSAバックアップパスのコスト]]（2026-12-06）
 - [[posts/ethresear-2026-12-05-a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts-26347|Ethereumアカウント向けの単体SLH-DSA検証器と休眠型ポスト量子リザーブ]]（2026-12-05）
 - [[posts/ethresear-2026-11-01-asset-level-spending-limits-and-recovery-should-rate-limiting-live-in-the-asset-rather-than-the-account-26205|資産レベルの支出制限とリカバリー：レート制限はアカウントではなく資産に置かれるべきか？]]（2026-11-01）
 - [[posts/ethresear-2026-10-28-ephemeral-rollup-the-new-l1-5-of-ethereum-26187|エフェメラルロールアップ：イーサリアムの新たな「L1.5」]]（2026-10-28）

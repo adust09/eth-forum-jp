@@ -4,7 +4,7 @@ aliases:
   - 検証不変条件 (Verification Invariant)
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **検証不変条件 (Verification Invariant)**

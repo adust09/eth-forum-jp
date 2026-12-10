@@ -4,7 +4,7 @@ aliases:
   - シビル境界
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **シビル境界**

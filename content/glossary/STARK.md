@@ -5,7 +5,7 @@ aliases:
   - Scalable Transparent ARgument of Knowledge
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **STARK (スケーラブルで透過的な知識の引数)**

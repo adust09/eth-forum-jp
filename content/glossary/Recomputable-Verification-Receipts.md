@@ -5,7 +5,7 @@ aliases:
   - RVR
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **再計算可能な検証レシート**

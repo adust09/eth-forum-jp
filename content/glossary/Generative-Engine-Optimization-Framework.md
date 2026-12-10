@@ -5,7 +5,7 @@ aliases:
   - GEOF
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **生成エンジン最適化フレームワーク (GEOF)**

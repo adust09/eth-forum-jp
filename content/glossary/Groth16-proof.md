@@ -5,7 +5,7 @@ aliases:
   - Groth16
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **Groth16証明**
@@ -20,6 +20,7 @@ date: '2026-12-08'
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
 - [[posts/ethresear-2026-12-03-a-quantum-adversary-shrinks-tornado-cash-anonymity-set-by-7x-26329|量子敵対者が Tornado Cash の匿名セットを 7 倍縮小させる]]（2026-12-03）
 - [[posts/ethresear-2026-11-11-seam-verifying-zcash-headers-on-base-with-eip-152-and-proving-shielded-payments-without-linking-the-chains-26239|Seam: EIP-152を用いてBase上でZcashヘッダーを検証し、チェーンをリンクせずにシールドされた支払いを証明する]]（2026-11-11）
 - [[posts/ethresear-2026-11-06-a-privacy-pool-on-frame-transactions-what-works-and-the-case-that-does-not-yet-26223|フレームトランザクション上のプライバシープール: 機能するものと、まだ機能しないもの]]（2026-11-06）

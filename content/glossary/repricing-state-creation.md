@@ -4,7 +4,7 @@ aliases:
   - ステート作成の再価格設定 (repricing state creation)
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **ステート作成の再価格設定 (repricing state creation)**

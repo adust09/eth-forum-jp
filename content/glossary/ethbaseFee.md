@@ -4,7 +4,7 @@ aliases:
   - eth_baseFee
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **eth_baseFee**

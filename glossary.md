@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -20920,3 +20920,164 @@ description: |
 - auto_source_url: https://ethresear.ch/t/completeness-of-the-participant-set-how-do-you-account-for-the-ones-who-never-submit/26363
 - desc: |
   提出されたすべての有効な投票用紙が一部のみ抜き取られることなく最終結果に反映されていることを指す性質。参加者セットの完全性とは区別される。
+
+## sponge construction
+- ja: スポンジ構造 (sponge construction)
+- aliases: [sponge, sponge function]
+- related: [Keccak, indifferentiability]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26389
+- auto_source_url: https://ethresear.ch/t/sequential-unwrapped-permutation-combiners-vs-salted-xor-for-post-quantum-hash-signatures-lean-4-proofs-and-armv8-hardware-benchmarks/26389
+- desc: |
+  任意の長さの入力から任意の長さの出力を生成できる、内部置換を用いたハッシュ関数や認証付き暗号のフレームワーク。Keccakなどで採用されている。
+
+## indifferentiability
+- ja: 非識別性 (indifferentiability)
+- aliases: [indifferentiability framework]
+- related: [random oracle model, ideal permutation]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26389
+- auto_source_url: https://ethresear.ch/t/sequential-unwrapped-permutation-combiners-vs-salted-xor-for-post-quantum-hash-signatures-lean-4-proofs-and-armv8-hardware-benchmarks/26389
+- desc: |
+  構成法（スポンジやFeistel構造など）が理想的なプリミティブ（ランダムオラクルや理想置換）と見分けがつかないことを示す暗号学的セキュリティ概念。
+
+## Luby-Rackoff
+- ja: Luby-Rackoff構造 (Luby-Rackoff)
+- aliases: [Luby-Rackoff theorem, Luby-Rackoff construction]
+- related: [Feistel network, SPRP]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26389
+- auto_source_url: https://ethresear.ch/t/sequential-unwrapped-permutation-combiners-vs-salted-xor-for-post-quantum-hash-signatures-lean-4-proofs-and-armv8-hardware-benchmarks/26389
+- desc: |
+  擬似ランダム関数から擬似ランダム置換（PRP）や強擬似ランダム置換（SPRP）を構築するためのFeistelネットワーク構造。
+
+## market manipulation threshold
+- ja: 市場操作しきい値 (market manipulation threshold)
+- related: [metric manipulation threshold, counter-manipulation window]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26388
+- auto_source_url: https://ethresear.ch/t/addressing-the-self-fulfilling-manipulation-attack-against-futarchy/26388
+- desc: |
+  フューチャーキー（futarchy）の予測市場において、アタッカーがパス市場（pass market）を操作するために購入できる最大ロング保有量の限界を指す。このしきい値を超えると、操作者の予算が枯渇し、市場は実質的に操作から解放される。
+
+## metric manipulation threshold
+- ja: メトリクス操作しきい値 (metric manipulation threshold)
+- related: [market manipulation threshold, counter-manipulation window]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26388
+- auto_source_url: https://ethresear.ch/t/addressing-the-self-fulfilling-manipulation-attack-against-futarchy/26388
+- desc: |
+  フューチャーキーにおいて、アタッカーが十分なロングポジションを保有した結果、ターゲットのメトリクス（指標）を人工的に引き上げて利益を得ることが合理的になる保有量のしきい値。これを超えると、逆張りトレーダーへの逆選択（adverse selection）リスクが生じる。
+
+## counter-manipulation window
+- ja: 逆操作ウィンドウ (counter-manipulation window)
+- related: [market manipulation threshold, metric manipulation threshold]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26388
+- auto_source_url: https://ethresear.ch/t/addressing-the-self-fulfilling-manipulation-attack-against-futarchy/26388
+- desc: |
+  市場操作しきい値とメトリクス操作しきい値の間に存在するギャップであり、この範囲内ではインフォームド・トレーダー（情報通のトレーダー）が安全にショートポジションを構築して不正操作に対抗できる。フューチャーキーにおける市場の操作耐性を測る重要な領域である。
+
+## metric cost acceleration
+- ja: メトリクス費用加速性 (metric cost acceleration)
+- related: [metric manipulation threshold]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26388
+- auto_source_url: https://ethresear.ch/t/addressing-the-self-fulfilling-manipulation-attack-against-futarchy/26388
+- desc: |
+  フューチャーキーにおけるメトリクス（評価指標）を操作する際、操作規模の拡大に対して総コストがどの程度急速に増加するかを表す性質。コストが非線形に急増するほど、メトリクス操作しきい値が引き上げられ、操作耐性が高まる。
+
+## AuthKEM
+- ja: AuthKEM
+- related: [ML-KEM-768]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26386
+- auto_source_url: https://ethresear.ch/t/identifying-nodes-with-post-quantum-keys/26386
+- desc: |
+  TLS等において鍵カプセル化メカニズムを利用して認証を同時に行うための仕様およびプロトコル。ポスト量子時代における効率的な相互認証の選択肢として検討されている。
+
+## QRPM
+- ja: 量子ランダム順列モデル (Quantum Random Permutation Model)
+- aliases: [quantum random permutation model]
+- related: [qrom, sponge construction]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26382
+- auto_source_url: https://ethresear.ch/t/post-quantum-soundness-of-leanvm-a-58-bit-bound-in-a-two-oracle-qrom-and-what-is-still-open/26382
+- desc: |
+  ブロック暗号や暗号学的置換（Keccak-fなど）を双方向から量子クエリ可能なランダム順列としてモデリングする枠組み。
+
+## CDHZ framework
+- ja: CDHZフレームワーク
+- aliases: [CDHZ]
+- related: [bcs transformation, knowledge soundness]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26382
+- auto_source_url: https://ethresear.ch/t/post-quantum-soundness-of-leanvm-a-58-bit-bound-in-a-two-oracle-qrom-and-what-is-still-open/26382
+- desc: |
+  Chiesa, Di, Hu, Zhengによる、対話型オラクル削減のためのBCS変換のポスト量子知識健全性を証明するためのフレームワーク。
+
+## arithmetized random oracle
+- ja: 算術化ランダムオラクル (Arithmetized Random Oracle)
+- aliases: [AROM]
+- related: [zkvm, arithmetic circuit]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26382
+- auto_source_url: https://ethresear.ch/t/post-quantum-soundness-of-leanvm-a-58-bit-bound-in-a-two-oracle-qrom-and-what-is-still-open/26382
+- desc: |
+  回路内でハッシュ関数などのランダムオラクル評価を算術化（制約系に組み込み）する手法およびそのギャップに関する概念。
+
+## Protocol One
+- ja: プロトコル・ワン (Protocol One)
+- related: [ZK Protocol One, subjective finality]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26352
+- auto_source_url: https://ethresear.ch/t/protocol-one-interop-without-added-trust-assumptions/26352
+- desc: |
+  L1のメッセージ順序付けを活用し、追加の信頼仮定やライトクライアント、オラクル、紛争期間なしで、同一L1上の2つのロールアップ間で非同期な資産相互運用を実現する設計手法。各当事者が自らのファイナリティの見解に従ってエスクローやマッチングを行い、再編成リスクを自己管理する。
+
+## subjective finality
+- ja: 主観的ファイナリティ (subjective finality)
+- related: [Protocol One, intent-based]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26352
+- auto_source_url: https://ethresear.ch/t/protocol-one-interop-without-added-trust-assumptions/26352
+- desc: |
+  クロスチェーンのインテント転送において、共有された検証コンポーネントに依存せず、各当事者が独自の基準（複数のRPCプロバイダの調査や特定のファイナリティ待機など）に基づいて状態が確定したとみなす仕組み。当事者自身がそれぞれの再編成リスクを負うことで、追加の信頼仮定を排除する。
+
+## ZK Protocol One
+- ja: ZKプロトコル・ワン (ZK Protocol One)
+- related: [Protocol One]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26352
+- auto_source_url: https://ethresear.ch/t/protocol-one-interop-without-added-trust-assumptions/26352
+- desc: |
+  Protocol OneのL1による順序付けをデータ可用性（DA）レイヤーに置き換え、ゼロ知識証明を用いて任意のチェーン間での相互運用を可能にした拡張設計。共通のDAレイヤーと証明システムを信頼の基盤とする。
+
+## intent-based
+- ja: インテントベース (intent-based)
+- related: [Protocol One, subjective finality]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 26352
+- auto_source_url: https://ethresear.ch/t/protocol-one-interop-without-added-trust-assumptions/26352
+- desc: |
+  ユーザーが希望する状態や条件（インテント）を宣言し、ソルバーやマーケットメイカーがその条件を満たす実行を肩代わりして後から決済を受ける取引デザインの総称。クロスチェーンのブリッジやスワップにおいて広く利用されている。
+
+## leanpcs
+- ja: leanPCS
+- aliases: [leanPCS]
+- related: [stark, eip-8288]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 30705
+- auto_source_url: https://ethereum-magicians.org/t/eip-8291-post-quantum-privacy-pool-for-ethereum/30705
+- desc: |
+  EthereumにおけるSTARK検証のための軽量な多項式コミットメント・証明検証スキーム。EIP-8288で導入され、信頼できるセットアップ（Trusted Setup）を不要にしつつ効率的な検証を提供する。
+
+## shielded pool
+- ja: シールドプール
+- aliases: [shielded pools]
+- related: [privacy pool, zero-knowledge proof]
+- auto_added: 2026-12-10
+- auto_source_topic_id: 30705
+- auto_source_url: https://ethereum-magicians.org/t/eip-8291-post-quantum-privacy-pool-for-ethereum/30705
+- desc: |
+  ゼロ知識証明などの暗号技術を活用してユーザーの残高や取引履歴を秘匿しながらトークンのやり取りを可能にするスマートコントラクト上のプール。

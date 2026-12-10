@@ -4,7 +4,7 @@ aliases:
   - 関連オブジェクト拡張 (Related-object extension)
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **関連オブジェクト拡張 (Related-object extension)**

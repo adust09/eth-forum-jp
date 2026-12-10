@@ -4,7 +4,7 @@ aliases:
   - Co-SNARK (コ・スナーク)
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **Co-SNARK (コ・スナーク)**

@@ -5,7 +5,7 @@ aliases:
   - Standards Track
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **標準トラック提案**
@@ -19,6 +19,7 @@ Ethereum Improvement Proposal (EIP) の一種で、Ethereumプロトコルまた
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
 - [[posts/ethresear-2026-09-14-public-mempool-gas-sponsorship-needs-escrow-a-bond-or-trust-25995|パブリックメムプールでのガス代スポンサーシップにはエスクロー、ボンド、または信頼が必要]]（2026-09-14）
 
 ## 元の表記（英語）

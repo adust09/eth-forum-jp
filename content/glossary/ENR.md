@@ -4,7 +4,7 @@ aliases:
   - Ethereumノードレコード (ENR)
 tags:
   - glossary
-date: '2026-12-08'
+date: '2026-12-10'
 ---
 
 **Ethereumノードレコード (ENR)**
@@ -18,6 +18,7 @@ Ethereumノードの公開情報（IPアドレス、ポート、公開鍵など�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-09-identifying-nodes-with-post-quantum-keys-26386|ポスト量子鍵によるノード識別]]（2026-12-09）
 - [[posts/ethresear-2026-11-19-probing-ethereum-nodes-using-sonar-26268|Sonarを用いたイーサリアムノードのプロービング]]（2026-11-19）
 
 ## 元の表記（英語）
