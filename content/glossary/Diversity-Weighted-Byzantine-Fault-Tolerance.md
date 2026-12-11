@@ -5,7 +5,7 @@ aliases:
   - DW-BFT
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **多様性重み付けビザンチン耐性 (DW-BFT)**

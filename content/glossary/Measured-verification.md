@@ -4,7 +4,7 @@ aliases:
   - 測定型検証 (Measured verification)
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **測定型検証 (Measured verification)**

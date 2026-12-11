@@ -6,7 +6,7 @@ aliases:
   - sponge function
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **スポンジ構造 (sponge construction)**
@@ -20,7 +20,7 @@ date: '2026-12-10'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-10-sha3-384-vs-shake256-384-and-40b-vs-48b-for-100-year-ethereum-state-trees-sponge-cliffs-evm-spill-and-benchmarks-26397|SHA3-384 vs. SHAKE256-384 および 40B vs. 48B（100年イーサリアムステートツリーに向けて）：スポンジクリフ、EVMスピル、ベンチマーク]]（2026-12-10）
 
 ## 元の表記（英語）
 

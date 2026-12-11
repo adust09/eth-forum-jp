@@ -4,7 +4,7 @@ aliases:
   - プライバシープール (privacy pool)
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **プライバシープール (privacy pool)**

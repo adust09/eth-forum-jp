@@ -5,7 +5,7 @@ aliases:
   - ERC-TBA
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **ローンチ宣言**

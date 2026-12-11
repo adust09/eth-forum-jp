@@ -5,7 +5,7 @@ aliases:
   - PUR
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **プライオリティ更新レジストリ (PUR)**

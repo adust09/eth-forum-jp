@@ -4,7 +4,7 @@ aliases:
   - バッチ隠蔽
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **バッチ隠蔽**

@@ -4,7 +4,7 @@ aliases:
   - メトリクス操作しきい値 (metric manipulation threshold)
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **メトリクス操作しきい値 (metric manipulation threshold)**

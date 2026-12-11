@@ -6,7 +6,7 @@ aliases:
   - EVM assembler
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **EVMアセンブリ**
