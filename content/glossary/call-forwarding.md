@@ -4,7 +4,7 @@ aliases:
   - コール転送
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **コール転送**

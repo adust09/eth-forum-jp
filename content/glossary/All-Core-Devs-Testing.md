@@ -5,7 +5,7 @@ aliases:
   - ACDT
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **全コア開発者会議 - テスト (ACDT)**

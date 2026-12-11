@@ -5,7 +5,7 @@ aliases:
   - Progressive Adoption
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **導入レベル**

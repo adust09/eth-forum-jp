@@ -5,7 +5,7 @@ aliases:
   - type 0x65 transaction
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **Arbitrum署名なしトランザクション**

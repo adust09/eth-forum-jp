@@ -5,7 +5,7 @@ aliases:
   - What You Read Is What You Execute
 tags:
   - glossary
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 **WYRIWE (What You Read Is What You Execute)**

@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-10'
+date: '2026-12-11'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -1415,6 +1415,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Panic-State|Panic State]] — パニック状態
 - [[glossary/Panini-Standard|Panini Standard]] — Panini標準
 - [[glossary/Paradigm|Paradigm]] — パラダイム
+- [[glossary/parallel-execution|parallel execution]] — 並列実行
 - [[glossary/Parameter-discretion|Parameter discretion]] — パラメータ裁量
 - [[glossary/Parametric-Token|Parametric Token]] — パラメトリックトークン
 - [[glossary/Parity-trace-APIs|Parity trace APIs]] — ParityトレースAPI
@@ -1745,6 +1746,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Revert|Revert]] — リバート
 - [[glossary/Review|Review]] — レビュー (EIP/ERC)
 - [[glossary/Review-cadence|Review cadence]] — レビュー周期
+- [[glossary/revm|revm]] — REVM (Rust Ethereum Virtual Machine)
 - [[glossary/Revocation-Registry|Revocation Registry]] — 取り消しレジストリ
 - [[glossary/Revolving-Credit|Revolving Credit]] — リボルビング信用（リボルビング・クレジット）
 - [[glossary/Reward-routing|Reward routing]] — 報酬ルーティング

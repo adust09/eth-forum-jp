@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21081,3 +21081,21 @@ description: |
 - auto_source_url: https://ethereum-magicians.org/t/eip-8291-post-quantum-privacy-pool-for-ethereum/30705
 - desc: |
   ゼロ知識証明などの暗号技術を活用してユーザーの残高や取引履歴を秘匿しながらトークンのやり取りを可能にするスマートコントラクト上のプール。
+
+## parallel execution
+- ja: 並列実行
+- related: [EIP-7928, block-level access lists]
+- auto_added: 2026-12-11
+- auto_source_topic_id: 26399
+- auto_source_url: https://ethresear.ch/t/which-transaction-first-ordering-parallel-execution-under-eip-7928-measured-on-mainnet/26399
+- desc: |
+  複数のトランザクションを複数のCPUコアやスレッドで同時に処理し、ブロック処理のスループットを向上させるアプローチ。
+
+## revm
+- ja: REVM (Rust Ethereum Virtual Machine)
+- related: [evm]
+- auto_added: 2026-12-11
+- auto_source_topic_id: 26399
+- auto_source_url: https://ethresear.ch/t/which-transaction-first-ordering-parallel-execution-under-eip-7928-measured-on-mainnet/26399
+- desc: |
+  Rustで実装された高速なEthereum仮想マシン（EVM）の実行クライアント実装。
