@@ -4,7 +4,7 @@ aliases:
   - UI/calldata不一致攻撃
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **UI/calldata不一致攻撃**

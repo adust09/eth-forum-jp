@@ -5,7 +5,7 @@ aliases:
   - ePBS Mandatory Burn of Execution Rewards
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **eMBER (ePBS実行報酬強制焼却)**

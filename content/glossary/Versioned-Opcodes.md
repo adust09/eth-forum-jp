@@ -5,7 +5,7 @@ aliases:
   - V2 opcode set
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **バージョン付きオペコード**

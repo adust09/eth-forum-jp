@@ -5,7 +5,7 @@ aliases:
   - PTC
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **ペイロード適時性委員会**

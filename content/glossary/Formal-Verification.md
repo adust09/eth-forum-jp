@@ -4,7 +4,7 @@ aliases:
   - 形式検証
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **形式検証**
@@ -17,6 +17,7 @@ date: '2026-12-11'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-12-order-matters-formal-verification-of-regulatory-actions-on-security-tokens-26406|順序の重要性：セキュリティトークンにおける規制アクションの形式検証]]（2026-12-12）
 - [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
 - [[posts/ethresear-2026-11-24-post-quantum-das-with-improved-provable-security-26285|証明可能なセキュリティが向上したポスト量子DAS]]（2026-11-24）
 - [[posts/magicians-2026-10-31-arcos-ownership-module-governed-state-authority-root-architecture-and-developer-feedback-30141|ARCOS所有権モジュール: ガバナンスされた状態と権限ルート — アーキテクチャと開発者フィードバック]]（2026-10-31）

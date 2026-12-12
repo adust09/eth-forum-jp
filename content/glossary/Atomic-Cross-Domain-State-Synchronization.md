@@ -6,7 +6,7 @@ aliases:
   - causally coupled bidirectional synchronization
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **アトミックなクロスドメイン状態同期**

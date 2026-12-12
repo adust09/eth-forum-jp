@@ -4,7 +4,7 @@ aliases:
   - 不在証明 (Proofs of absence)
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **不在証明 (Proofs of absence)**

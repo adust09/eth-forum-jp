@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -633,6 +633,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Dynamic-individual-consolidation-incentive|Dynamic individual consolidation incentive]] — 動的個別統合インセンティブ
 - [[glossary/Dynamic-Step-Function-Penalty-Curve|Dynamic Step-Function Penalty Curve]] — 動的ステップ関数ペナルティカーブ
 - [[glossary/Dynamic-Voting-Cap-Generation|Dynamic Voting Cap Generation]] — 動的投票上限生成
+- [[glossary/E-SHRINCS|E-SHRINCS]] — E-SHRINCS
 - [[glossary/Early-Exit|Early Exit]] — 早期退出
 - [[glossary/ECDH|ECDH]] — 楕円曲線ディフィー・ヘルマン鍵共有 (ECDH)
 - [[glossary/ECDSA-signature|ECDSA signature]] — ECDSA署名 (楕円曲線デジタル署名アルゴリズム署名)
@@ -2165,6 +2166,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Two-Phase-Asset-Transfers|Two-Phase Asset Transfers]] — 二段階資産転送
 - [[glossary/Two-way-Fixed-Effects-Analysis|Two-way Fixed Effects Analysis]] — 双方向固定効果分析
 - [[glossary/txpool-namespace|txpool namespace]] — txpoolネームスペース (txpool namespace)
+- [[glossary/typed-regulatory-uniformity|typed regulatory uniformity]] — 型付き規制の均一性 (Typed Regulatory Uniformity)
 - [[glossary/UIcalldata-mismatch-attack|UI/calldata mismatch attack]] — UI/calldata不一致攻撃
 - [[glossary/unbounded-ancestor-walks|unbounded ancestor walks]] — 無制限の祖先辿り (unbounded ancestor walks)
 - [[glossary/Unclonable-Agent-Execution-Credentials|Unclonable Agent Execution Credentials]] — アンクローン可能なエージェント実行クレデンシャル

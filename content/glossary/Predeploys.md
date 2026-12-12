@@ -5,7 +5,7 @@ aliases:
   - Pre-deployed contracts
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **プリデプロイ (Predeploys)**

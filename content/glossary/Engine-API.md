@@ -4,7 +4,7 @@ aliases:
   - エンジンAPI
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **エンジンAPI**
@@ -18,6 +18,7 @@ EthereumのExecution LayerクライアントとConsensus Layerクライアント
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-10-distributed-validator-middlewares-and-post-quantum-signatures-26391|分散型バリデータミドルウェアとポスト量子署名]]（2026-12-10）
 - [[posts/ethresear-2026-12-10-g3b-the-geth-gigagas-builder-26395|G3B：Geth GigaGasビルダー]]（2026-12-10）
 - [[posts/ethresear-2026-11-27-paths-to-post-quantum-execution-in-hegota-an-experimental-comparison-26304|Hegotáにおけるポスト量子実行への道筋：実験的比較]]（2026-11-27）
 - [[posts/magicians-2026-11-24-all-core-devs-testing-acdt-105-november-30-2026-30500|全コア開発者会議 - テスト (ACDT) #105、2026年11月30日]]（2026-11-24）
