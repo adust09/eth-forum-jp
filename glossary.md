@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21099,3 +21099,22 @@ description: |
 - auto_source_url: https://ethresear.ch/t/which-transaction-first-ordering-parallel-execution-under-eip-7928-measured-on-mainnet/26399
 - desc: |
   Rustで実装された高速なEthereum仮想マシン（EVM）の実行クライアント実装。
+
+## E-SHRINCS
+- ja: E-SHRINCS
+- related: [post-quantum, ephemeral-accounts]
+- auto_added: 2026-12-12
+- auto_source_topic_id: 26409
+- auto_source_url: https://ethresear.ch/t/e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum/26409
+- desc: |
+  Ethereumにおける耐量子計算機暗号に対応した、一時鍵を活用するアカウント設計手法。将来の量子攻撃リスクに備え、トランザクション署名などに短命な鍵ペアを利用するアプローチを示す。
+
+## typed regulatory uniformity
+- ja: 型付き規制の均一性 (Typed Regulatory Uniformity)
+- aliases: [TRUST]
+- related: [security-token standard, ERC-8546]
+- auto_added: 2026-12-12
+- auto_source_topic_id: 26406
+- auto_source_url: https://ethresear.ch/t/order-matters-formal-verification-of-regulatory-actions-on-security-tokens/26406
+- desc: |
+  セキュリティトークンにおける凍結や没収などの規制アクションを型付けされた個別のコマンドとして扱い、処理の一貫性と透明性を保証する設計原則。

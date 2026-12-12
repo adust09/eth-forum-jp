@@ -4,7 +4,7 @@ aliases:
   - ドメインの対数サイズ (domain_logn)
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **ドメインの対数サイズ (domain_logn)**

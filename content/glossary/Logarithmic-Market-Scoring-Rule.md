@@ -5,7 +5,7 @@ aliases:
   - LMSR
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **対数市場スコアリングルール (LMSR)**

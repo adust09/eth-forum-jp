@@ -4,7 +4,7 @@ aliases:
   - ポスチャー (Swarm AI)
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **ポスチャー (Swarm AI)**

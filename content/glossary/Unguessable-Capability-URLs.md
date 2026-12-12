@@ -5,7 +5,7 @@ aliases:
   - Capability URLs (for passes)
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **推測不可能なケイパビリティURL**

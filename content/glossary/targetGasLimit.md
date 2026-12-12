@@ -4,7 +4,7 @@ aliases:
   - targetGasLimit (目標ガス制限)
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **targetGasLimit (目標ガス制限)**

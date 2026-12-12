@@ -5,7 +5,7 @@ aliases:
   - Extended Jacobi Quartic
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **ヤコビ四次曲線 (Jacobi Quartic)**

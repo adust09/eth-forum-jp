@@ -7,7 +7,7 @@ aliases:
   - two-party ECDSA protocol
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **リンデル2-of-2 MPC署名 (Lindell 2-of-2 Multi-Party Computation Signing)**

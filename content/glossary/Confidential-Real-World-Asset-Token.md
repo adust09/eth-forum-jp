@@ -5,7 +5,7 @@ aliases:
   - Confidential RWA Token
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **機密性リアルワールドアセットトークン (Confidential RWA Token)**

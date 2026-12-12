@@ -4,7 +4,7 @@ aliases:
   - 支払い経路
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **支払い経路**

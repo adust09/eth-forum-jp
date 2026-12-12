@@ -5,7 +5,7 @@ aliases:
   - AO hash
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **算術化指向ハッシュ (AOハッシュ)**

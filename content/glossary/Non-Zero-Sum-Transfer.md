@@ -5,7 +5,7 @@ aliases:
   - NZS Transfer
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **非ゼロサム転送 (Non-Zero-Sum Transfer)**

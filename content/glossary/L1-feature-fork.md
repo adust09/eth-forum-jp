@@ -4,7 +4,7 @@ aliases:
   - L1機能フォーク
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **L1機能フォーク**

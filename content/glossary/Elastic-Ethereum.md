@@ -4,7 +4,7 @@ aliases:
   - エラスティック・イーサリアム（Elastic Ethereum）
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **エラスティック・イーサリアム（Elastic Ethereum）**

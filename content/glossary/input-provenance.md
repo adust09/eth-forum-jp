@@ -4,7 +4,7 @@ aliases:
   - 入力来歴 (input provenance)
 tags:
   - glossary
-date: '2026-12-11'
+date: '2026-12-12'
 ---
 
 **入力来歴 (input provenance)**
@@ -18,6 +18,7 @@ date: '2026-12-11'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-12-order-matters-formal-verification-of-regulatory-actions-on-security-tokens-26406|順序の重要性：セキュリティトークンにおける規制アクションの形式検証]]（2026-12-12）
 - [[posts/magicians-2026-08-27-recomputable-verification-receipts-rvr-29521|再計算可能な検証レシート (RVR)]]（2026-08-27）
 
 ## 元の表記（英語）
