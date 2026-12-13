@@ -6,7 +6,7 @@ aliases:
   - Luby-Rackoff construction
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **Luby-Rackoff構造 (Luby-Rackoff)**

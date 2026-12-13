@@ -5,7 +5,7 @@ aliases:
   - WOTS+
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **ウィンターニッツ・ワンタイム署名 (WOTS+)**
@@ -21,6 +21,7 @@ date: '2026-12-12'
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-12-12-e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum-30740|E-SHRINCS: Ethereum 向けエフェメラル鍵ポスト量子アカウント]]（2026-12-12）
 - [[posts/magicians-2026-06-23-eip-8310-post-quantum-keystore-for-stateful-keys-28853|EIP-8310: ステートフル鍵のためのポスト量子キーストア]]（2026-06-23）
 
 ## 元の表記（英語）

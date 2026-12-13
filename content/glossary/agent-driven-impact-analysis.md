@@ -4,7 +4,7 @@ aliases:
   - エージェント駆動型影響分析 (agent-driven impact analysis)
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **エージェント駆動型影響分析 (agent-driven impact analysis)**

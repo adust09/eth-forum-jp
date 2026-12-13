@@ -4,7 +4,7 @@ aliases:
   - EVM検証鍵レジストリ
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **EVM検証鍵レジストリ**

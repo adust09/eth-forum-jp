@@ -4,7 +4,7 @@ aliases:
   - スウォーム仕様 (SwarmSpec)
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **スウォーム仕様 (SwarmSpec)**

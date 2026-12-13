@@ -4,7 +4,7 @@ aliases:
   - 紛争解決ゲーム
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **紛争解決ゲーム**
@@ -18,6 +18,7 @@ date: '2026-12-12'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-12-burn-on-use-payments-and-a-verifiable-ai-judge-for-rewarding-contributions-26412|使用時バーン決済と、貢献に対する報酬付与のための検証可能なAIジャッジ]]（2026-12-12）
 - [[posts/ethresear-2026-11-02-its-time-to-scale-the-trust-eip-8288-on-op-stack-26208|信頼のスケーリングの時：OP StackにおけるEIP-8288]]（2026-11-02）
 
 ## 元の表記（英語）

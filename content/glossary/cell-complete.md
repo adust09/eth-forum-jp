@@ -4,7 +4,7 @@ aliases:
   - セル完全な
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **セル完全な**

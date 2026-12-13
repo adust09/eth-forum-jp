@@ -4,7 +4,7 @@ aliases:
   - ブロックアダマール変換 (block-Hadamard)
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **ブロックアダマール変換 (block-Hadamard)**

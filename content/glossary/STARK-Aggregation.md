@@ -4,7 +4,7 @@ aliases:
   - STARK集約
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **STARK集約**
@@ -19,6 +19,7 @@ date: '2026-12-12'
 
 ## この用語を使っている記事
 
+- [[posts/magicians-2026-12-12-e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum-30740|E-SHRINCS: Ethereum 向けエフェメラル鍵ポスト量子アカウント]]（2026-12-12）
 - [[posts/ethresear-2026-10-28-ephemeral-rollup-the-new-l1-5-of-ethereum-26187|エフェメラルロールアップ：イーサリアムの新たな「L1.5」]]（2026-10-28）
 
 ## 元の表記（英語）

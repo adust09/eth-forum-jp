@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -317,6 +317,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Bundled-Attestation-Propagation|Bundled Attestation Propagation]] — バンドル化されたアッテステーション伝播
 - [[glossary/burn-commitment|burn commitment]] — バーンコミットメント
 - [[glossary/Burn-Record|Burn Record]] — バーン記録
+- [[glossary/burn-on-use-payments|burn-on-use payments]] — 利用時バーン型支払い（Burn-on-use payments）
 - [[glossary/burn-to-mint-flow|burn-to-mint flow]] — バーン・トゥ・ミント・フロー
 - [[glossary/burned-tokenId-reuse|burned tokenId reuse]] — 焼却済みトークンIDの再利用
 - [[glossary/burnedBy|burnedBy]] — burnedBy (関数)
@@ -1246,6 +1247,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/minimal-enforcement-primitives|minimal enforcement primitives]] — 最小限の執行プリミティブ
 - [[glossary/Minimal-proxy-clones|Minimal-proxy clones]] — ミニマルプロキシクローン
 - [[glossary/mint-action-burn-sequence|mint → action → burn sequence]] — ミント→アクション→バーンシーケンス
+- [[glossary/mintburn-equilibrium|mint/burn equilibrium]] — ミント・バーン均衡（Mint/burn equilibrium）
 - [[glossary/MIPS-leaf-execution|MIPS leaf execution]] — MIPSリーフ実行
 - [[glossary/mirror-payload|mirror payload]] — ミラーペイロード
 - [[glossary/missing-history|missing history]] — 不足履歴
@@ -2220,6 +2222,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Vector-commitment|Vector commitment]] — ベクトルコミットメント
 - [[glossary/Velocity-Control|Velocity Control]] — 流動性速度制御
 - [[glossary/verifiable-agent-execution|verifiable agent execution]] — 検証可能なエージェント実行
+- [[glossary/verifiable-AI-judge|verifiable AI judge]] — 検証可能AIジャッジ（Verifiable AI judge）
 - [[glossary/verifiable-claims|verifiable claims]] — 検証可能なクレーム
 - [[glossary/Verifiable-Execution|Verifiable Execution]] — 検証可能な実行
 - [[glossary/Verifiable-projection|Verifiable projection]] — 検証可能なプロジェクション
@@ -2272,6 +2275,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Work-backed-Conflict-Resolution|Work-backed Conflict Resolution]] — 作業担保型紛争解決
 - [[glossary/working-set-effects|working-set effects]] — ワーキングセット効果
 - [[glossary/WOTS-39|WOTS-39]] — WOTS-39
+- [[glossary/WOTSC|WOTS+C]] — WOTS+C (Winternitz One-Time Signature with Checksum/Counter)
 - [[glossary/Wrench-attack|Wrench attack]] — レンチ攻撃
 - [[glossary/write-age-signal|write-age signal]] — 書き込み経過時間シグナル
 - [[glossary/write-age-tier|write-age tier]] — 書き込み経過時間階層
