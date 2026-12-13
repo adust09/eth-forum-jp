@@ -5,7 +5,7 @@ aliases:
   - commit-reveal scheme
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **コミット・リビール方式（コミット・リビールステップ）**
@@ -18,6 +18,7 @@ date: '2026-12-12'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-12-burn-on-use-payments-and-a-verifiable-ai-judge-for-rewarding-contributions-26412|使用時バーン決済と、貢献に対する報酬付与のための検証可能なAIジャッジ]]（2026-12-12）
 - [[posts/ethresear-2026-11-19-isopolia-a-three-tier-latency-l1-architecture-for-autonomous-ai-agents-owned-object-fastpay-d4-fencing-day-1-x25519-ml-kem-768-privacy-and-endogenous-amm-liquidation-bounds-26272|Isopolia: 自律AIエージェントのための3層レイテンシーL1アーキテクチャ - 所有オブジェクトFastPay (D4フェンシング)、Day-1 X25519 + ML-KEM-768プライバシー、および内生AMM清算バウンド]]（2026-11-19）
 
 ## 元の表記（英語）

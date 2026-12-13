@@ -4,7 +4,7 @@ aliases:
   - メムプール集約 (Mempool aggregation)
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **メムプール集約 (Mempool aggregation)**

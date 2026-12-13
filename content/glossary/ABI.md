@@ -4,7 +4,7 @@ aliases:
   - ABI (Application Binary Interface)
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **ABI (Application Binary Interface)**

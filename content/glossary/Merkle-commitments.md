@@ -4,7 +4,7 @@ aliases:
   - Merkleコミットメント (Merkle commitments)
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **Merkleコミットメント (Merkle commitments)**

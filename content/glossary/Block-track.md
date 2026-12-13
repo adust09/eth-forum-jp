@@ -4,7 +4,7 @@ aliases:
   - ブロックトラック (Block track)
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **ブロックトラック (Block track)**

@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21118,3 +21118,38 @@ description: |
 - auto_source_url: https://ethresear.ch/t/order-matters-formal-verification-of-regulatory-actions-on-security-tokens/26406
 - desc: |
   セキュリティトークンにおける凍結や没収などの規制アクションを型付けされた個別のコマンドとして扱い、処理の一貫性と透明性を保証する設計原則。
+
+## burn-on-use payments
+- ja: 利用時バーン型支払い（Burn-on-use payments）
+- related: [burn-and-mint]
+- auto_added: 2026-12-13
+- auto_source_topic_id: 26412
+- auto_source_url: https://ethresear.ch/t/burn-on-use-payments-and-a-verifiable-ai-judge-for-rewarding-contributions/26412
+- desc: |
+  サービス等の利用時に行われる支払いの全額をバーン（消却）することで、販売者側の収益やロックインのインセンティブを排除する経済メカニズム。収益目的の販売をなくし、真に有用なサービスの利用のみを動機付ける。
+
+## verifiable AI judge
+- ja: 検証可能AIジャッジ（Verifiable AI judge）
+- related: [fraud proof]
+- auto_added: 2026-12-13
+- auto_source_topic_id: 26412
+- auto_source_url: https://ethresear.ch/t/burn-on-use-payments-and-a-verifiable-ai-judge-for-rewarding-contributions/26412
+- desc: |
+  コントリビューションの価値や有害性を客観的に評価するAIモデルに対し、その判定結果を不正証明書（fraud proof）等を用いて検証・異議申し立て可能にした仕組み。委員会による主観的評価や政治的対立を回避し、自動かつ透明性の高い評価を実現する。
+
+## mint/burn equilibrium
+- ja: ミント・バーン均衡（Mint/burn equilibrium）
+- auto_added: 2026-12-13
+- auto_source_topic_id: 26412
+- auto_source_url: https://ethresear.ch/t/burn-on-use-payments-and-a-verifiable-ai-judge-for-rewarding-contributions/26412
+- desc: |
+  トークンの新規発行量（ミント）と消費時の消却量（バーン）のバランスを保ち、トークンの過度なインフレやデフレを防ぐための経済モデルおよび調達ルール。
+
+## WOTS+C
+- ja: WOTS+C (Winternitz One-Time Signature with Checksum/Counter)
+- related: [E-SHRINCS, leanSPHINCS]
+- auto_added: 2026-12-13
+- auto_source_topic_id: 30740
+- auto_source_url: https://ethereum-magicians.org/t/e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum/30740
+- desc: |
+  ハッシュチェーンを用いたワンタイム署名スキームの一種であり、チェックサムチェーンの代わりにカウンターを用いて固定和制約を満たすことで、署名サイズを圧縮する方式です。

@@ -4,7 +4,7 @@ aliases:
   - MetadataSet（イベント）
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **MetadataSet（イベント）**

@@ -4,7 +4,7 @@ aliases:
   - ソブリンERC-20受信保護
 tags:
   - glossary
-date: '2026-12-12'
+date: '2026-12-13'
 ---
 
 **ソブリンERC-20受信保護**
