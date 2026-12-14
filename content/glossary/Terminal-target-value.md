@@ -4,7 +4,7 @@ aliases:
   - 最終目標値
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **最終目標値**

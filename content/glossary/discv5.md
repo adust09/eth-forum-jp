@@ -4,7 +4,7 @@ aliases:
   - discv5 (ディスカバリーv5)
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **discv5 (ディスカバリーv5)**

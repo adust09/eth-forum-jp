@@ -6,7 +6,7 @@ aliases:
   - Zero Revocation Lists
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **ゼロメタデータブロードキャスト**

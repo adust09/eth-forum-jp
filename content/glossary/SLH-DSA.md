@@ -6,7 +6,7 @@ aliases:
   - FIPS 205
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **SLH-DSA (SPHINCS+)**
@@ -22,6 +22,7 @@ NISTによって標準化されたハッシュベースのデジタル署名ス�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-13-slh-dsa-sha2-128s-on-evm-conformance-negative-vectors-and-a-reproducible-differential-benchmark-pure-solidity-circle-arc-and-draft-eip-8538-26423|EVM上の SLH-DSA-SHA2-128s: 適合性ネガティブベクターと再現可能な差分ベンチマーク（純粋Solidity、Circle Arc、およびドラフトEIP-8538）]]（2026-12-13）
 - [[posts/ethresear-2026-12-06-binding-a-one-time-stealth-address-to-a-pre-registered-pq-commitment-two-constructions-and-what-an-slh-dsa-backup-path-costs-on-a-7702-delegate-26353|ワンタイム・ステルスアドレスの事前登録済み耐量子 (Post-Quantum) コミットメントへのバインディング：2つの構築手法と、7702デリゲートにおけるSLH-DSAバックアップパスのコスト]]（2026-12-06）
 - [[posts/ethresear-2026-11-06-how-large-can-eip-8141s-validation-budget-be-a-mempool-dos-benchmark-26224|[[glossary/EIP-8141|EIP-8141]]の検証予算はどれくらい大きくできるか？メムプールDoSベンチマーク]]（2026-11-06）
 - [[posts/magicians-2026-10-14-erc-8443-quantum-bridge-shield-29969|ERC-8443: 量子ブリッジシールド]]（2026-10-14）

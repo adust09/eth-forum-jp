@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -520,6 +520,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/custody-and-cell-bitarrays|custody and cell bitarrays]] — カストディおよびセルビット配列
 - [[glossary/Custody-and-physical-integrity-endorsement|Custody and physical integrity endorsement]] — カストディおよび物理的完全性の保証
 - [[glossary/Custody-Sampling|Custody Sampling]] — カストディサンプリング
+- [[glossary/cutoff-block|cutoff block]] — カットオフブロック (Cutoff Block)
 - [[glossary/CUTOFFBLOCK|CUTOFF_BLOCK]] — カットオフブロック
 - [[glossary/D4-Mutual-Exclusion|D4 Mutual Exclusion]] — D4相互排他
 - [[glossary/DA-propagation-burden|DA-propagation burden]] — DA伝播負荷 (Data Availability Propagation Burden)
@@ -542,6 +543,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/decentralized-arbitration|decentralized arbitration]] — 分散型仲裁
 - [[glossary/Decentralized-Guilds|Decentralized Guilds]] — 分散型ギルド
 - [[glossary/Decentralized-Identifiers|Decentralized Identifiers]] — 分散型識別子 (DID)
+- [[glossary/decentralized-identity-trilemma|decentralized identity trilemma]] — 分散型アイデンティティのトリレンマ (Decentralized Identity Trilemma)
 - [[glossary/Decentralized-State|Decentralized State]] — 分散型ステート
 - [[glossary/decentralized-studbook|decentralized studbook]] — 分散型血統登録簿 (decentralized studbook)
 - [[glossary/Decision-Policy|Decision Policy]] — 意思決定ポリシー
@@ -1622,6 +1624,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/proving-relation|proving relation]] — 証明関係
 - [[glossary/Proxy-graduation|Proxy graduation]] — プロキシの卒業
 - [[glossary/proxy-based-upgradeable-system|proxy-based upgradeable system]] — プロキシベースのアップグレード可能システム
+- [[glossary/pseudonym-parties|pseudonym parties]] — 仮名パーティ (Pseudonym Parties)
 - [[glossary/Public-flow|Public flow]] — パブリックフロー
 - [[glossary/Public-Input-Hash|Public Input Hash]] — 公開入力ハッシュ
 - [[glossary/public-order-flow|public order flow]] — 公開オーダーフロー
@@ -1812,6 +1815,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Security-Manifest|Security Manifest]] — セキュリティマニフェスト
 - [[glossary/Security-Semantics|Security Semantics]] — セキュリティセマンティクス
 - [[glossary/Security-token|Security token]] — セキュリティトークン
+- [[glossary/seed-set|seed set]] — シードセット (Seed Set)
 - [[glossary/Segmented-diffusion|Segmented diffusion]] — セグメント化された拡散 (Segmented diffusion)
 - [[glossary/Segmented-payload-diffusion|Segmented payload diffusion]] — セグメント化されたペイロード拡散
 - [[glossary/Selection-proofs|Selection proofs]] — 選択証明

@@ -5,7 +5,7 @@ aliases:
   - Lessee as a position
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **トークン化された借り手ポジション**

@@ -4,7 +4,7 @@ aliases:
   - 支払い先 (payTo)
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **支払い先 (payTo)**

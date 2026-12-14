@@ -4,7 +4,7 @@ aliases:
   - オーガニック・プロバー・キラー（Organic Prover Killers）
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **オーガニック・プロバー・キラー（Organic Prover Killers）**

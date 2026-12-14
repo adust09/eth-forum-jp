@@ -5,7 +5,7 @@ aliases:
   - SCOP
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **スマートコントラクト指向プログラミング**

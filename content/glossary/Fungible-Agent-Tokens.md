@@ -5,7 +5,7 @@ aliases:
   - FAT
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **ファンジブルエージェントトークン (FAT)**

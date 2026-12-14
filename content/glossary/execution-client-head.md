@@ -5,7 +5,7 @@ aliases:
   - EL client head
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **実行クライアントヘッド**

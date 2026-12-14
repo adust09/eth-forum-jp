@@ -4,7 +4,7 @@ aliases:
   - 不足状態
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **不足状態**
