@@ -5,7 +5,7 @@ aliases:
   - CompromisedSavior
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **セイバー（救済アドレス）**

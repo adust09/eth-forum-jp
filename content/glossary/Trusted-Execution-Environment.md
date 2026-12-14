@@ -5,7 +5,7 @@ aliases:
   - TEE
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **トラステッド実行環境 (TEE)**
@@ -19,6 +19,7 @@ date: '2026-12-13'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-13-what-the-realized-order-reveals-ordering-leakage-in-encrypted-mempools-26419|確定した順序が明かすもの：暗号化メムプールにおける順序リーク]]（2026-12-13）
 - [[posts/ethresear-2026-12-01-some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news-26316|最近の格子暗号のニュースを踏まえたFHE（および難読化）の将来に関する非コンセンサス的な楽観的予測]]（2026-12-01）
 - [[posts/magicians-2026-11-28-erc-8525-fhe-interaction-framework-fhe-if-30542|ERC-8525: FHEインタラクションフレームワーク (FHE-IF)]]（2026-11-28）
 - [[posts/ethresear-2026-11-18-encrypted-account-a-pin-that-lives-in-the-contract-26265|暗号化されたアカウント: コントラクト内に存在するPIN]]（2026-11-18）

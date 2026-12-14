@@ -5,7 +5,7 @@ aliases:
   - ARD Onchain
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **オンチェーン型エージェントリソース発見 (ARD Onchain)**

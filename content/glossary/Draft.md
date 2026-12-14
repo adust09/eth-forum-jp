@@ -4,7 +4,7 @@ aliases:
   - ドラフト (EIP/ERC)
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **ドラフト (EIP/ERC)**

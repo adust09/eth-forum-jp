@@ -6,7 +6,7 @@ aliases:
   - ξ_i-Entropy
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **半径ブラインドノイズ (Half-Radius Blind Noise)**

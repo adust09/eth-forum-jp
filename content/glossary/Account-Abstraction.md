@@ -5,7 +5,7 @@ aliases:
   - AA
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **アカウント抽象化**
@@ -20,6 +20,7 @@ Ethereumにおけるユーザーアカウントの概念を抽象化し、スマ
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-13-slh-dsa-sha2-128s-on-evm-conformance-negative-vectors-and-a-reproducible-differential-benchmark-pure-solidity-circle-arc-and-draft-eip-8538-26423|EVM上の SLH-DSA-SHA2-128s: 適合性ネガティブベクターと再現可能な差分ベンチマーク（純粋Solidity、Circle Arc、およびドラフトEIP-8538）]]（2026-12-13）
 - [[posts/magicians-2026-12-12-e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum-30740|E-SHRINCS: Ethereum 向けエフェメラル鍵ポスト量子アカウント]]（2026-12-12）
 - [[posts/ethresear-2026-12-06-binding-a-one-time-stealth-address-to-a-pre-registered-pq-commitment-two-constructions-and-what-an-slh-dsa-backup-path-costs-on-a-7702-delegate-26353|ワンタイム・ステルスアドレスの事前登録済み耐量子 (Post-Quantum) コミットメントへのバインディング：2つの構築手法と、7702デリゲートにおけるSLH-DSAバックアップパスのコスト]]（2026-12-06）
 - [[posts/ethresear-2026-12-05-a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts-26347|Ethereumアカウント向けの単体SLH-DSA検証器と休眠型ポスト量子リザーブ]]（2026-12-05）

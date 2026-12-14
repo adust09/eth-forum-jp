@@ -4,7 +4,7 @@ aliases:
   - ブラインド同時リリース (BSR)
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **ブラインド同時リリース (BSR)**
@@ -17,7 +17,7 @@ date: '2026-12-13'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-13-what-the-realized-order-reveals-ordering-leakage-in-encrypted-mempools-26419|確定した順序が明かすもの：暗号化メムプールにおける順序リーク]]（2026-12-13）
 
 ## 元の表記（英語）
 

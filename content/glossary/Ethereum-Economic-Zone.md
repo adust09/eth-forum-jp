@@ -5,7 +5,7 @@ aliases:
   - EEZ
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **イーサリアム経済圏 (EEZ)**

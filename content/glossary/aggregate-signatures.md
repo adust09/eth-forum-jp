@@ -5,7 +5,7 @@ aliases:
   - non-interactive multi-signature
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **集約署名**

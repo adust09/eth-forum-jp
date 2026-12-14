@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21153,3 +21153,39 @@ description: |
 - auto_source_url: https://ethereum-magicians.org/t/e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum/30740
 - desc: |
   ハッシュチェーンを用いたワンタイム署名スキームの一種であり、チェックサムチェーンの代わりにカウンターを用いて固定和制約を満たすことで、署名サイズを圧縮する方式です。
+
+## decentralized identity trilemma
+- ja: 分散型アイデンティティのトリレンマ (Decentralized Identity Trilemma)
+- related: [proof of personhood, sybil-resistance]
+- auto_added: 2026-12-14
+- auto_source_topic_id: 26420
+- auto_source_url: https://ethresear.ch/t/proof-of-personhood-by-synchronization-scalable-decentralized-simple/26420
+- desc: |
+  自己主権性、プライバシー、シビル耐性の3つの要件を同時に完全に満たすことが困難であるという分散型アイデンティティにおける課題。既存のプロトコルの多くはこのうちのいずれかを犠牲にしている。
+
+## pseudonym parties
+- ja: 仮名パーティ (Pseudonym Parties)
+- related: [proof of personhood, sybil resistance]
+- auto_added: 2026-12-14
+- auto_source_topic_id: 26420
+- auto_source_url: https://ethresear.ch/t/proof-of-personhood-by-synchronization-scalable-decentralized-simple/26420
+- desc: |
+  世界中の参加者が正確に同時に（ビデオ通話などを通じて）集まり、物理的に2つの場所に同時に存在できないという制約を利用して各参加者に1つのアイデンティティを付与するシビル耐性手法。
+
+## cutoff block
+- ja: カットオフブロック (Cutoff Block)
+- related: [smart contract, block height]
+- auto_added: 2026-12-14
+- auto_source_topic_id: 26420
+- auto_source_url: https://ethresear.ch/t/proof-of-personhood-by-synchronization-scalable-decentralized-simple/26420
+- desc: |
+  スマートコントラクトにおいて、トランザクションや提出物の受け付けを締め切る境界となるブロック。これ以降の提出は無効または対象外となる。
+
+## seed set
+- ja: シードセット (Seed Set)
+- related: [verified humans]
+- auto_added: 2026-12-14
+- auto_source_topic_id: 26420
+- auto_source_url: https://ethresear.ch/t/proof-of-personhood-by-synchronization-scalable-decentralized-simple/26420
+- desc: |
+  新しいプロトコルや分散型システムをブートストラップするために最初から信頼されている、あるいは検証済みとされる初期のエンティティやデータの集合。検証の起点として利用される。

@@ -4,7 +4,7 @@ aliases:
   - libp2p (リブピー・ツー・ピー)
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **libp2p (リブピー・ツー・ピー)**

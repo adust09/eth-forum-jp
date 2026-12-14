@@ -4,7 +4,7 @@ aliases:
   - 準備金ID
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **準備金ID**

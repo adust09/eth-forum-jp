@@ -6,7 +6,7 @@ aliases:
   - Ethereum Research and Development
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **イーサリアム研究開発**

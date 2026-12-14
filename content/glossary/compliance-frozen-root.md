@@ -6,7 +6,7 @@ aliases:
   - rt_frozen
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **コンプライアンス凍結ルート**

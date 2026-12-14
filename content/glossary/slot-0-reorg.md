@@ -4,7 +4,7 @@ aliases:
   - スロット0リorg
 tags:
   - glossary
-date: '2026-12-13'
+date: '2026-12-14'
 ---
 
 **スロット0リorg**
