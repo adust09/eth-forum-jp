@@ -4,7 +4,7 @@ aliases:
   - SafeTx（Safeトランザクション）
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **SafeTx（Safeトランザクション）**
@@ -18,7 +18,7 @@ Gnosis Safe（現Safe）ウォレットで使用される特定のトランザ�
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-15-who-authorized-the-key-that-signed-this-transaction-26439|このトランザクションに署名した鍵を誰が承認したのか？]]（2026-12-15）
 
 ## 元の表記（英語）
 

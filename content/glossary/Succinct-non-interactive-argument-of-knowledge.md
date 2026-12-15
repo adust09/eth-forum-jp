@@ -5,7 +5,7 @@ aliases:
   - SNARK
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **簡潔非対話型知識証明 (SNARK)**

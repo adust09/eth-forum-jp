@@ -4,7 +4,7 @@ aliases:
   - マークル証明
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **マークル証明**
@@ -20,6 +20,7 @@ date: '2026-12-14'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）
 - [[posts/ethresear-2026-12-10-distributed-validator-middlewares-and-post-quantum-signatures-26391|分散型バリデータミドルウェアとポスト量子署名]]（2026-12-10）
 - [[posts/ethresear-2026-12-10-sha3-384-vs-shake256-384-and-40b-vs-48b-for-100-year-ethereum-state-trees-sponge-cliffs-evm-spill-and-benchmarks-26397|SHA3-384 vs. SHAKE256-384 および 40B vs. 48B（100年イーサリアムステートツリーに向けて）：スポンジクリフ、EVMスピル、ベンチマーク]]（2026-12-10）
 - [[posts/ethresear-2026-12-09-post-quantum-soundness-of-leanvm-a-58-bit-bound-in-a-two-oracle-qrom-and-what-is-still-open-26382|leanVMの耐量子安全性：2オラクルQROMにおける58ビットのバウンドと未解決の課題]]（2026-12-09）

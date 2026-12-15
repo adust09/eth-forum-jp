@@ -4,7 +4,7 @@ aliases:
   - DELEGATECALL (デリゲートコール)
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **DELEGATECALL (デリゲートコール)**

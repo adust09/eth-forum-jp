@@ -5,7 +5,7 @@ aliases:
   - approved spending
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **ERC-20承認済み支出**

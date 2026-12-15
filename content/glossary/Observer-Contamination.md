@@ -4,7 +4,7 @@ aliases:
   - 観測者汚染
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **観測者汚染**

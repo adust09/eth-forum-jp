@@ -4,7 +4,7 @@ aliases:
   - 開示契約
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **開示契約**

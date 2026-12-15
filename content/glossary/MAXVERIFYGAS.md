@@ -4,7 +4,7 @@ aliases:
   - 検証ガス上限 (MAX_VERIFY_GAS)
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **検証ガス上限 (MAX_VERIFY_GAS)**

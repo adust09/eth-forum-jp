@@ -5,7 +5,7 @@ aliases:
   - Proposition 2
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **定数積AMMにおける50%上限（命題2）**

@@ -5,7 +5,7 @@ aliases:
   - Automated Cryptographic Validation Protocol
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **ACVP (Automated Cryptographic Validation Protocol)**

@@ -4,7 +4,7 @@ aliases:
   - コールデータフロア
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **コールデータフロア**
@@ -18,6 +18,7 @@ date: '2026-12-14'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）
 - [[posts/magicians-2026-11-29-rpc-standards-39-november-30-2026-30552|RPC標準 #39、2026年11月30日]]（2026-11-29）
 - [[posts/ethresear-2026-11-27-paths-to-post-quantum-execution-in-hegota-an-experimental-comparison-26304|Hegotáにおけるポスト量子実行への道筋：実験的比較]]（2026-11-27）
 - [[posts/magicians-2026-08-05-erc-8366-zero-knowledge-spending-policies-29281|ERC-8366: ゼロ知識支出ポリシー]]（2026-08-05）

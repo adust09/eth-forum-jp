@@ -5,7 +5,7 @@ aliases:
   - L2BEAT Stage 0
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **ステージ0 (L2BEAT)**

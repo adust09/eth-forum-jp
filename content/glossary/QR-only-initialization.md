@@ -5,7 +5,7 @@ aliases:
   - QR setup
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **QRコードのみによる初期化**

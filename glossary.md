@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21189,3 +21189,20 @@ description: |
 - auto_source_url: https://ethresear.ch/t/proof-of-personhood-by-synchronization-scalable-decentralized-simple/26420
 - desc: |
   新しいプロトコルや分散型システムをブートストラップするために最初から信頼されている、あるいは検証済みとされる初期のエンティティやデータの集合。検証の起点として利用される。
+
+## Proof of Human Work
+- ja: 人間労働証明 (Proof of Human Work)
+- related: [proof-of-work, proof-of-personhood]
+- auto_added: 2026-12-15
+- auto_source_topic_id: 26440
+- auto_source_url: https://ethresear.ch/t/nova-a-proof-of-human-work-protocol/26440
+- desc: |
+  プルーフ・オブ・ワークの計算の代わりに、人間の作業や労働をコンセンサスや検証のコストとして利用するL1プロトコルの概念。
+
+## white box verifier
+- ja: ホワイトボックス検証者 (white box verifier)
+- auto_added: 2026-12-15
+- auto_source_topic_id: 26440
+- auto_source_url: https://ethresear.ch/t/nova-a-proof-of-human-work-protocol/26440
+- desc: |
+  プロトコル内において、生成者に対して人間労働以上のコストを課すことができる検証システム。

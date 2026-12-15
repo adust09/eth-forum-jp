@@ -6,7 +6,7 @@ aliases:
   - contract code-size limit
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **EIP-170 デプロイ済みコントラクトコードサイズ制限**

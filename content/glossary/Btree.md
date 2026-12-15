@@ -4,7 +4,7 @@ aliases:
   - B+ツリー
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **B+ツリー**

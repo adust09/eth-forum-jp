@@ -5,7 +5,7 @@ aliases:
   - asset-side rate limiting
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **アセットレベルの利用制限（資産レベルの利用制限）**

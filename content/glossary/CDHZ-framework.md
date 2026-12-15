@@ -5,7 +5,7 @@ aliases:
   - CDHZ
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **CDHZフレームワーク**
