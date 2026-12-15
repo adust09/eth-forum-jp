@@ -5,7 +5,7 @@ aliases:
   - TRUST
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **型付き規制の均一性 (Typed Regulatory Uniformity)**

@@ -4,7 +4,7 @@ aliases:
   - 意図的なブロック非提出によるバイアス (Withholding Bias)
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **意図的なブロック非提出によるバイアス (Withholding Bias)**

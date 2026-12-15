@@ -5,7 +5,7 @@ aliases:
   - GEV
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **一般化された抽出可能価値 (GEV)**

@@ -4,7 +4,7 @@ aliases:
   - IAssetStatus (資産ステータスインターフェース)
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **IAssetStatus (資産ステータスインターフェース)**

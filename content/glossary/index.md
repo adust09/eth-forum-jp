@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -1590,6 +1590,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Proof-Object-Transport|Proof Object Transport]] — プルーフオブジェクト転送
 - [[glossary/proof-of-chain|proof of chain]] — チェーンの証明
 - [[glossary/Proof-of-Cloud|Proof of Cloud]] — プルーフ・オブ・クラウド
+- [[glossary/Proof-of-Human-Work|Proof of Human Work]] — 人間労働証明 (Proof of Human Work)
 - [[glossary/proof-of-inference|proof of inference]] — 推論証明 (proof of inference)
 - [[glossary/Proof-of-Personhood|Proof of Personhood]] — 人間性証明 (Proof of Personhood)
 - [[glossary/Proof-Profile|Proof Profile]] — 証明プロファイル (Proof Profile)
@@ -2266,6 +2267,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Weighted-endorsement|Weighted endorsement]] — 加重型承認 (Weighted endorsement)
 - [[glossary/WHIR-opening|WHIR opening]] — WHIRオープニング
 - [[glossary/WHIR-proof|WHIR proof]] — WHIR証明
+- [[glossary/white-box-verifier|white box verifier]] — ホワイトボックス検証者 (white box verifier)
 - [[glossary/Whole-payload-gossip|Whole-payload gossip]] — ホールペイロードゴシップ (Whole-payload gossip)
 - [[glossary/Whole-standard-assurance|Whole-standard assurance]] — 全体標準保証
 - [[glossary/width|width (MATCHA)]] — width (MATCHAにおける)

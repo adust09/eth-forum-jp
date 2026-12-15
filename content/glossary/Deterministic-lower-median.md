@@ -5,7 +5,7 @@ aliases:
   - lower median
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **決定論的下位中央値 (Deterministic lower median)**

@@ -4,7 +4,7 @@ aliases:
   - 事前チェック・事後効果（Checks-before-effects）
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **事前チェック・事後効果（Checks-before-effects）**

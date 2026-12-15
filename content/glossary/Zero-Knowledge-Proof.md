@@ -6,7 +6,7 @@ aliases:
   - ZK proof
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **ゼロ知識証明**
@@ -21,6 +21,7 @@ date: '2026-12-14'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）
 - [[posts/ethresear-2026-12-13-what-the-realized-order-reveals-ordering-leakage-in-encrypted-mempools-26419|確定した順序が明かすもの：暗号化メムプールにおける順序リーク]]（2026-12-13）
 - [[posts/ethresear-2026-12-09-post-quantum-soundness-of-leanvm-a-58-bit-bound-in-a-two-oracle-qrom-and-what-is-still-open-26382|leanVMの耐量子安全性：2オラクルQROMにおける58ビットのバウンドと未解決の課題]]（2026-12-09）
 - [[posts/ethresear-2026-12-06-protocol-one-interop-without-added-trust-assumptions-26352|Protocol One: 追加の信頼仮定なしの相互運用性]]（2026-12-06）

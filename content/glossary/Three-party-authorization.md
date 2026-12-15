@@ -4,7 +4,7 @@ aliases:
   - 三者承認
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **三者承認**

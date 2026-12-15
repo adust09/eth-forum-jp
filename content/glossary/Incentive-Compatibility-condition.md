@@ -5,7 +5,7 @@ aliases:
   - IC condition
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **インセンティブ整合性条件 (IC条件)**

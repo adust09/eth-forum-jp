@@ -5,7 +5,7 @@ aliases:
   - Minimum Anti-Collusion Infrastructure
 tags:
   - glossary
-date: '2026-12-14'
+date: '2026-12-15'
 ---
 
 **MACI (Minimum Anti-Collusion Infrastructure)**
