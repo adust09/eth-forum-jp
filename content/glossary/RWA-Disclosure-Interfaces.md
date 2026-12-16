@@ -5,7 +5,7 @@ aliases:
   - ERC RWA Disclosure Interfaces
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **RWA開示インターフェース**

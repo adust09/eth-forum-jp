@@ -4,7 +4,7 @@ aliases:
   - デポジットコントラクトアドレス (Deposit Contract Address)
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **デポジットコントラクトアドレス (Deposit Contract Address)**

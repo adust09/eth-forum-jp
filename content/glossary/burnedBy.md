@@ -4,7 +4,7 @@ aliases:
   - burnedBy (関数)
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **burnedBy (関数)**

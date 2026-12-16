@@ -4,7 +4,7 @@ aliases:
   - ノンスフリー・トランザクション (Nonce-free transactions)
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **ノンスフリー・トランザクション (Nonce-free transactions)**

@@ -4,7 +4,7 @@ aliases:
   - 委任チェーン (Delegation Chain)
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **委任チェーン (Delegation Chain)**

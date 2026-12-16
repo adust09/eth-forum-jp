@@ -5,7 +5,7 @@ aliases:
   - n_k_declaration
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **遅延検証**

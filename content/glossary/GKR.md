@@ -5,7 +5,7 @@ aliases:
   - Grand Product Argument
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **GKR (Grand Product Argument)**

@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -1862,6 +1862,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Settlement-Decoupled-Nanopayment-Ledger|Settlement-Decoupled Nanopayment Ledger]] — 決済分離型ナノペイメント台帳
 - [[glossary/sexed-DAG|sexed DAG]] — 性別付きDAG (sexed DAG)
 - [[glossary/SFId|SFI'd]] — SFI済み (Standardized for Inclusion済み)
+- [[glossary/SHA-NI|SHA-NI]] — SHA-NI (SHA-2 Native Instructions)
 - [[glossary/shadow-mode|shadow mode]] — シャドウモード
 - [[glossary/shadow-root|shadow-root]] — シャドウルート
 - [[glossary/Shapley-Value|Shapley Value]] — シャプレー値

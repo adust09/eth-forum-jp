@@ -4,7 +4,7 @@ aliases:
   - 離散対数
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **離散対数**

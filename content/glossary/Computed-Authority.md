@@ -4,7 +4,7 @@ aliases:
   - 算出権限
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **算出権限**
