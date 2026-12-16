@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21206,3 +21206,12 @@ description: |
 - auto_source_url: https://ethresear.ch/t/nova-a-proof-of-human-work-protocol/26440
 - desc: |
   プロトコル内において、生成者に対して人間労働以上のコストを課すことができる検証システム。
+
+## SHA-NI
+- ja: SHA-NI (SHA-2 Native Instructions)
+- related: [SLH-DSA]
+- auto_added: 2026-12-16
+- auto_source_topic_id: 26443
+- auto_source_url: https://ethresear.ch/t/what-should-native-slh-dsa-verification-cost-timings-on-three-cpus-and-hash-counts-for-all-twelve-fips-205-parameter-sets/26443
+- desc: |
+  IntelなどのCPUに搭載されているSHA-2ハッシュ計算をハードウェアアクセラレーションするための命令拡張です。

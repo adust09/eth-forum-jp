@@ -5,7 +5,7 @@ aliases:
   - Uniform Noise Indistinguishability
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **STACパラダイム (Uniform Noise Indistinguishability)**

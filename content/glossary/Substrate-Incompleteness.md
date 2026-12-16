@@ -4,7 +4,7 @@ aliases:
   - 基盤の不完全性（Substrate Incompleteness）
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **基盤の不完全性（Substrate Incompleteness）**

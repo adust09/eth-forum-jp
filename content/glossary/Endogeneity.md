@@ -4,7 +4,7 @@ aliases:
   - 内生性
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **内生性**

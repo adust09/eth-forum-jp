@@ -4,7 +4,7 @@ aliases:
   - ペイヤーによる資金回収（Payer clawback）
 tags:
   - glossary
-date: '2026-12-15'
+date: '2026-12-16'
 ---
 
 **ペイヤーによる資金回収（Payer clawback）**
