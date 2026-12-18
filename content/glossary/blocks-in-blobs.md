@@ -4,7 +4,7 @@ aliases:
   - ブロック・イン・ブロブ (blocks-in-blobs)
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **ブロック・イン・ブロブ (blocks-in-blobs)**

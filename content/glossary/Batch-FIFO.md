@@ -4,7 +4,7 @@ aliases:
   - バッチFIFO (Batch-FIFO)
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **バッチFIFO (Batch-FIFO)**

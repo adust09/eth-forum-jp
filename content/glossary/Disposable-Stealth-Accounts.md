@@ -5,7 +5,7 @@ aliases:
   - shards
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **使い捨てステルスアカウント (Disposable Stealth Accounts)**

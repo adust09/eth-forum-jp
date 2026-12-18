@@ -4,7 +4,7 @@ aliases:
   - マークル証明
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **マークル証明**
@@ -20,6 +20,8 @@ date: '2026-12-16'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-17-zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even-26464|Zero-DKG ハッシュベース耐量子閾値クォーラムを今日の EVM で実現する（469万ガス、t*=5 で損益分岐）]]（2026-12-17）
+- [[posts/ethresear-2026-12-15-verifying-leanvms-rust-verifier-in-verus-z3-smt-26444|Verus (Z3/SMT) による leanVM の Rust 検証器の検証]]（2026-12-15）
 - [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）
 - [[posts/ethresear-2026-12-10-distributed-validator-middlewares-and-post-quantum-signatures-26391|分散型バリデータミドルウェアとポスト量子署名]]（2026-12-10）
 - [[posts/ethresear-2026-12-10-sha3-384-vs-shake256-384-and-40b-vs-48b-for-100-year-ethereum-state-trees-sponge-cliffs-evm-spill-and-benchmarks-26397|SHA3-384 vs. SHAKE256-384 および 40B vs. 48B（100年イーサリアムステートツリーに向けて）：スポンジクリフ、EVMスピル、ベンチマーク]]（2026-12-10）

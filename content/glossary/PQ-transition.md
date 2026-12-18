@@ -5,7 +5,7 @@ aliases:
   - Post-Quantum transition
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **PQ移行 (ポスト量子移行)**

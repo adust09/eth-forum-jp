@@ -4,7 +4,7 @@ aliases:
   - ショアのアルゴリズム
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **ショアのアルゴリズム**
@@ -19,6 +19,7 @@ date: '2026-12-16'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-18-erc-8556-post-quantum-privacy-pool-for-ethereum-26467|ERC-8556：Ethereum 向け耐量子プライバシープール]]（2026-12-18）
 - [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
 
 ## 元の表記（英語）

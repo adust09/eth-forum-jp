@@ -4,7 +4,7 @@ aliases:
   - ラクーン-G (Raccoon-G)
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **ラクーン-G (Raccoon-G)**

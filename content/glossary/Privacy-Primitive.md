@@ -4,7 +4,7 @@ aliases:
   - プライバシープリミティブ (Privacy Primitive)
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **プライバシープリミティブ (Privacy Primitive)**

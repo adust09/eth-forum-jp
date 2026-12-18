@@ -4,7 +4,7 @@ aliases:
   - IEmergencyState（緊急状態インターフェース）
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **IEmergencyState（緊急状態インターフェース）**
