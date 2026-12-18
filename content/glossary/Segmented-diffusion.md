@@ -4,7 +4,7 @@ aliases:
   - セグメント化された拡散 (Segmented diffusion)
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **セグメント化された拡散 (Segmented diffusion)**

@@ -5,7 +5,7 @@ aliases:
   - enshrined Proposer-Builder Separation
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **ePBS (enshrined Proposer-Builder Separation)**

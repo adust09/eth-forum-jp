@@ -6,7 +6,7 @@ aliases:
   - sponge function
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **スポンジ構造 (sponge construction)**

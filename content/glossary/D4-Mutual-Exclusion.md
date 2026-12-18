@@ -4,7 +4,7 @@ aliases:
   - D4相互排他
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **D4相互排他**

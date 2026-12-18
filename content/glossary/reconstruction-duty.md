@@ -4,7 +4,7 @@ aliases:
   - 再構築義務
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **再構築義務**

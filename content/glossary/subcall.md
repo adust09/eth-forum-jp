@@ -4,7 +4,7 @@ aliases:
   - サブコール (subcall)
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **サブコール (subcall)**

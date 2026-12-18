@@ -5,7 +5,7 @@ aliases:
   - Scalable Transparent ARgument of Knowledge
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **STARK (スケーラブルで透過的な知識の引数)**
@@ -21,6 +21,9 @@ date: '2026-12-16'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-18-erc-8556-post-quantum-privacy-pool-for-ethereum-26467|ERC-8556：Ethereum 向け耐量子プライバシープール]]（2026-12-18）
+- [[posts/ethresear-2026-12-17-zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even-26464|Zero-DKG ハッシュベース耐量子閾値クォーラムを今日の EVM で実現する（469万ガス、t*=5 で損益分岐）]]（2026-12-17）
+- [[posts/ethresear-2026-12-15-verifying-leanvms-rust-verifier-in-verus-z3-smt-26444|Verus (Z3/SMT) による leanVM の Rust 検証器の検証]]（2026-12-15）
 - [[posts/ethresear-2026-12-10-sha3-384-vs-shake256-384-and-40b-vs-48b-for-100-year-ethereum-state-trees-sponge-cliffs-evm-spill-and-benchmarks-26397|SHA3-384 vs. SHAKE256-384 および 40B vs. 48B（100年イーサリアムステートツリーに向けて）：スポンジクリフ、EVMスピル、ベンチマーク]]（2026-12-10）
 - [[posts/magicians-2026-12-03-eip-8530-post-quantum-consensus-signatures-30592|EIP-8530: ポスト量子コンセンサス署名]]（2026-12-03）
 - [[posts/ethresear-2026-11-18-eip-8288-the-networking-side-of-recursive-aggregation-26263|EIP-8288: 再帰的集約のネットワーキング側面]]（2026-11-18）

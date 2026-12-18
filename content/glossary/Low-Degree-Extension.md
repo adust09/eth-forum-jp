@@ -5,7 +5,7 @@ aliases:
   - LDE
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **低次数拡張 (LDE)**

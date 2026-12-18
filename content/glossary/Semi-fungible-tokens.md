@@ -5,7 +5,7 @@ aliases:
   - SFT
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **半代替性トークン**

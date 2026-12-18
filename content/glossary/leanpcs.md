@@ -4,7 +4,7 @@ aliases:
   - leanPCS
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **leanPCS**
@@ -18,7 +18,7 @@ EthereumにおけるSTARK検証のための軽量な多項式コミットメン�
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-18-erc-8556-post-quantum-privacy-pool-for-ethereum-26467|ERC-8556：Ethereum 向け耐量子プライバシープール]]（2026-12-18）
 
 ## 元の表記（英語）
 

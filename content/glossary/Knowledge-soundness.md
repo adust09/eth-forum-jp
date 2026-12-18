@@ -4,7 +4,7 @@ aliases:
   - 知識健全性
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **知識健全性**

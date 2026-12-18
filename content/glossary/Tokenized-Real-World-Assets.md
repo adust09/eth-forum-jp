@@ -5,7 +5,7 @@ aliases:
   - Tokenized RWA
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **トークン化されたリアルワールドアセット (Tokenized RWA)**

@@ -4,7 +4,7 @@ aliases:
   - 市場操作しきい値 (market manipulation threshold)
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **市場操作しきい値 (market manipulation threshold)**

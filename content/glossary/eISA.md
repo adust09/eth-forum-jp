@@ -5,7 +5,7 @@ aliases:
   - Ethereum Instruction Set Architecture
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **eISA (Ethereum Instruction Set Architecture)**
@@ -21,7 +21,7 @@ Ethereumがゼロ知識証明の文脈で、証明効率を最大化するため
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-15-verifying-leanvms-rust-verifier-in-verus-z3-smt-26444|Verus (Z3/SMT) による leanVM の Rust 検証器の検証]]（2026-12-15）
 
 ## 元の表記（英語）
 

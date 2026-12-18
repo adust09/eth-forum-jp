@@ -5,7 +5,7 @@ aliases:
   - HNDL attacks
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **今すぐ収集し、後で解読する攻撃**

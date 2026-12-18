@@ -4,7 +4,7 @@ aliases:
   - leanSPHINCS（リーンSPHINCS）
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **leanSPHINCS（リーンSPHINCS）**
@@ -20,6 +20,7 @@ SPHINCS-の将来的なバリアントで、基盤となるハッシュ関数が
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-18-erc-8556-post-quantum-privacy-pool-for-ethereum-26467|ERC-8556：Ethereum 向け耐量子プライバシープール]]（2026-12-18）
 - [[posts/ethresear-2026-12-15-what-should-native-slh-dsa-verification-cost-timings-on-three-cpus-and-hash-counts-for-all-twelve-fips-205-parameter-sets-26443|ネイティブな SLH-DSA 検証のコストはどうあるべきか？ 3 つの CPU における実行時間と 12 通りの FIPS 205 パラメータセットにおけるハッシュ回数]]（2026-12-15）
 - [[posts/ethresear-2026-11-27-paths-to-post-quantum-execution-in-hegota-an-experimental-comparison-26304|Hegotáにおけるポスト量子実行への道筋：実験的比較]]（2026-11-27）
 - [[posts/ethresear-2026-11-25-focil-and-ethereums-pq-transition-26292|FOCILとイーサリアムのPQ移行]]（2026-11-25）

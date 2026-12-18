@@ -4,7 +4,7 @@ aliases:
   - 構成（ACDF）
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **構成（ACDF）**

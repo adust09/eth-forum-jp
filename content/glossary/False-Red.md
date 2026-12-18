@@ -4,7 +4,7 @@ aliases:
   - 偽陰性相違（False Red）
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **偽陰性相違（False Red）**

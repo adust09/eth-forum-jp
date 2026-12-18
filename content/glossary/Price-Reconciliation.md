@@ -5,7 +5,7 @@ aliases:
   - Reconciliation
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **価格調整（リコンシリエーション）**

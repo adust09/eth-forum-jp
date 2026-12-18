@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -1647,6 +1647,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Quantum-preimage|Quantum preimage]] — 量子的原像（耐性）
 - [[glossary/Quantum-Random-Oracle-Model|Quantum Random Oracle Model]] — 量子ランダムオラクルモデル（QROM）
 - [[glossary/Quantum-resistant-Signature|Quantum-resistant Signature]] — 量子耐性署名
+- [[glossary/QuorumFoldAir|QuorumFoldAir]] — QuorumFoldAir
 - [[glossary/Quote-clock|Quote clock]] — クオートクロック
 - [[glossary/R1CS-Constraint|R1CS Constraint]] — R1CS制約
 - [[glossary/Raccoon|Raccoon]] — ラクーン (Raccoon)
@@ -2293,6 +2294,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Zero-Knowledge-Proof-of-Seed|Zero Knowledge Proof of Seed]] — シードのゼロ知識証明 (Zero Knowledge Proof of Seed)
 - [[glossary/Zero-Communication-Intra-Epoch-Revocation|Zero-Communication Intra-Epoch Revocation]] — ゼロ通信エポック内取り消し
 - [[glossary/zero-coupon-bond|zero-coupon bond]] — ゼロクーポン債
+- [[glossary/Zero-DKG|Zero-DKG]] — 分散鍵生成なし（Zero-DKG）
 - [[glossary/Zero-Fee-Joint-Optimum|Zero-Fee Joint Optimum]] — ゼロ手数料共同最適（命題1）
 - [[glossary/Zero-Knowledge-Consensus-Layer|Zero-Knowledge Consensus Layer]] — ゼロ知識コンセンサス層 (zkCL)
 - [[glossary/Zero-Knowledge-Contingent-Payments|Zero-Knowledge Contingent Payments]] — ゼロ知識条件付き支払い

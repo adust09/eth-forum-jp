@@ -5,7 +5,7 @@ aliases:
   - PQS
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **量子耐性署名 (post-quantum signatures)**

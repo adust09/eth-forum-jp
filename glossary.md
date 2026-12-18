@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21215,3 +21215,22 @@ description: |
 - auto_source_url: https://ethresear.ch/t/what-should-native-slh-dsa-verification-cost-timings-on-three-cpus-and-hash-counts-for-all-twelve-fips-205-parameter-sets/26443
 - desc: |
   IntelなどのCPUに搭載されているSHA-2ハッシュ計算をハードウェアアクセラレーションするための命令拡張です。
+
+## Zero-DKG
+- ja: 分散鍵生成なし（Zero-DKG）
+- aliases: [zero distributed key generation]
+- related: [distributed validator technology]
+- auto_added: 2026-12-18
+- auto_source_topic_id: 26464
+- auto_source_url: https://ethresear.ch/t/zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even/26464
+- desc: |
+  分散鍵生成（DKG）や信頼できるディーラーを必要とせず、各署名者が独立して鍵を管理・生成する方式。
+
+## QuorumFoldAir
+- ja: QuorumFoldAir
+- related: [stark, arithmetic circuit]
+- auto_added: 2026-12-18
+- auto_source_topic_id: 26464
+- auto_source_url: https://ethresear.ch/t/zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even/26464
+- desc: |
+  複数の署名グループの承認やMerkleパス、ウェイトを検証し、グループごとの集約結果を出力するSTARKのAIR（Algebraic Intermediate Representation）回路。

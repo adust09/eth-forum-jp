@@ -5,7 +5,7 @@ aliases:
   - Standardized for Inclusion
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **SFI済み (Standardized for Inclusion済み)**

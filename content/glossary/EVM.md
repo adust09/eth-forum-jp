@@ -5,7 +5,7 @@ aliases:
   - Ethereum Virtual Machine
 tags:
   - glossary
-date: '2026-12-16'
+date: '2026-12-18'
 ---
 
 **EVM (イーサリアム仮想マシン)**
@@ -21,6 +21,8 @@ date: '2026-12-16'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-17-zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even-26464|Zero-DKG ハッシュベース耐量子閾値クォーラムを今日の EVM で実現する（469万ガス、t*=5 で損益分岐）]]（2026-12-17）
+- [[posts/ethresear-2026-12-16-160-bit-leansphincs-parameter-cliffs-17-vs-18-fors-trees-16-6-6-hypertrees-and-the-5x-calldata-floor-overhang-26451|160ビット leanSPHINCS のパラメータ・クリフ：17対18の FORS ツリー、16+6+6 ハイパーツリー、そして 5倍のコールデータフロア・オーバーハング]]（2026-12-16）
 - [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）
 - [[posts/ethresear-2026-12-13-proof-of-personhood-by-synchronization-scalable-decentralized-simple-26420|同期による証明可能性（Proof of Personhood）: スケーラブルで、分散型かつシンプルなアプローチ]]（2026-12-13）
 - [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
