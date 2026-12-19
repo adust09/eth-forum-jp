@@ -4,7 +4,7 @@ aliases:
   - 不正なフォーク（fraudulent fork）
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **不正なフォーク（fraudulent fork）**

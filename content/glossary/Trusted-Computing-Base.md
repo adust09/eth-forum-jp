@@ -5,7 +5,7 @@ aliases:
   - TCB
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **信頼された計算基盤 (TCB)**

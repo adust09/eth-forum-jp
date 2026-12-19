@@ -4,7 +4,7 @@ aliases:
   - 破壊証明 (destruction receipt)
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **破壊証明 (destruction receipt)**

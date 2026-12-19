@@ -4,7 +4,7 @@ aliases:
   - 人間労働証明 (Proof of Human Work)
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **人間労働証明 (Proof of Human Work)**

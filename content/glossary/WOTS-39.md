@@ -4,7 +4,7 @@ aliases:
   - WOTS-39
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **WOTS-39**

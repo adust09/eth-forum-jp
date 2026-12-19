@@ -5,7 +5,7 @@ aliases:
   - etx
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **暗号化されたトランザクション**

@@ -5,7 +5,7 @@ aliases:
   - post-quantum account
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **量子耐性アカウント (pq-account)**

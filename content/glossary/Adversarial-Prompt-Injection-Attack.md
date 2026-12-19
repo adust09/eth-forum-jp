@@ -5,7 +5,7 @@ aliases:
   - Prompt Injection Attack
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **敵対的プロンプトインジェクション攻撃**

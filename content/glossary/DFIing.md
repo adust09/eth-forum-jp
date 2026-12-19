@@ -5,7 +5,7 @@ aliases:
   - Deferred for Inclusion
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **DFI中 (Deferred for Inclusion中)**
@@ -19,7 +19,7 @@ Ethereum Improvement Proposal (EIP)のプロトコルへの組み込みが、特
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-18-pricing-eip-8563-keccakf1600-for-zk-evms-and-hegota-shake256-320-the-17w-4-coupling-invariant-26474|EIP-8563 (KECCAKF1600) とヘゴタ SHAKE256-320 の価格設定：zkEVM と 17W/4 結合不変量]]（2026-12-18）
 
 ## 元の表記（英語）
 

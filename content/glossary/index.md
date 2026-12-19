@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -759,11 +759,13 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Ethereum-JSON-RPC-Specification|Ethereum JSON-RPC Specification]] — Ethereum JSON-RPC仕様
 - [[glossary/Ethereum-Transparency-Layer|Ethereum Transparency Layer]] — イーサリアム透明性レイヤー (ETL)
 - [[glossary/Ethereum-validator|Ethereum validator]] — イーサリアムバリデータ
+- [[glossary/Ethereum-only-focused-wallet|Ethereum-only focused wallet]] — イーサリアム特化型ウォレット
 - [[glossary/Ethp2p|Ethp2p]] — Ethp2p (イーサリアムP2Pプロトコル)
 - [[glossary/ETNL-Semantic-Layer|ETNL Semantic Layer]] — ETNLセマンティックレイヤー (実行トレース正規化レイヤー)
 - [[glossary/etxseen-bitfield|etx_seen bitfield]] — etx_seenビットフィールド
 - [[glossary/Evaluated-Work-Record|Evaluated Work Record]] — 評価済み作業記録
 - [[glossary/Even-Cofactor-Curve|Even Cofactor Curve]] — 偶数コファクター曲線
+- [[glossary/Even-Mansour|Even-Mansour]] — Even-Mansour (EM)
 - [[glossary/Event-history-vs-View-consistency|Event history vs. View consistency]] — イベント履歴とビューの一貫性
 - [[glossary/Event-only-data|Event-only data]] — イベントのみのデータ
 - [[glossary/Events-only-write-side-design|Events-only write-side design]] — イベントのみの書き込み側設計
@@ -1132,6 +1134,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Lean-4|Lean 4]] — Lean 4
 - [[glossary/Lean-Staking|Lean Staking]] — リーンステーキング
 - [[glossary/LeanDA-STARK|LeanDA STARK]] — LeanDA STARK
+- [[glossary/leanFAEST|leanFAEST]] — leanFAEST
 - [[glossary/leanpcs|leanpcs]] — leanPCS
 - [[glossary/LeanSha256|LeanSha256]] — LeanSha256
 - [[glossary/leanSpec|leanSpec]] — leanSpec
@@ -2248,6 +2251,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Vietoris-Rips-construction|Vietoris-Rips construction]] — ヴィエトリス・リップス構成
 - [[glossary/Virtual-Black-Box-Obfuscation|Virtual Black-Box Obfuscation (lite)]] — 仮想ブラックボックス難読化 (VBB-lite)
 - [[glossary/virtual-mempools|virtual mempools]] — 仮想メモリプール
+- [[glossary/VOLE-in-the-Head|VOLE-in-the-Head]] — VOLE-in-the-Head (VOLEitH)
 - [[glossary/VOPS-Profiles|VOPS Profiles]] — VOPSプロファイル (Validity-Only Partial Statelessness Profiles)
 - [[glossary/VRF|VRF]] — 検証可能乱数関数 (VRF)
 - [[glossary/VWU|VWU]] — VWU (Vote Weight Unit)

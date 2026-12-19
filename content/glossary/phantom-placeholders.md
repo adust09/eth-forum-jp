@@ -4,7 +4,7 @@ aliases:
   - ファントムプレースホルダー (phantom placeholders)
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **ファントムプレースホルダー (phantom placeholders)**

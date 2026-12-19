@@ -4,7 +4,7 @@ aliases:
   - 累積型EIP-712バウチャー
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **累積型EIP-712バウチャー**
