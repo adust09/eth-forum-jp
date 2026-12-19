@@ -5,7 +5,7 @@ aliases:
   - Leighton-Micali Signature key
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **LMSキー (Leighton-Micali Signature key)**

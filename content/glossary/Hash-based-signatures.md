@@ -4,7 +4,7 @@ aliases:
   - ハッシュベース署名
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **ハッシュベース署名**
@@ -19,6 +19,7 @@ date: '2026-12-18'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-18-leanfaest-faest-post-quantum-signature-in-leanvm-26475|leanFAEST: leanVM 上での FAEST ポスト量子署名]]（2026-12-18）
 - [[posts/ethresear-2026-12-15-who-authorized-the-key-that-signed-this-transaction-26439|このトランザクションに署名した鍵を誰が承認したのか？]]（2026-12-15）
 - [[posts/ethresear-2026-12-10-sequential-unwrapped-permutation-combiners-vs-salted-xor-for-post-quantum-hash-signatures-lean-4-proofs-and-armv8-hardware-benchmarks-26389|順次ラップ解除型置換コンバイナー対ソルト付きXOR（ポスト量子ハッシュ署名向け）：Lean 4証明とARMv8ハードウェアベンチマーク]]（2026-12-10）
 - [[posts/ethresear-2026-12-05-a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts-26347|Ethereumアカウント向けの単体SLH-DSA検証器と休眠型ポスト量子リザーブ]]（2026-12-05）

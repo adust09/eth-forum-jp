@@ -5,7 +5,7 @@ aliases:
   - Ethereum Improvement Proposal
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **EIP（Ethereum 改善提案）**
@@ -20,6 +20,7 @@ Core, Networking, Interface, ERC などのカテゴリがある。
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-18-leanfaest-faest-post-quantum-signature-in-leanvm-26475|leanFAEST: leanVM 上での FAEST ポスト量子署名]]（2026-12-18）
 - [[posts/magicians-2026-12-12-e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum-30740|E-SHRINCS: Ethereum 向けエフェメラル鍵ポスト量子アカウント]]（2026-12-12）
 - [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
 - [[posts/magicians-2026-12-03-eip-8530-post-quantum-consensus-signatures-30592|EIP-8530: ポスト量子コンセンサス署名]]（2026-12-03）

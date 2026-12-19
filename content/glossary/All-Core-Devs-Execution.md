@@ -5,7 +5,7 @@ aliases:
   - ACDE
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **All Core Devs - Execution (ACDE)**

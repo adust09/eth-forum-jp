@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21234,3 +21234,41 @@ description: |
 - auto_source_url: https://ethresear.ch/t/zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even/26464
 - desc: |
   複数の署名グループの承認やMerkleパス、ウェイトを検証し、グループごとの集約結果を出力するSTARKのAIR（Algebraic Intermediate Representation）回路。
+
+## Ethereum-only focused wallet
+- ja: イーサリアム特化型ウォレット
+- related: [embedded wallets, smart wallet]
+- auto_added: 2026-12-19
+- auto_source_topic_id: 26477
+- auto_source_url: https://ethresear.ch/t/advice-for-a-new-ethereum-focused-wallet/26477
+- desc: |
+  複数のブロックチェーンではなく、イーサリアムエコシステムに特化して高度なサポートや機能を提供する暗号資産ウォレットの設計思想やアプローチ。
+
+## leanFAEST
+- ja: leanFAEST
+- related: [FAEST, leanVM]
+- auto_added: 2026-12-19
+- auto_source_topic_id: 26475
+- auto_source_url: https://ethresear.ch/t/leanfaest-faest-post-quantum-signature-in-leanvm/26475
+- desc: |
+  leanVM上でFAEST署名を検証するためのプロトタイプ実装。AESおよびKeccakベースの耐量子署名スキームをzkVM内で検証可能にすることを目的としている。
+
+## VOLE-in-the-Head
+- ja: VOLE-in-the-Head (VOLEitH)
+- aliases: [VOLEitH]
+- related: [FAEST]
+- auto_added: 2026-12-19
+- auto_source_topic_id: 26475
+- auto_source_url: https://ethresear.ch/t/leanfaest-faest-post-quantum-signature-in-leanvm/26475
+- desc: |
+  コミットされたシードからVOLE相関を導出し、非対話型かつ公開検証可能なゼロ知識証明を構成する手法。FAESTなどの耐量子署名スキームで用いられる。
+
+## Even-Mansour
+- ja: Even-Mansour (EM)
+- aliases: [EM]
+- related: [FAEST]
+- auto_added: 2026-12-19
+- auto_source_topic_id: 26475
+- auto_source_url: https://ethresear.ch/t/leanfaest-faest-post-quantum-signature-in-leanvm/26475
+- desc: |
+  ブロック暗号を公開パーテーションとして利用し、秘密鍵を入力とする暗号学的構成法。鍵スケジュールの証明を簡略化するためFAESTのバリアントなどで採用されている。

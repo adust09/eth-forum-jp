@@ -4,7 +4,7 @@ aliases:
   - 資産ID
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **資産ID**

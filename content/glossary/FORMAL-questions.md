@@ -4,7 +4,7 @@ aliases:
   - 形式的質問
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **形式的質問**

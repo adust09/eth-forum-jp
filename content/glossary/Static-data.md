@@ -5,7 +5,7 @@ aliases:
   - Static transaction data
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **静的データ**

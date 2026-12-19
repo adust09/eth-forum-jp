@@ -5,7 +5,7 @@ aliases:
   - AITO
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **AI推論トークンオンチェーン**

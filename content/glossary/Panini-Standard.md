@@ -4,7 +4,7 @@ aliases:
   - Panini標準
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **Panini標準**

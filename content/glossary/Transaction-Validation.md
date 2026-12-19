@@ -5,7 +5,7 @@ aliases:
   - tx validation
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **トランザクション検証**

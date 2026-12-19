@@ -5,7 +5,7 @@ aliases:
   - ACDC
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **オールコア開発者会議 - コンセンサス**

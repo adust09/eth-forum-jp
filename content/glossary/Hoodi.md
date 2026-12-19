@@ -4,7 +4,7 @@ aliases:
   - Hoodi (テストネット)
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **Hoodi (テストネット)**

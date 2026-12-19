@@ -4,7 +4,7 @@ aliases:
   - 部分バーン
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **部分バーン**

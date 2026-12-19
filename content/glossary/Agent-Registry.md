@@ -5,7 +5,7 @@ aliases:
   - IAgentRegistry
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **エージェントレジストリ**

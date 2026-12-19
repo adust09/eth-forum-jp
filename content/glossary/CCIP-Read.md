@@ -5,7 +5,7 @@ aliases:
   - EIP-3668
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **CCIP-Read**

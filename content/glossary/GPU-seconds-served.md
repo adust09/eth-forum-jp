@@ -4,7 +4,7 @@ aliases:
   - GPU稼働秒数
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **GPU稼働秒数**

@@ -5,7 +5,7 @@ aliases:
   - ERC-8474
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **ERC-20遅延アンロック**

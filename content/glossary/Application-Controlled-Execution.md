@@ -5,7 +5,7 @@ aliases:
   - ACE
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **アプリケーション制御型実行 (ACE)**

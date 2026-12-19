@@ -6,7 +6,7 @@ aliases:
   - FIPS 205
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **SLH-DSA (SPHINCS+)**

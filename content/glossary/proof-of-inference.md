@@ -5,7 +5,7 @@ aliases:
   - proof of correct inference
 tags:
   - glossary
-date: '2026-12-18'
+date: '2026-12-19'
 ---
 
 **推論証明 (proof of inference)**
