@@ -4,7 +4,7 @@ aliases:
   - リorg耐性 (reorg-resistant)
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **リorg耐性 (reorg-resistant)**

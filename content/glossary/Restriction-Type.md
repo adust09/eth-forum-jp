@@ -4,7 +4,7 @@ aliases:
   - 制限タイプ
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **制限タイプ**

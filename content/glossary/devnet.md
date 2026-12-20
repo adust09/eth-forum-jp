@@ -5,7 +5,7 @@ aliases:
   - development network
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **開発ネットワーク (devnet)**
@@ -18,6 +18,7 @@ Ethereumのプロトコルアップグレードや新機能のテストのため
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-16-migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware-26447|Ethereumのステートをライブ移行：午後のひとときで、推奨ハードウェアの半分を使って]]（2026-12-16）
 - [[posts/ethresear-2026-12-06-a-plausible-much-faster-path-towards-pq-el-key-rotation-exists-and-heres-what-itll-cost-us-26356|耐量子EL鍵ローテーションに向けた、現実的かつ圧倒的に高速なパスの存在と、その代償]]（2026-12-06）
 - [[posts/magicians-2026-11-26-a-better-pipeline-toward-pq-and-censorship-resistant-ethereum-30522|PQと検閲耐性イーサリアムに向けたより良いパイプライン]]（2026-11-26）
 - [[posts/magicians-2026-11-24-all-core-devs-testing-acdt-105-november-30-2026-30500|全コア開発者会議 - テスト (ACDT) #105、2026年11月30日]]（2026-11-24）

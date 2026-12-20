@@ -5,7 +5,7 @@ aliases:
   - EIP-8184
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **LUCID (EIP-8184)**

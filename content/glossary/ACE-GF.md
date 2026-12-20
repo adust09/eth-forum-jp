@@ -5,7 +5,7 @@ aliases:
   - Atomic Cryptographic Entity Generative Framework
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **ACE-GF (Atomic Cryptographic Entity Generative Framework)**

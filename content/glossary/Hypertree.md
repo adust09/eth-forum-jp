@@ -4,7 +4,7 @@ aliases:
   - ハイパーツリー
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **ハイパーツリー**
@@ -20,7 +20,7 @@ SPHINCS+のようなハッシュベース署名スキームで用いられる、
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-18-slh-dsa-capability-fragments-delegated-spending-classes-inside-standard-fips-205-signatures-26471|SLH-DSA ケーパビリティ・フラグメント：標準 FIPS 205 署名内に組み込まれた委任型支出クラス]]（2026-12-18）
 
 ## 元の表記（英語）
 

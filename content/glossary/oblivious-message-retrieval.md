@@ -5,7 +5,7 @@ aliases:
   - OMR
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **秘匿メッセージ検索 (OMR)**

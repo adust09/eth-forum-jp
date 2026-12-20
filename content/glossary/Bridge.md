@@ -4,7 +4,7 @@ aliases:
   - ブリッジ (L2)
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **ブリッジ (L2)**

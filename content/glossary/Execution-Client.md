@@ -4,7 +4,7 @@ aliases:
   - 実行クライアント
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **実行クライアント**
@@ -19,6 +19,7 @@ Ethereumノードの主要コンポーネントの一つで、Ethereum Virtual M
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-16-migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware-26447|Ethereumのステートをライブ移行：午後のひとときで、推奨ハードウェアの半分を使って]]（2026-12-16）
 - [[posts/ethresear-2026-12-10-g3b-the-geth-gigagas-builder-26395|G3B：Geth GigaGasビルダー]]（2026-12-10）
 - [[posts/ethresear-2026-11-27-paths-to-post-quantum-execution-in-hegota-an-experimental-comparison-26304|Hegotáにおけるポスト量子実行への道筋：実験的比較]]（2026-11-27）
 - [[posts/magicians-2026-11-04-eip-8484-slotduration-opcode-30276|EIP-8484: SLOTDURATION オペコード]]（2026-11-04）

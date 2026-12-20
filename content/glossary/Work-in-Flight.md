@@ -4,7 +4,7 @@ aliases:
   - 処理中の作業（Work in Flight）
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **処理中の作業（Work in Flight）**

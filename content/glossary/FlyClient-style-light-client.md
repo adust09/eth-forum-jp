@@ -5,7 +5,7 @@ aliases:
   - FlyClient
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **FlyClient型ライトクライアント**

@@ -4,7 +4,7 @@ aliases:
   - スロット0リorg
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **スロット0リorg**
@@ -18,7 +18,7 @@ date: '2026-12-19'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-16-migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware-26447|Ethereumのステートをライブ移行：午後のひとときで、推奨ハードウェアの半分を使って]]（2026-12-16）
 
 ## 元の表記（英語）
 

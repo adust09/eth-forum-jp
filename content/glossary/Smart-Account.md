@@ -5,7 +5,7 @@ aliases:
   - Smart Contract Account
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **スマートアカウント**
@@ -19,6 +19,7 @@ date: '2026-12-19'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-18-i-restored-the-right-key-where-is-my-smart-account-26469|正しい鍵を復元した。では、私のスマートアカウントはどこにある？]]（2026-12-18）
 - [[posts/magicians-2026-12-12-e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum-30740|E-SHRINCS: Ethereum 向けエフェメラル鍵ポスト量子アカウント]]（2026-12-12）
 - [[posts/magicians-2026-11-25-ethlabs-position-on-glamsterdam-30518|Ethlabsのグラムステルダムに関する見解]]（2026-11-25）
 - [[posts/magicians-2026-11-23-erc-8516-sovereign-erc-20-receive-protection-30485|ERC-8516: ERC-20受信保護の主権的制御]]（2026-11-23）

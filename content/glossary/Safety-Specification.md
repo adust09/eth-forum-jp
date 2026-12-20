@@ -4,7 +4,7 @@ aliases:
   - 安全仕様書
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **安全仕様書**

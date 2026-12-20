@@ -5,7 +5,7 @@ aliases:
   - extractor
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **知識抽出器**
