@@ -4,7 +4,7 @@ aliases:
   - A-tuned (エーチューンド)
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **A-tuned (エーチューンド)**

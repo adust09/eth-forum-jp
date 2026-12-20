@@ -4,7 +4,7 @@ aliases:
   - 資金配分DAO
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **資金配分DAO**

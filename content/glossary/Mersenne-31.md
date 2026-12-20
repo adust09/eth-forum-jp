@@ -4,7 +4,7 @@ aliases:
   - Mersenne-31素数体
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **Mersenne-31素数体**

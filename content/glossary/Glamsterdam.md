@@ -4,7 +4,7 @@ aliases:
   - グラムステルダム
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **グラムステルダム**
@@ -17,6 +17,7 @@ Ethereumの将来のアップグレードまたは開発ネットワークのコ
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-16-migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware-26447|Ethereumのステートをライブ移行：午後のひとときで、推奨ハードウェアの半分を使って]]（2026-12-16）
 - [[posts/ethresear-2026-12-10-g3b-the-geth-gigagas-builder-26395|G3B：Geth GigaGasビルダー]]（2026-12-10）
 - [[posts/magicians-2026-12-09-all-core-devs-testing-acdt-107-december-14-2026-30711|All Core Devs - Testing (ACDT) #107 開催ノート（2026年12月14日）]]（2026-12-09）
 - [[posts/ethresear-2026-11-27-paths-to-post-quantum-execution-in-hegota-an-experimental-comparison-26304|Hegotáにおけるポスト量子実行への道筋：実験的比較]]（2026-11-27）

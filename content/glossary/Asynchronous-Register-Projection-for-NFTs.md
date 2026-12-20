@@ -5,7 +5,7 @@ aliases:
   - ERC-8415
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **NFTの非同期レジスタプロジェクション**

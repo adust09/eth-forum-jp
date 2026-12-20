@@ -5,7 +5,7 @@ aliases:
   - ZK-nullifiers
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **ZKヌリファイア（ゼロ知識ヌリファイア）**

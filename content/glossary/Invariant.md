@@ -4,7 +4,7 @@ aliases:
   - 不変条件
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **不変条件**

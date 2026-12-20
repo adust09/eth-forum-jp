@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21272,3 +21272,22 @@ description: |
 - auto_source_url: https://ethresear.ch/t/leanfaest-faest-post-quantum-signature-in-leanvm/26475
 - desc: |
   ブロック暗号を公開パーテーションとして利用し、秘密鍵を入力とする暗号学的構成法。鍵スケジュールの証明を簡略化するためFAESTのバリアントなどで採用されている。
+
+## capability fragment
+- ja: ケーパビリティフラグメント (Capability Fragment)
+- aliases: [fragment]
+- related: [slh-dsa, xmss, wots+]
+- auto_added: 2026-12-20
+- auto_source_topic_id: 26471
+- auto_source_url: https://ethresear.ch/t/slh-dsa-capability-fragments-delegated-spending-classes-inside-standard-fips-205-signatures/26471
+- desc: |
+  単一のSLH-DSA公開鍵の下で、親ツリーから部分的なXMSSサブツリーを委任されることで独立した署名権限を持つセッションキーやデバイス向けの概念。追加のオンチェーン登録を必要とせず、プレフィックスのグラインディングによって検証器の変更なしで代理署名を実現する。
+
+## deployment event
+- ja: デプロイイベント
+- related: [factory, smart account]
+- auto_added: 2026-12-20
+- auto_source_topic_id: 26469
+- auto_source_url: https://ethresear.ch/t/i-restored-the-right-key-where-is-my-smart-account/26469
+- desc: |
+  コントラクトやスマートアカウントがブロックチェーン上に新しくデプロイされた際に発行されるイベント。アドレスと作成者や鍵の結びつきを示すために重要となる。

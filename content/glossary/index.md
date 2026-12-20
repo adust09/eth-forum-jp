@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -340,6 +340,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Canonical-Mempool|Canonical Mempool]] — カノニカルメムプール
 - [[glossary/Canonical-set|Canonical set]] — カノニカルセット
 - [[glossary/Cap-change-delay|Cap-change delay]] — 上限変更遅延
+- [[glossary/capability-fragment|capability fragment]] — ケーパビリティフラグメント (Capability Fragment)
 - [[glossary/Capacity-Assessment|Capacity Assessment]] — 能力評価
 - [[glossary/capacity-effective-pool-count|capacity-effective pool count]] — 実効プール数 (N_eff)
 - [[glossary/Capella|Capella]] — カペラ
@@ -571,6 +572,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Dependency-Gate|Dependency Gate]] — 依存関係ゲート
 - [[glossary/Dependency-Verification-Frame|Dependency Verification Frame]] — 依存関係検証フレーム
 - [[glossary/Deployer-Bond|Deployer Bond]] — デプロイヤーボンド（発行者保証金）
+- [[glossary/deployment-event|deployment event]] — デプロイイベント
 - [[glossary/deposit-tree|deposit tree]] — デポジットツリー
 - [[glossary/depositContractAddress|depositContractAddress]] — デポジットコントラクトアドレス (Deposit Contract Address)
 - [[glossary/Derived-Authority|Derived Authority]] — 派生権限

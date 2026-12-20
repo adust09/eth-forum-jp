@@ -5,7 +5,7 @@ aliases:
   - Ethereum Improvement Proposal
 tags:
   - glossary
-date: '2026-12-19'
+date: '2026-12-20'
 ---
 
 **EIP（Ethereum 改善提案）**
