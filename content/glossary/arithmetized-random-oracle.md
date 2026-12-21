@@ -5,7 +5,7 @@ aliases:
   - AROM
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **算術化ランダムオラクル (Arithmetized Random Oracle)**

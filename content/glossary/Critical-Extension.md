@@ -4,7 +4,7 @@ aliases:
   - クリティカル拡張（AITO）
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **クリティカル拡張（AITO）**

@@ -4,7 +4,7 @@ aliases:
   - 不足履歴
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **不足履歴**

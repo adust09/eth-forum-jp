@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -54,6 +54,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/adaptive-curve-rate-model|adaptive curve rate model]] — 適応曲線金利モデル
 - [[glossary/adaptor-signatures|adaptor signatures]] — アダプター署名
 - [[glossary/Address-poisoning|Address poisoning]] — アドレスポイズニング
+- [[glossary/address-bound-checksum|address-bound checksum]] — アドレス紐付けチェックサム
 - [[glossary/Adjusted-reputation|Adjusted reputation]] — 調整済み評判
 - [[glossary/Admin-slot|Admin slot]] — 管理者スロット
 - [[glossary/Admin-Centric-Delay-Lookup|Admin-Centric Delay Lookup]] — 管理者中心遅延参照
@@ -984,6 +985,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Hot-Key|Hot Key]] — ホットキー
 - [[glossary/Hot-Cold-Storage-Separation|Hot-Cold Storage Separation]] — ホット・コールドストレージ分離
 - [[glossary/http-outcalls|http outcalls]] — HTTPアウトコール
+- [[glossary/human-readable-identifier|human-readable identifier]] — 人間可読識別子
 - [[glossary/Hybrid-Combiner|Hybrid Combiner]] — ハイブリッドコンバイナー
 - [[glossary/Hypertree|Hypertree]] — ハイパーツリー
 - [[glossary/IAgentCaller|IAgentCaller]] — IAgentCaller (インターフェース)
@@ -1851,6 +1853,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/sequencer|sequencer]] — シーケンサー
 - [[glossary/sequential-hash-chain|sequential hash chain]] — シーケンシャルハッシュチェーン
 - [[glossary/Serial-Verification-Loop|Serial Verification Loop]] — シリアル検証ループ
+- [[glossary/service-code|service code]] — サービスコード
 - [[glossary/Service-Manifest|Service Manifest]] — サービスマニフェスト
 - [[glossary/Service-Object|Service Object]] — サービスオブジェクト
 - [[glossary/Service-Operator|Service Operator]] — サービスオペレーター

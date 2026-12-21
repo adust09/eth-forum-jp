@@ -6,7 +6,7 @@ aliases:
   - IFR-pETH
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **インバリアントファースト準備金受領トークン**

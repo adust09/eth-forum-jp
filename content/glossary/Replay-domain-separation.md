@@ -5,7 +5,7 @@ aliases:
   - Replay independence
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **リプレイドメイン分離**

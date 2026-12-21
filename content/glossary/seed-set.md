@@ -4,7 +4,7 @@ aliases:
   - シードセット (Seed Set)
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **シードセット (Seed Set)**
