@@ -4,7 +4,7 @@ aliases:
   - 唯一の人間であることの登録（census of unique humans）
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **唯一の人間であることの登録（census of unique humans）**

@@ -5,7 +5,7 @@ aliases:
   - Real World Asset platforms
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **RWAプラットフォーム (Real World Assetプラットフォーム)**

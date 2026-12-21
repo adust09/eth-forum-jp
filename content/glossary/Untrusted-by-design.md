@@ -4,7 +4,7 @@ aliases:
   - 設計上信頼しない (Untrusted-by-design)
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **設計上信頼しない (Untrusted-by-design)**

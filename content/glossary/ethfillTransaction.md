@@ -4,7 +4,7 @@ aliases:
   - eth_fillTransaction (トランザクション補完)
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **eth_fillTransaction (トランザクション補完)**

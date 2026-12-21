@@ -4,7 +4,7 @@ aliases:
   - libp2pピアID
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **libp2pピアID**

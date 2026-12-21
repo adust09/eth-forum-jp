@@ -4,7 +4,7 @@ aliases:
   - メトリクス費用加速性 (metric cost acceleration)
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **メトリクス費用加速性 (metric cost acceleration)**

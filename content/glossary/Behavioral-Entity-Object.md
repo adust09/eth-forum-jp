@@ -5,7 +5,7 @@ aliases:
   - BEO
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **行動エンティティオブジェクト (BEO)**

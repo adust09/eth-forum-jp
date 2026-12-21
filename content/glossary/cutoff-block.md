@@ -4,7 +4,7 @@ aliases:
   - カットオフブロック (Cutoff Block)
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **カットオフブロック (Cutoff Block)**

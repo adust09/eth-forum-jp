@@ -4,7 +4,7 @@ aliases:
   - 競合クラス
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **競合クラス**

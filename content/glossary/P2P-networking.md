@@ -4,7 +4,7 @@ aliases:
   - P2Pネットワーキング
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **P2Pネットワーキング**

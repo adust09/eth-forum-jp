@@ -4,7 +4,7 @@ aliases:
   - 象徴化
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **象徴化**

@@ -6,7 +6,7 @@ aliases:
   - EIP-4361
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **Sign-In With Ethereum (SIWE)**

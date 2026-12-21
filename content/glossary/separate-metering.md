@@ -4,7 +4,7 @@ aliases:
   - 個別計測
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **個別計測**

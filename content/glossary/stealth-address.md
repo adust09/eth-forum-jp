@@ -5,7 +5,7 @@ aliases:
   - stealth addresses
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **ステルスアドレス (stealth address)**
@@ -19,7 +19,7 @@ date: '2026-12-20'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/magicians-2026-12-19-spa-resistant-constant-time-g1-arithmetic-on-even-cofactor-bls12-curves-6m-6s-5m-6s-per-bit-via-differential-jacobi-ladders-30851|偶数コファクター BLS12 曲線における SPA 耐性定数時間 G1 演算（微分ジャコビ・ラダーによる 1bit 当たり 6M+6S / 5M+6S）]]（2026-12-19）
 
 ## 元の表記（英語）
 

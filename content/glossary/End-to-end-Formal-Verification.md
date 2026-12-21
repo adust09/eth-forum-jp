@@ -5,7 +5,7 @@ aliases:
   - End-to-end FV
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **エンドツーエンド形式検証**

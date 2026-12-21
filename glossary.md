@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21291,3 +21291,30 @@ description: |
 - auto_source_url: https://ethresear.ch/t/i-restored-the-right-key-where-is-my-smart-account/26469
 - desc: |
   コントラクトやスマートアカウントがブロックチェーン上に新しくデプロイされた際に発行されるイベント。アドレスと作成者や鍵の結びつきを示すために重要となる。
+
+## address-bound checksum
+- ja: アドレス紐付けチェックサム
+- related: [ERC-55]
+- auto_added: 2026-12-21
+- auto_source_topic_id: 30842
+- auto_source_url: https://ethereum-magicians.org/t/address-bound-checksums-for-ethereum-names/30842
+- desc: |
+  人間可読な名前や識別子を解決先のEthereumアドレスに紐付けて検証するためのチェックサム機構。入力ミスやアドレスの意図しない変更を検知するために使用される。
+
+## service code
+- ja: サービスコード
+- related: [address-bound checksum]
+- auto_added: 2026-12-21
+- auto_source_topic_id: 30842
+- auto_source_url: https://ethereum-magicians.org/t/address-bound-checksums-for-ethereum-names/30842
+- desc: |
+  ENSやXNSなどの特定のネーミングシステムや解決コンテキストを識別するための短い識別子。チェックサムの一部として含まれ、ウォレットが正しい解決仕様を選択できるようにする。
+
+## human-readable identifier
+- ja: 人間可読識別子
+- related: [address-bound checksum]
+- auto_added: 2026-12-21
+- auto_source_topic_id: 30842
+- auto_source_url: https://ethereum-magicians.org/t/address-bound-checksums-for-ethereum-names/30842
+- desc: |
+  生のアドレスの代わりに人間が認識・記憶しやすいように設計された、.ethドメインなどの名前やハンドル。タイポミスによる誤送金リスクがあるため追加の保護機構が検討される。

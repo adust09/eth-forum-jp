@@ -4,7 +4,7 @@ aliases:
   - 仮名パーティ (Pseudonym Parties)
 tags:
   - glossary
-date: '2026-12-20'
+date: '2026-12-21'
 ---
 
 **仮名パーティ (Pseudonym Parties)**
