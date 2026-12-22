@@ -4,7 +4,7 @@ aliases:
   - 論理ドメインの対数サイズ (logical_logn)
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **論理ドメインの対数サイズ (logical_logn)**

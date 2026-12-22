@@ -4,7 +4,7 @@ aliases:
   - 機密エージェントポリシー判定 (Confidential Agent Policy Verdicts)
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **機密エージェントポリシー判定 (Confidential Agent Policy Verdicts)**

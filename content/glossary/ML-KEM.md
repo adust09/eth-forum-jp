@@ -5,7 +5,7 @@ aliases:
   - Module-Lattice-Based Key-Encapsulation Mechanism
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **ML-KEM (モジュール格子ベース鍵カプセル化メカニズム)**

@@ -4,7 +4,7 @@ aliases:
   - コンセンサス層BLS署名
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **コンセンサス層BLS署名**

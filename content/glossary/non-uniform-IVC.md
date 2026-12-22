@@ -4,7 +4,7 @@ aliases:
   - 非均一IVC
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **非均一IVC**

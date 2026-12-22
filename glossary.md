@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21318,3 +21318,40 @@ description: |
 - auto_source_url: https://ethereum-magicians.org/t/address-bound-checksums-for-ethereum-names/30842
 - desc: |
   生のアドレスの代わりに人間が認識・記憶しやすいように設計された、.ethドメインなどの名前やハンドル。タイポミスによる誤送金リスクがあるため追加の保護機構が検討される。
+
+## Nova IVC
+- ja: Nova IVC (Nova Incremental Verifiable Computation)
+- aliases: [Nova, Incremental Verifiable Computation]
+- related: [IVC, Relaxed-R1CS, Decider]
+- auto_added: 2026-12-22
+- auto_source_topic_id: 26499
+- auto_source_url: https://ethresear.ch/t/native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4/26499
+- desc: |
+  非交互式畳み込み型検証計算（IVC）スキームの一つで、再帰的なゼロ知識証明のコストを大幅に削減するために使用される。暗号資産のレイヤー2やゼロ知識証明の効率化文脈で繰り返し登場する。
+
+## Relaxed-R1CS
+- ja: Relaxed-R1CS
+- related: [R1CS, Nova IVC, IVC]
+- auto_added: 2026-12-22
+- auto_source_topic_id: 26499
+- auto_source_url: https://ethresear.ch/t/native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4/26499
+- desc: |
+  通常のR1CS表現を拡張し、ゼロ知識証明のインクリメンタルな畳み込み（folding）を効率的に行うためにエラー項を導入した制約系システム。NovaなどのIVCスキームの内部で中心的な役割を果たす。
+
+## Decider
+- ja: デサイダ（Decider）
+- related: [Nova IVC, IVC, Groth16]
+- auto_added: 2026-12-22
+- auto_source_topic_id: 26499
+- auto_source_url: https://ethresear.ch/t/native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4/26499
+- desc: |
+  インクリメンタルな畳み込み計算（IVC）の最終段階において、蓄積されたすべての証明や状態の正当性を一括して検証し、最終的なスナック（SNARK）証明を生成するコンポーネント。O(1)の検証コストを実現する際によく用いられる。
+
+## gnark
+- ja: gnark
+- related: [R1CS, Plonk, ZK-SNARK]
+- auto_added: 2026-12-22
+- auto_source_topic_id: 26499
+- auto_source_url: https://ethresear.ch/t/native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4/26499
+- desc: |
+  Consensys社が開発する、Go言語製の高速でオープンソースなZK-SNARKフレームワーク。R1CSやPlonkなどの回路構築から証明生成・検証までを網羅的にサポートする。

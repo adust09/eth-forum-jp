@@ -4,7 +4,7 @@ aliases:
   - eth_getRawTransactionBy* メソッド
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **eth_getRawTransactionBy* メソッド**

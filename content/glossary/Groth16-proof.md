@@ -5,7 +5,7 @@ aliases:
   - Groth16
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **Groth16証明**
@@ -20,6 +20,7 @@ date: '2026-12-21'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-21-native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4-26499|gnark + Lean 4 によるネイティブ secp256k1 R1CS/Plonk 回路（451-R1CS 固定ベース、3,888-R1CS [[glossary/ECDSA-signature|ECDSA]]）と O(1) デサイダー 64-sig Nova IVC]]（2026-12-21）
 - [[posts/ethresear-2026-12-18-erc-8556-post-quantum-privacy-pool-for-ethereum-26467|ERC-8556：Ethereum 向け耐量子プライバシープール]]（2026-12-18）
 - [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
 - [[posts/ethresear-2026-12-03-a-quantum-adversary-shrinks-tornado-cash-anonymity-set-by-7x-26329|量子敵対者が Tornado Cash の匿名セットを 7 倍縮小させる]]（2026-12-03）

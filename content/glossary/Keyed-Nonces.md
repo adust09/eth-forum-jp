@@ -5,7 +5,7 @@ aliases:
   - EIP-8250 Keyed Nonces
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **キー付きNonce (Keyed Nonces)**

@@ -4,7 +4,7 @@ aliases:
   - declareCompromised()（アカウント侵害宣言機能）
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **declareCompromised()（アカウント侵害宣言機能）**
