@@ -4,7 +4,7 @@ aliases:
   - CBOR (Concise Binary Object Representation)
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **CBOR (Concise Binary Object Representation)**

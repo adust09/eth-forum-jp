@@ -5,7 +5,7 @@ aliases:
   - outstanding registration gap
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **登録ギャップ**

@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -548,6 +548,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/decentralized-identity-trilemma|decentralized identity trilemma]] — 分散型アイデンティティのトリレンマ (Decentralized Identity Trilemma)
 - [[glossary/Decentralized-State|Decentralized State]] — 分散型ステート
 - [[glossary/decentralized-studbook|decentralized studbook]] — 分散型血統登録簿 (decentralized studbook)
+- [[glossary/Decider|Decider]] — デサイダ（Decider）
 - [[glossary/Decision-Policy|Decision Policy]] — 意思決定ポリシー
 - [[glossary/Decision-receipts|Decision receipts]] — 決定レシート
 - [[glossary/Declarative-claims|Declarative claims]] — 宣言的クレーム (Declarative claims)
@@ -932,6 +933,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/GKR|GKR]] — GKR (Grand Product Argument)
 - [[glossary/Glamsterdam|Glamsterdam]] — グラムステルダム
 - [[glossary/Gloas|Gloas]] — グロアス (Gloas)
+- [[glossary/gnark|gnark]] — gnark
 - [[glossary/Goldilocks-field|Goldilocks field]] — ゴールディロックス体 (Goldilocks field)
 - [[glossary/Gossip-Stream-Compression|Gossip Stream Compression]] — ゴシップストリーム圧縮（コンテキスト付き）
 - [[glossary/gossipsub|gossipsub]] — ゴシップサブ
@@ -1332,6 +1334,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Normalized-state-gas-limit|Normalized state gas limit]] — 正規化されたステートガス制限
 - [[glossary/Notary-model|Notary model (AI as notary)]] — 公証人モデル (AIを公証人とする)
 - [[glossary/note-commitment|note commitment]] — ノートコミットメント
+- [[glossary/Nova-IVC|Nova IVC]] — Nova IVC (Nova Incremental Verifiable Computation)
 - [[glossary/nullifier|nullifier]] — ナリファイア
 - [[glossary/Number-Theoretic-Transform|Number Theoretic Transform]] — 数論変換 (NTT)
 - [[glossary/Obligation-ledger|Obligation ledger]] — 義務台帳
@@ -1711,6 +1714,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/regulatory-state-machine|regulatory state machine]] — 規制状態機械
 - [[glossary/Related-object-extension|Related-object extension]] — 関連オブジェクト拡張 (Related-object extension)
 - [[glossary/Relationship-Anchored-Money|Relationship-Anchored Money]] — 関係性アンカー型マネー
+- [[glossary/Relaxed-R1CS|Relaxed-R1CS]] — Relaxed-R1CS
 - [[glossary/renounce-upgrade-authority|renounce upgrade authority]] — アップグレード権限の放棄
 - [[glossary/reorg-resistant|reorg-resistant]] — リorg耐性 (reorg-resistant)
 - [[glossary/Repay-First-Payee|Repay-First Payee]] — 返済優先受取人 (Repay-First Payee)

@@ -5,7 +5,7 @@ aliases:
   - Post-Quantum Decoupled Consensus
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **PQデカップルドコンセンサス (ポスト量子デカップルドコンセンサス)**

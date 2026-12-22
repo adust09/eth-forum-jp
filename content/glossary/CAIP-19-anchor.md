@@ -4,7 +4,7 @@ aliases:
   - CAIP-19アンカー
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **CAIP-19アンカー**

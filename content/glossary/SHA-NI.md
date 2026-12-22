@@ -4,7 +4,7 @@ aliases:
   - SHA-NI (SHA-2 Native Instructions)
 tags:
   - glossary
-date: '2026-12-21'
+date: '2026-12-22'
 ---
 
 **SHA-NI (SHA-2 Native Instructions)**
