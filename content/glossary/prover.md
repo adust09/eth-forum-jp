@@ -4,7 +4,7 @@ aliases:
   - プルーバー
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **プルーバー**
@@ -18,6 +18,7 @@ zkEVMのブロック検証フローにおいて、ブロックのトランザク
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-22-light-clients-after-the-sync-committee-verifying-pq-orbit-core-votes-directly-26515|同期委員会以降のライトクライアント：PQ Orbitのコア投票を直接検証する]]（2026-12-22）
 - [[posts/ethresear-2026-11-18-eip-8288-the-networking-side-of-recursive-aggregation-26263|EIP-8288: 再帰的集約のネットワーキング側面]]（2026-11-18）
 - [[posts/ethresear-2026-11-11-elastic-ethereum-26236|弾力的なイーサリアム]]（2026-11-11）
 - [[posts/ethresear-2026-11-07-gkr-with-a-machine-checked-core-and-a-sparse-prover-made-faster-with-byte-identical-proofs-26226|機械検証済みコアを持つGKRと、バイト同一証明で高速化されたスパースプロバー]]（2026-11-07）

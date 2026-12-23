@@ -4,7 +4,7 @@ aliases:
   - ZKプロトコル・ワン (ZK Protocol One)
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **ZKプロトコル・ワン (ZK Protocol One)**

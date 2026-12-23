@@ -5,7 +5,7 @@ aliases:
   - IERC_SovereignCheckout
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **ソブリンチェックアウト**

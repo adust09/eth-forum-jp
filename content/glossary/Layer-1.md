@@ -5,7 +5,7 @@ aliases:
   - L1
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **レイヤー1**
@@ -20,6 +20,7 @@ date: '2026-12-22'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-22-private-account-abstraction-26517|プライベート・アカウント抽象化]]（2026-12-22）
 - [[posts/ethresear-2026-12-15-nova-a-proof-of-human-work-protocol-26440|Nova : 人間の労働による証明プロトコル]]（2026-12-15）
 - [[posts/ethresear-2026-11-25-optimal-dynamic-fees-for-l2s-a-vault-approach-26293|L2の最適な動的手数料: ボールトアプローチ]]（2026-11-25）
 - [[posts/magicians-2026-11-25-ethlabs-position-on-glamsterdam-30518|Ethlabsのグラムステルダムに関する見解]]（2026-11-25）

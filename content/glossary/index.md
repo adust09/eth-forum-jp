@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -1504,6 +1504,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Policy-Domain|Policy Domain]] — ポリシードメイン (Policy Domain)
 - [[glossary/Policy-interpreter|Policy interpreter]] — ポリシーインタープリター (Policy interpreter)
 - [[glossary/Policy-Layer|Policy Layer]] — ポリシー層
+- [[glossary/policy-store-contract|policy store contract]] — ポリシーストアコントラクト
 - [[glossary/Policy-Enforced-Agent-Accounts|Policy-Enforced Agent Accounts]] — ポリシー強制型エージェントアカウント
 - [[glossary/polynomial-commitment|polynomial commitment]] — 多項式コミットメント
 - [[glossary/Ponzi-Scheme-Detection|Ponzi Scheme Detection]] — ポンジスキーム検出
@@ -1579,6 +1580,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Privacy-transaction|Privacy transaction]] — プライバシートランザクション
 - [[glossary/Privacy-native-fungible-token|Privacy-native fungible token]] — プライバシーネイティブなファンジブルトークン
 - [[glossary/PrivacyCall|PrivacyCall]] — PrivacyCall (プライバシーコール)
+- [[glossary/private-account-abstraction|private account abstraction]] — プライベートアカウント抽象化
 - [[glossary/Private-order-flow|Private order flow]] — プライベートオーダーフロー
 - [[glossary/private-payment-mechanism|private payment mechanism]] — プライベート決済メカニズム
 - [[glossary/Private-Reference|Private Reference]] — プライベート参照 (Private Reference)

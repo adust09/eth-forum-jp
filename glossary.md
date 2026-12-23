@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21355,3 +21355,22 @@ description: |
 - auto_source_url: https://ethresear.ch/t/native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4/26499
 - desc: |
   Consensys社が開発する、Go言語製の高速でオープンソースなZK-SNARKフレームワーク。R1CSやPlonkなどの回路構築から証明生成・検証までを網羅的にサポートする。
+
+## private account abstraction
+- ja: プライベートアカウント抽象化
+- aliases: [private AA]
+- related: [account abstraction, smart wallet]
+- auto_added: 2026-12-23
+- auto_source_topic_id: 26517
+- auto_source_url: https://ethresear.ch/t/private-account-abstraction/26517
+- desc: |
+  アカウントを制御するポリシーをアカウント本体から切り離し、公開リンクを持たせない形で別の場所に置くことで、プライバシーを保護しつつアカウント抽象化の機能を実現する仕組み。
+
+## policy store contract
+- ja: ポリシーストアコントラクト
+- related: [private account abstraction]
+- auto_added: 2026-12-23
+- auto_source_topic_id: 26517
+- auto_source_url: https://ethresear.ch/t/private-account-abstraction/26517
+- desc: |
+  アカウントのセキュリティポリシーや制御ロジックを保持するためのストレージを提供するスマートコントラクト。
