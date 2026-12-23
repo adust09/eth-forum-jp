@@ -5,7 +5,7 @@ aliases:
   - Ethereum Request for Comments
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **Ethereum Request for Comments (ERC)**
@@ -19,6 +19,7 @@ date: '2026-12-22'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-22-private-account-abstraction-26517|プライベート・アカウント抽象化]]（2026-12-22）
 - [[posts/ethresear-2026-12-12-order-matters-formal-verification-of-regulatory-actions-on-security-tokens-26406|順序の重要性：セキュリティトークンにおける規制アクションの形式検証]]（2026-12-12）
 - [[posts/magicians-2026-11-28-erc-8523-ai-cell-completeness-framework-accf-30539|ERC-8523: AIセル完全性フレームワーク (ACCF)]]（2026-11-28）
 - [[posts/magicians-2026-11-28-erc-8524-cryptographic-proof-attachment-30541|ERC-8524: 暗号証明のアタッチメント]]（2026-11-28）

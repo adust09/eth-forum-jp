@@ -4,7 +4,7 @@ aliases:
   - 検証結果 (Verification outcome)
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **検証結果 (Verification outcome)**

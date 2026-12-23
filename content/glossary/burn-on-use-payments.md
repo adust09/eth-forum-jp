@@ -4,7 +4,7 @@ aliases:
   - 利用時バーン型支払い（Burn-on-use payments）
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **利用時バーン型支払い（Burn-on-use payments）**

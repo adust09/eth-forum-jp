@@ -4,7 +4,7 @@ aliases:
   - 実行チェーン証明 (Execution Chain Proofs)
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **実行チェーン証明 (Execution Chain Proofs)**
@@ -19,7 +19,7 @@ EIP-8440で提案されている、実行レイヤーのチェーン同期を定
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-22-light-clients-after-the-sync-committee-verifying-pq-orbit-core-votes-directly-26515|同期委員会以降のライトクライアント：PQ Orbitのコア投票を直接検証する]]（2026-12-22）
 
 ## 元の表記（英語）
 

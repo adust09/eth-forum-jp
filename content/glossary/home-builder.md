@@ -5,7 +5,7 @@ aliases:
   - solo staker building its own payload
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **ホームビルダー**

@@ -5,7 +5,7 @@ aliases:
   - SHON
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **主観的ヒューマンオラクルネットワーク (SHON)**

@@ -4,7 +4,7 @@ aliases:
   - 暗号証明のアタッチメント（Cryptographic Proof Attachment）
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **暗号証明のアタッチメント（Cryptographic Proof Attachment）**

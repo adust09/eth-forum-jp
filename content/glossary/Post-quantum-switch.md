@@ -5,7 +5,7 @@ aliases:
   - PQ switch
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **ポスト量子スイッチ**

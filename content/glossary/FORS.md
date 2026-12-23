@@ -5,7 +5,7 @@ aliases:
   - Forest of Random Subsets
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **FORS（フォレスト・オブ・ランダム・サブセット）**
@@ -20,6 +20,7 @@ SPHINCS+における「数回署名」スキームの構成要素。k個の独�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-22-balanced-fors-for-leansphincs-7-22x-to-28-44x-more-signing-capacity-with-a-signer-side-bitmap-26520|leanSPHINCS 向け Balanced-FORS: 署名者サイドのビットマップにより署名容量が 7.22 倍から 28.44 倍に向上]]（2026-12-22）
 - [[posts/ethresear-2026-11-16-exploring-post-quantum-signature-aggregation-for-eip-8288-26261|EIP-8288における量子耐性署名集約の探求]]（2026-11-16）
 
 ## 元の表記（英語）

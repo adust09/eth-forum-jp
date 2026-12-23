@@ -5,7 +5,7 @@ aliases:
   - committed submissions
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **コミット済み提出（リクエスト）**

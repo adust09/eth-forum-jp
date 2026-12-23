@@ -5,7 +5,7 @@ aliases:
   - XMSS
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **拡張マークル署名スキーム (XMSS)**
@@ -20,6 +20,7 @@ date: '2026-12-22'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-22-light-clients-after-the-sync-committee-verifying-pq-orbit-core-votes-directly-26515|同期委員会以降のライトクライアント：PQ Orbitのコア投票を直接検証する]]（2026-12-22）
 - [[posts/magicians-2026-12-03-eip-8530-post-quantum-consensus-signatures-30592|EIP-8530: ポスト量子コンセンサス署名]]（2026-12-03）
 - [[posts/magicians-2026-11-18-p2p-networking-11-november-18-2026-30433|P2Pネットワーキング #11 2026年11月18日]]（2026-11-18）
 - [[posts/magicians-2026-10-14-erc-8443-quantum-bridge-shield-29969|ERC-8443: 量子ブリッジシールド]]（2026-10-14）

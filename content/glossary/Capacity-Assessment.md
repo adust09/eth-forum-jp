@@ -4,7 +4,7 @@ aliases:
   - 能力評価
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **能力評価**

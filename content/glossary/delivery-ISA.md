@@ -5,7 +5,7 @@ aliases:
   - delivery instruction set architecture
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **デリバリーISA（命令セットアーキテクチャ）**

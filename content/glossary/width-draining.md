@@ -4,7 +4,7 @@ aliases:
   - width枯渇攻撃
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **width枯渇攻撃**

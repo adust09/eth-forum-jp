@@ -4,7 +4,7 @@ aliases:
   - 格子ベース暗号方式 (Lattice-based schemes)
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **格子ベース暗号方式 (Lattice-based schemes)**

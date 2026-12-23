@@ -4,7 +4,7 @@ aliases:
   - ミント・バーン均衡（Mint/burn equilibrium）
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **ミント・バーン均衡（Mint/burn equilibrium）**

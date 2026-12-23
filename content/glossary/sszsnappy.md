@@ -4,7 +4,7 @@ aliases:
   - SSZ Snappy（エンコーディング）
 tags:
   - glossary
-date: '2026-12-22'
+date: '2026-12-23'
 ---
 
 **SSZ Snappy（エンコーディング）**
