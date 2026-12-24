@@ -5,7 +5,7 @@ aliases:
   - decode with a budget
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **予算付きデコード**

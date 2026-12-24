@@ -4,7 +4,7 @@ aliases:
   - VOPSプロファイル (Validity-Only Partial Statelessness Profiles)
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **VOPSプロファイル (Validity-Only Partial Statelessness Profiles)**

@@ -4,7 +4,7 @@ aliases:
   - メインネット
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **メインネット**
@@ -17,6 +17,7 @@ Ethereumの主要な本番ネットワーク。実際の価値を持つETHやト
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-23-post-quantum-blocks-and-payloads-how-large-can-they-get-and-can-home-nodes-keep-up-26527|耐量子ブロックとペイロード：どのくらい巨大になり得るか、ホームノードは追いつけるか？]]（2026-12-23）
 - [[posts/ethresear-2026-12-22-light-clients-after-the-sync-committee-verifying-pq-orbit-core-votes-directly-26515|同期委員会以降のライトクライアント：PQ Orbitのコア投票を直接検証する]]（2026-12-22）
 - [[posts/ethresear-2026-12-17-zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even-26464|Zero-DKG ハッシュベース耐量子閾値クォーラムを今日の EVM で実現する（469万ガス、t*=5 で損益分岐）]]（2026-12-17）
 - [[posts/ethresear-2026-12-16-migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware-26447|Ethereumのステートをライブ移行：午後のひとときで、推奨ハードウェアの半分を使って]]（2026-12-16）

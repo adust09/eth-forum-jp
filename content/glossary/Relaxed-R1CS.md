@@ -4,7 +4,7 @@ aliases:
   - Relaxed-R1CS
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **Relaxed-R1CS**

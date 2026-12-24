@@ -5,7 +5,7 @@ aliases:
   - SCA
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **サイドチャネル攻撃 (SCA)**

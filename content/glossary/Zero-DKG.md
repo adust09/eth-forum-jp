@@ -5,7 +5,7 @@ aliases:
   - zero distributed key generation
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **分散鍵生成なし（Zero-DKG）**

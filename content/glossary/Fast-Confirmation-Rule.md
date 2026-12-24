@@ -5,7 +5,7 @@ aliases:
   - FCR
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **高速承認ルール**

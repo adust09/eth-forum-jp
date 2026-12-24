@@ -4,7 +4,7 @@ aliases:
   - 自己申告プロトコル
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **自己申告プロトコル**
@@ -18,7 +18,7 @@ Panini標準に準拠して、AIエージェントが自身を「知的生命体
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-23-if-the-principal-has-no-legal-personality-what-sets-an-agents-authority-26526|プリンシパルに法人格がない場合、エージェントの権限を決定するのは何か？]]（2026-12-23）
 
 ## 元の表記（英語）
 

@@ -4,7 +4,7 @@ aliases:
   - WOTS+C (Winternitz One-Time Signature with Checksum/Counter)
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **WOTS+C (Winternitz One-Time Signature with Checksum/Counter)**

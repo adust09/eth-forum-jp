@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21374,3 +21374,38 @@ description: |
 - auto_source_url: https://ethresear.ch/t/private-account-abstraction/26517
 - desc: |
   アカウントのセキュリティポリシーや制御ロジックを保持するためのストレージを提供するスマートコントラクト。
+
+## PQ-Orbit
+- ja: PQ-Orbit
+- related: [PQ-Gasper, EIP-8558]
+- auto_added: 2026-12-24
+- auto_source_topic_id: 26527
+- auto_source_url: https://ethresear.ch/t/post-quantum-blocks-and-payloads-how-large-can-they-get-and-can-home-nodes-keep-up/26527
+- desc: |
+  ポスト量子暗号の導入にあたり、署名の肥大化に対応するためエポックあたりの投票バリデータ数を制限し、通常のスロットサイズを軽量に保つコンセンサス設計。イザール（Izar）での採用が予定されている。
+
+## PQ-Gasper
+- ja: PQ-Gasper
+- related: [PQ-Orbit, EIP-8530]
+- auto_added: 2026-12-24
+- auto_source_topic_id: 26527
+- auto_source_url: https://ethresear.ch/t/post-quantum-blocks-and-payloads-how-large-can-they-get-and-can-home-nodes-keep-up/26527
+- desc: |
+  ポスト量子暗号署名に対応したGasperコンセンサスプロトコルの設計案。各バリデータからの投票を集約して処理する仕組みを持つが、ノードが受信すべきデータ量が増加する特徴がある。
+
+## receive floor
+- ja: 受信フロア
+- auto_added: 2026-12-24
+- auto_source_topic_id: 26527
+- auto_source_url: https://ethresear.ch/t/post-quantum-blocks-and-payloads-how-large-can-they-get-and-can-home-nodes-keep-up/26527
+- desc: |
+  ノードが参加するトピックにおいて、重複やアナウンスを除いても最低限受信しなければならないメッセージの総データ量。実際のネットワークトラフィックはこの値よりも数倍大きくなる。
+
+## Gossipsub-Plus
+- ja: Gossipsub-Plus
+- related: [SEACAST]
+- auto_added: 2026-12-24
+- auto_source_topic_id: 26527
+- auto_source_url: https://ethresear.ch/t/post-quantum-blocks-and-payloads-how-large-can-they-get-and-can-home-nodes-keep-up/26527
+- desc: |
+  従来のGossipsubプロトコルを改良し、メッセージのリクエストやアナウンスの挙動を変更することで大容量メッセージの伝送を補助する暫定的な対抗策。大容量ペイロードの転送において速度の限界がある。

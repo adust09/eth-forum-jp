@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -937,6 +937,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Goldilocks-field|Goldilocks field]] — ゴールディロックス体 (Goldilocks field)
 - [[glossary/Gossip-Stream-Compression|Gossip Stream Compression]] — ゴシップストリーム圧縮（コンテキスト付き）
 - [[glossary/gossipsub|gossipsub]] — ゴシップサブ
+- [[glossary/Gossipsub-Plus|Gossipsub-Plus]] — Gossipsub-Plus
 - [[glossary/Governance-Reconstruction-Problem|Governance Reconstruction Problem]] — ガバナンス再構築問題
 - [[glossary/Governed-State|Governed State]] — ガバナンスされた状態
 - [[glossary/GPU-seconds-served|GPU-seconds served]] — GPU稼働秒数
@@ -1547,6 +1548,8 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/PQ-transition|PQ transition]] — PQ移行 (ポスト量子移行)
 - [[glossary/pq-account|pq-account]] — 量子耐性アカウント (pq-account)
 - [[glossary/PQ-DAS|PQ-DAS]] — 量子耐性データ可用性サンプリング (PQ-DAS)
+- [[glossary/PQ-Gasper|PQ-Gasper]] — PQ-Gasper
+- [[glossary/PQ-Orbit|PQ-Orbit]] — PQ-Orbit
 - [[glossary/PQAI-day|PQ/AI day]] — 量子コンピュータ/AI脅威到来日
 - [[glossary/pqai27|pqai27]] — pqai27 (ポスト量子・ポストAI 2027年目標)
 - [[glossary/Pre-ERC|Pre-ERC]] — プレERC（提案段階のERC）
@@ -1679,6 +1682,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Receipt-Layer|Receipt Layer]] — レシートレイヤー
 - [[glossary/receipt-freeness|receipt-freeness]] — 領収書不要性
 - [[glossary/ReceiptOS|ReceiptOS]] — ReceiptOS (検証可能なエージェント実行のためのポータブルな証明基盤)
+- [[glossary/receive-floor|receive floor]] — 受信フロア
 - [[glossary/Received-Floor|Received Floor]] — 受容された基盤
 - [[glossary/Recent-Block-Bound-Delegation-Authorizations|Recent Block Bound Delegation Authorizations]] — 最近のブロックに紐付けられた委任承認
 - [[glossary/recent-root-bound|recent-root-bound]] — 最近のルートにバインドされた状態

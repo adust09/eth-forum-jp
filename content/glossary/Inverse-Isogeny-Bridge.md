@@ -5,7 +5,7 @@ aliases:
   - Isogeny Bridge
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **逆同種写像ブリッジ**
