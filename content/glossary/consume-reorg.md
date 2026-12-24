@@ -4,7 +4,7 @@ aliases:
   - コンシューム・リオーグ (consume-reorg)
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **コンシューム・リオーグ (consume-reorg)**

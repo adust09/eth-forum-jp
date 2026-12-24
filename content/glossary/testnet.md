@@ -4,7 +4,7 @@ aliases:
   - テストネット
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **テストネット**
@@ -17,6 +17,7 @@ Ethereumプロトコルの開発やテストのために使用されるネット
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-23-if-the-principal-has-no-legal-personality-what-sets-an-agents-authority-26526|プリンシパルに法人格がない場合、エージェントの権限を決定するのは何か？]]（2026-12-23）
 - [[posts/ethresear-2026-11-11-elastic-ethereum-26236|弾力的なイーサリアム]]（2026-11-11）
 - [[posts/ethresear-2026-11-11-seam-verifying-zcash-headers-on-base-with-eip-152-and-proving-shielded-payments-without-linking-the-chains-26239|Seam: EIP-152を用いてBase上でZcashヘッダーを検証し、チェーンをリンクせずにシールドされた支払いを証明する]]（2026-11-11）
 - [[posts/magicians-2026-11-03-erc-idea-nft-controlled-application-spaces-from-voiddeeds-30258|ERCのアイデア: VoiddeedsによるNFT制御型アプリケーションスペース]]（2026-11-03）

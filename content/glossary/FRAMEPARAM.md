@@ -4,7 +4,7 @@ aliases:
   - FRAMEPARAM（フレームパラメータ）
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **FRAMEPARAM（フレームパラメータ）**

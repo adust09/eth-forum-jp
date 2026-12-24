@@ -4,7 +4,7 @@ aliases:
   - プロトコルへの組み込み (Enshrinement)
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **プロトコルへの組み込み (Enshrinement)**

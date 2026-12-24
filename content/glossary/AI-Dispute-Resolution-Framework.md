@@ -5,7 +5,7 @@ aliases:
   - ADRF
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **AI紛争解決フレームワーク**

@@ -4,7 +4,7 @@ aliases:
   - 予測市場
 tags:
   - glossary
-date: '2026-12-23'
+date: '2026-12-24'
 ---
 
 **予測市場**
