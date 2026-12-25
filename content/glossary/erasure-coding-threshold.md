@@ -5,7 +5,7 @@ aliases:
   - coding limit
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **イレイジャーコーディング閾値**

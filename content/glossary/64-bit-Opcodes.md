@@ -4,7 +4,7 @@ aliases:
   - 64ビットオペコード (EVM)
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **64ビットオペコード (EVM)**

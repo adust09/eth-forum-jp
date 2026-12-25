@@ -4,7 +4,7 @@ aliases:
   - 再計算ステータス (Recomputation status)
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **再計算ステータス (Recomputation status)**

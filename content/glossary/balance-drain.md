@@ -4,7 +4,7 @@ aliases:
   - 残高排出
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **残高排出**

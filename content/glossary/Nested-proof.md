@@ -4,7 +4,7 @@ aliases:
   - ネストされた証明 (Nested proof)
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **ネストされた証明 (Nested proof)**

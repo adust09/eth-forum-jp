@@ -4,7 +4,7 @@ aliases:
   - マークル証明
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **マークル証明**
@@ -20,6 +20,7 @@ date: '2026-12-24'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-23-rebuilding-ethereum-blocks-and-payloads-from-data-the-network-already-holds-26525|ネットワークがすでに保持しているデータからの Ethereum ブロックおよびペイロードの再構築]]（2026-12-23）
 - [[posts/ethresear-2026-12-22-light-clients-after-the-sync-committee-verifying-pq-orbit-core-votes-directly-26515|同期委員会以降のライトクライアント：PQ Orbitのコア投票を直接検証する]]（2026-12-22）
 - [[posts/ethresear-2026-12-22-private-account-abstraction-26517|プライベート・アカウント抽象化]]（2026-12-22）
 - [[posts/ethresear-2026-12-17-zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even-26464|Zero-DKG ハッシュベース耐量子閾値クォーラムを今日の EVM で実現する（469万ガス、t*=5 で損益分岐）]]（2026-12-17）

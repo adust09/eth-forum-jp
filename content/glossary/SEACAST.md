@@ -4,7 +4,7 @@ aliases:
   - SEACAST (高速ブロードキャストプロトコル)
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **SEACAST (高速ブロードキャストプロトコル)**
