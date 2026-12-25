@@ -5,7 +5,7 @@ aliases:
   - PTC
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **ペイロード適時性委員会**
@@ -19,6 +19,7 @@ ePBSにおいて、ビルダーがネットワークに公開・配信したペ�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-23-rebuilding-ethereum-blocks-and-payloads-from-data-the-network-already-holds-26525|ネットワークがすでに保持しているデータからの Ethereum ブロックおよびペイロードの再構築]]（2026-12-23）
 - [[posts/ethresear-2026-12-22-light-clients-after-the-sync-committee-verifying-pq-orbit-core-votes-directly-26515|同期委員会以降のライトクライアント：PQ Orbitのコア投票を直接検証する]]（2026-12-22）
 - [[posts/ethresear-2026-11-18-reveal-a-key-not-a-payload-sending-the-epbs-payload-before-the-reveal-26264|ペイロードではなく鍵を公開する：公開前にePBSペイロードを送信する]]（2026-11-18）
 - [[posts/magicians-2026-10-15-execution-batches-of-multiple-blocks-under-eip-7732-29981|EIP-7732に基づく複数ブロックの実行バッチ]]（2026-10-15）

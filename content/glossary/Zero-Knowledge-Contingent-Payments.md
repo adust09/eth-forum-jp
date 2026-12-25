@@ -5,7 +5,7 @@ aliases:
   - ZKCP
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **ゼロ知識条件付き支払い**

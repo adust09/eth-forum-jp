@@ -4,7 +4,7 @@ aliases:
   - 実効ステーク
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **実効ステーク**
@@ -18,7 +18,7 @@ date: '2026-12-24'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-23-rebuilding-ethereum-blocks-and-payloads-from-data-the-network-already-holds-26525|ネットワークがすでに保持しているデータからの Ethereum ブロックおよびペイロードの再構築]]（2026-12-23）
 
 ## 元の表記（英語）
 

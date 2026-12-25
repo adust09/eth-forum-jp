@@ -4,7 +4,7 @@ aliases:
   - 意図的なブロック非公開（Withholding）
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **意図的なブロック非公開（Withholding）**

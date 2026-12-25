@@ -5,7 +5,7 @@ aliases:
   - Standards Track
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **標準トラック提案**

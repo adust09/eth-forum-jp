@@ -4,7 +4,7 @@ aliases:
   - 検証可能AIジャッジ（Verifiable AI judge）
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **検証可能AIジャッジ（Verifiable AI judge）**

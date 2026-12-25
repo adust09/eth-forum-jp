@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21409,3 +21409,40 @@ description: |
 - auto_source_url: https://ethresear.ch/t/post-quantum-blocks-and-payloads-how-large-can-they-get-and-can-home-nodes-keep-up/26527
 - desc: |
   従来のGossipsubプロトコルを改良し、メッセージのリクエストやアナウンスの挙動を変更することで大容量メッセージの伝送を補助する暫定的な対抗策。大容量ペイロードの転送において速度の限界がある。
+
+## SETSELFDELEGATE
+- ja: SETSELFDELEGATEオペコード
+- related: [frame transactions]
+- auto_added: 2026-12-25
+- auto_source_topic_id: 26534
+- auto_source_url: https://ethresear.ch/t/borrowing-code-for-one-transaction/26534
+- desc: |
+  トランザクションのフレーム内でアカウントの委任ポインタを動的に変更し、一時的なコードの借用や切り替えを可能にするEVM命令。
+
+## pre-distribution
+- ja: プレディストリビューション (事前配信)
+- related: [compact block, en-shrinement]
+- auto_added: 2026-12-25
+- auto_source_topic_id: 26525
+- auto_source_url: https://ethresear.ch/t/rebuilding-ethereum-blocks-and-payloads-from-data-the-network-already-holds/26525
+- desc: |
+  ブロックやペイロードをそのまま送信する代わりに、事前にネットワーク上に伝搬しているトランザクションやBlobなどのデータを指し示す「レシピ（参照のリスト）」を送信し、受信側がローカルプールから未達分を補完してオブジェクトを再構築する最適化手法。
+
+## Block-in-Blobs
+- ja: ブロック・イン・ドロップス (Block-in-Blobs)
+- aliases: [EIP-8142]
+- related: [EIP-7928, EIP-8146]
+- auto_added: 2026-12-25
+- auto_source_topic_id: 26525
+- auto_source_url: https://ethresear.ch/t/rebuilding-ethereum-blocks-and-payloads-from-data-the-network-already-holds/26525
+- desc: |
+  EIP-8142などで提案されている仕組みで、プレーンテキストのペイロードから派生したアクセスリストや順序付けられたトランザクションをBlob内に格納する構造。
+
+## sparse blobpool
+- ja: スパース・ブローブプール (Sparse blobpool)
+- related: [data availability sampling]
+- auto_added: 2026-12-25
+- auto_source_topic_id: 26525
+- auto_source_url: https://ethresear.ch/t/rebuilding-ethereum-blocks-and-payloads-from-data-the-network-already-holds/26525
+- desc: |
+  すべての完全なBlobを保持するのではなく、自らのカストディ範囲に応じたセルのみを部分的に保持する実行ノード向けのBlobプール設計。

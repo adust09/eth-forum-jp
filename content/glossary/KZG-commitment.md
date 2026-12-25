@@ -5,7 +5,7 @@ aliases:
   - KZG
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **KZGコミットメント**
@@ -19,6 +19,7 @@ date: '2026-12-24'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-23-rebuilding-ethereum-blocks-and-payloads-from-data-the-network-already-holds-26525|ネットワークがすでに保持しているデータからの Ethereum ブロックおよびペイロードの再構築]]（2026-12-23）
 - [[posts/ethresear-2026-12-18-pricing-eip-8563-keccakf1600-for-zk-evms-and-hegota-shake256-320-the-17w-4-coupling-invariant-26474|EIP-8563 (KECCAKF1600) とヘゴタ SHAKE256-320 の価格設定：zkEVM と 17W/4 結合不変量]]（2026-12-18）
 - [[posts/ethresear-2026-12-16-160-bit-leansphincs-parameter-cliffs-17-vs-18-fors-trees-16-6-6-hypertrees-and-the-5x-calldata-floor-overhang-26451|160ビット leanSPHINCS のパラメータ・クリフ：17対18の FORS ツリー、16+6+6 ハイパーツリー、そして 5倍のコールデータフロア・オーバーハング]]（2026-12-16）
 - [[posts/ethresear-2026-12-03-a-quantum-adversary-shrinks-tornado-cash-anonymity-set-by-7x-26329|量子敵対者が Tornado Cash の匿名セットを 7 倍縮小させる]]（2026-12-03）

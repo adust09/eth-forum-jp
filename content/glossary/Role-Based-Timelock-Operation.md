@@ -5,7 +5,7 @@ aliases:
   - Role-Based Timelock
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **ロールベース・タイムロック操作**

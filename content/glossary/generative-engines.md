@@ -7,7 +7,7 @@ aliases:
   - agent runtimes with discovery layers
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **生成エンジン**

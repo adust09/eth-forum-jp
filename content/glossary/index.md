@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -272,6 +272,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/block-utilisation|block utilisation]] — ブロック利用率
 - [[glossary/block-delay-attack|block-delay attack]] — ブロック遅延攻撃
 - [[glossary/block-Hadamard|block-Hadamard]] — ブロックアダマール変換 (block-Hadamard)
+- [[glossary/Block-in-Blobs|Block-in-Blobs]] — ブロック・イン・ドロップス (Block-in-Blobs)
 - [[glossary/Block-Level-Access-Lists|Block-Level Access Lists]] — ブロックレベルアクセスリスト (BAL)
 - [[glossary/BLOCKHASH|BLOCKHASH]] — BLOCKHASH (オペコード)
 - [[glossary/BLOCKID-opcode|BLOCKID opcode]] — BLOCKID オペコード
@@ -1552,6 +1553,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/PQ-Orbit|PQ-Orbit]] — PQ-Orbit
 - [[glossary/PQAI-day|PQ/AI day]] — 量子コンピュータ/AI脅威到来日
 - [[glossary/pqai27|pqai27]] — pqai27 (ポスト量子・ポストAI 2027年目標)
+- [[glossary/pre-distribution|pre-distribution]] — プレディストリビューション (事前配信)
 - [[glossary/Pre-ERC|Pre-ERC]] — プレERC（提案段階のERC）
 - [[glossary/Pre-flight|Pre-flight]] — プリフライト（チェック）
 - [[glossary/Pre-Mempool-Validation|Pre-Mempool Validation]] — プレ・メンプール検証
@@ -1873,6 +1875,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Session-Root|Session Root]] — セッションルート
 - [[glossary/set-code-transaction|set-code transaction]] — コード設定トランザクション
 - [[glossary/SETCODEFROM|SETCODEFROM]] — SETCODEFROM (EVM命令)
+- [[glossary/SETSELFDELEGATE|SETSELFDELEGATE]] — SETSELFDELEGATEオペコード
 - [[glossary/Settlement-Chain|Settlement Chain]] — 決済チェーン
 - [[glossary/Settlement-Deductions|Settlement Deductions]] — 決済控除
 - [[glossary/Settlement-layer|Settlement layer]] — 決済レイヤー
@@ -1955,6 +1958,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Sovereign-Space|Sovereign Space]] — ソブリンスペース (主権空間)
 - [[glossary/spaces-toll|space’s toll]] — スペース手数料
 - [[glossary/Span-allocation|Span allocation]] — スパンアロケーション
+- [[glossary/sparse-blobpool|sparse blobpool]] — スパース・ブローブプール (Sparse blobpool)
 - [[glossary/Sparse-blobpools|Sparse blobpools]] — スパースブロブプール
 - [[glossary/Specialized-Builder-Network|Specialized Builder Network]] — 特殊化されたビルダーネットワーク
 - [[glossary/Spending-policy|Spending policy]] — 支出ポリシー

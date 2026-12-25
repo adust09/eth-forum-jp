@@ -4,7 +4,7 @@ aliases:
   - etx_seenビットフィールド
 tags:
   - glossary
-date: '2026-12-24'
+date: '2026-12-25'
 ---
 
 **etx_seenビットフィールド**
