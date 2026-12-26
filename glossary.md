@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21446,3 +21446,95 @@ description: |
 - auto_source_url: https://ethresear.ch/t/rebuilding-ethereum-blocks-and-payloads-from-data-the-network-already-holds/26525
 - desc: |
   すべての完全なBlobを保持するのではなく、自らのカストディ範囲に応じたセルのみを部分的に保持する実行ノード向けのBlobプール設計。
+
+## ML-DSA-65
+- ja: ML-DSA-65
+- related: [SLH-DSA-SHA2-128s, post-quantum]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26545
+- auto_source_url: https://ethresear.ch/t/a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind/26545
+- desc: |
+  NIST標準化された耐量子暗号（PQC）署名スキームであるML-DSAのパラメータセットの一つ。ロールアップにおけるアカウント抽象化や署名検証のプリコンパイルとして採用されることがある。
+
+## SLH-DSA-SHA2-128s
+- ja: SLH-DSA-SHA2-128s
+- related: [ML-DSA-65, post-quantum]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26545
+- auto_source_url: https://ethresear.ch/t/a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind/26545
+- desc: |
+  ステートレス・ハッシュベース署名（以前のSPHINCS+）のパラメータセットの一つ。高い耐量子安全性を持つ一方で、署名サイズが非常に大きいという特徴がある。
+
+## EIP-8141
+- ja: EIP-8141
+- related: [ERC-4337, EIP-7623]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26545
+- auto_source_url: https://ethresear.ch/t/a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind/26545
+- desc: |
+  プロトコルネイティブな署名検証やトランザクション処理の拡張を目的としたEthereumの改善提案。アカウント抽象化や新しい署名スキームの導入に関連する。
+
+## EIP-7623
+- ja: EIP-7623
+- related: [EIP-4844, calldata-floor]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26545
+- auto_source_url: https://ethresear.ch/t/a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind/26545
+- desc: |
+  コールデータ（calldata）に対するコストのフロア（最低保証価格）を引き上げ、最悪のケースにおけるブロックごとのデータサイズを制限するためのEthereumの改善提案。
+
+## spot-check proof
+- ja: スポットチェック証明 (Spot-check proof)
+- aliases: [spot-check proofs]
+- related: [zero-knowledge proof, verifiable ai inference]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26523
+- auto_source_url: https://ethresear.ch/t/spot-check-proofs-for-llm-inference-one-random-token-position-proven-whole-checked-on-chain/26523
+- desc: |
+  大規模言語モデル等の推論結果の全体ではなく、ランダムに選択された一部のトークン位置（ポジション）のみをゼロ知識証明等で検証する手法。全ステップを証明するコストを大幅に削減しつつ、不正を検知することを目的とする。
+
+## verifiable ai inference
+- ja: 検証可能AI推論 (Verifiable AI inference)
+- related: [spot-check proof, zero-knowledge proof]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26523
+- auto_source_url: https://ethresear.ch/t/spot-check-proofs-for-llm-inference-one-random-token-position-proven-whole-checked-on-chain/26523
+- desc: |
+  AIモデルの推論実行が正確に行われたこと、および指定されたモデルや重みが使用されたことを、暗号学的な証明やブロックチェーン上のコントラクトを用いて検証可能な形で保証する技術。
+
+## payload-timeliness votes
+- ja: ペイロード適時性投票
+- related: [attestation, slot]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26514
+- auto_source_url: https://ethresear.ch/t/efficient-networking-for-a-post-quantum-slot/26514
+- desc: |
+  提案されたペイロードが指定された期限内に正しく到達したかどうかを検証・投票するためのコンセンサスメッセージ。スロット内の特定タイミングで処理される。
+
+## protocol keystore
+- ja: プロトコルキーストア
+- related: [codeless EOA, keystore record]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26508
+- auto_source_url: https://ethresear.ch/t/post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts/26508
+- desc: |
+  既存のイーサリアムアカウントが自身のプロトコルアドレスを変更することなく、ポスト量子暗号用の新しい公開鍵を安全に登録・保持するために用いるプロトコルレベルのストレージ機構。
+
+## codeless EOA
+- ja: コードレスEOA
+- aliases: [post-quantum EOA]
+- related: [protocol keystore, frame transaction]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26508
+- auto_source_url: https://ethresear.ch/t/post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts/26508
+- desc: |
+  スマートコントラクトのコードを持たず、アドレス自体が直接ポスト量子公開鍵から導出されることで、追加のデプロイメントを必要とせずにポスト量子認証をネイティブにサポートする外部所有アカウント。
+
+## virtual key
+- ja: バーチャル鍵
+- related: [threshold verifier, multisig]
+- auto_added: 2026-12-26
+- auto_source_topic_id: 26508
+- auto_source_url: https://ethresear.ch/t/post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts/26508
+- desc: |
+  複数の個別鍵に対するマルチシグやソーシャルリカバリなどの複雑なポリシーをコミットし、単一の鍵として扱えるようにする抽象化された識別子。

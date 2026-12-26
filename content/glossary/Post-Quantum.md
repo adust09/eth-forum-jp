@@ -5,7 +5,7 @@ aliases:
   - PQ
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **ポスト量子 (PQ)**
@@ -18,6 +18,9 @@ date: '2026-12-25'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-25-a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind-26545|攻撃者のいないDoS：2つのインスクリプションミントにより、X Layerが128MB遅延した事例]]（2026-12-25）
+- [[posts/ethresear-2026-12-22-efficient-networking-for-a-post-quantum-slot-26514|ポスト量子スロットのための効率的なネットワーキング]]（2026-12-22）
+- [[posts/ethresear-2026-12-21-post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts-26508|ポスト量子なコードレスEOAと、既存アカウントのためのシンプルでクリーンな移行パス]]（2026-12-21）
 - [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）
 - [[posts/ethresear-2026-12-13-slh-dsa-sha2-128s-on-evm-conformance-negative-vectors-and-a-reproducible-differential-benchmark-pure-solidity-circle-arc-and-draft-eip-8538-26423|EVM上の SLH-DSA-SHA2-128s: 適合性ネガティブベクターと再現可能な差分ベンチマーク（純粋Solidity、Circle Arc、およびドラフトEIP-8538）]]（2026-12-13）
 - [[posts/magicians-2026-12-12-e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum-30740|E-SHRINCS: Ethereum 向けエフェメラル鍵ポスト量子アカウント]]（2026-12-12）

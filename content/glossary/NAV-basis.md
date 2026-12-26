@@ -4,7 +4,7 @@ aliases:
   - NAV基準 (NAV basis)
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **NAV基準 (NAV basis)**

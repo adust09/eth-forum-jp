@@ -5,7 +5,7 @@ aliases:
   - N_eff
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **実効プール数 (N_eff)**

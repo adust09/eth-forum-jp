@@ -4,7 +4,7 @@ aliases:
   - ホワイトボックス検証者 (white box verifier)
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **ホワイトボックス検証者 (white box verifier)**

@@ -4,7 +4,7 @@ aliases:
   - 資金効率
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **資金効率**

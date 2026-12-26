@@ -4,7 +4,7 @@ aliases:
   - Keccak-256ハッシュ
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **Keccak-256ハッシュ**

@@ -5,7 +5,7 @@ aliases:
   - Post-Quantum Decoupled Consensus
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **PQデカップルドコンセンサス (ポスト量子デカップルドコンセンサス)**
@@ -20,6 +20,7 @@ date: '2026-12-25'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-22-efficient-networking-for-a-post-quantum-slot-26514|ポスト量子スロットのための効率的なネットワーキング]]（2026-12-22）
 - [[posts/magicians-2026-11-26-a-better-pipeline-toward-pq-and-censorship-resistant-ethereum-30522|PQと検閲耐性イーサリアムに向けたより良いパイプライン]]（2026-11-26）
 
 ## 元の表記（英語）

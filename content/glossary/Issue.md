@@ -4,7 +4,7 @@ aliases:
   - 課題（ACDF）
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **課題（ACDF）**

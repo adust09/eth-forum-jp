@@ -5,7 +5,7 @@ aliases:
   - Zero-Knowledge Succinct Non-Interactive Argument of Knowledge
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **ZK-SNARKs (ゼロ知識簡潔非対話型知識証明)**
@@ -20,6 +20,7 @@ date: '2026-12-25'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-23-spot-check-proofs-for-llm-inference-one-random-token-position-proven-whole-checked-on-chain-26523|LLM推論のスポットチェック証明：1つのランダムなトークン位置を完全証明し、オンチェーンで検証する]]（2026-12-23）
 - [[posts/ethresear-2026-12-18-leanfaest-faest-post-quantum-signature-in-leanvm-26475|leanFAEST: leanVM 上での FAEST ポスト量子署名]]（2026-12-18）
 - [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）
 - [[posts/ethresear-2026-12-01-some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news-26316|最近の格子暗号のニュースを踏まえたFHE（および難読化）の将来に関する非コンセンサス的な楽観的予測]]（2026-12-01）

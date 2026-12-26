@@ -4,7 +4,7 @@ aliases:
   - グラムステルダム
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **グラムステルダム**
@@ -17,6 +17,7 @@ Ethereumの将来のアップグレードまたは開発ネットワークのコ
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-23-spot-check-proofs-for-llm-inference-one-random-token-position-proven-whole-checked-on-chain-26523|LLM推論のスポットチェック証明：1つのランダムなトークン位置を完全証明し、オンチェーンで検証する]]（2026-12-23）
 - [[posts/magicians-2026-12-19-all-core-devs-execution-acde-252-december-29-2026-30840|All Core Devs - Execution (ACDE) #252：2026年12月29日]]（2026-12-19）
 - [[posts/ethresear-2026-12-16-migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware-26447|Ethereumのステートをライブ移行：午後のひとときで、推奨ハードウェアの半分を使って]]（2026-12-16）
 - [[posts/ethresear-2026-12-10-g3b-the-geth-gigagas-builder-26395|G3B：Geth GigaGasビルダー]]（2026-12-10）

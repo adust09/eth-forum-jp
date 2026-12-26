@@ -4,7 +4,7 @@ aliases:
   - CALLSTATUS命令
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **CALLSTATUS命令**

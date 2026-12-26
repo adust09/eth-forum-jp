@@ -4,7 +4,7 @@ aliases:
   - 分散型アイデンティティのトリレンマ (Decentralized Identity Trilemma)
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **分散型アイデンティティのトリレンマ (Decentralized Identity Trilemma)**

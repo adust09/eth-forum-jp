@@ -4,7 +4,7 @@ aliases:
   - ステートトラック (State track)
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **ステートトラック (State track)**

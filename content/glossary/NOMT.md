@@ -5,7 +5,7 @@ aliases:
   - Non-Overlapping Merkle Tree
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **NOMT（非重複マークルツリー）**
