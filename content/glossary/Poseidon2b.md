@@ -4,7 +4,7 @@ aliases:
   - Poseidon2b
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **Poseidon2b**

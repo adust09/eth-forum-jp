@@ -4,7 +4,7 @@ aliases:
   - 可変サイズブロブ (Variable-Size Blobs)
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **可変サイズブロブ (Variable-Size Blobs)**

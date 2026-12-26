@@ -4,7 +4,7 @@ aliases:
   - 受取人委任 (payee delegation)
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **受取人委任 (payee delegation)**

@@ -4,7 +4,7 @@ aliases:
   - 多項式コミットメント
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **多項式コミットメント**
@@ -18,7 +18,7 @@ date: '2026-12-25'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-23-spot-check-proofs-for-llm-inference-one-random-token-position-proven-whole-checked-on-chain-26523|LLM推論のスポットチェック証明：1つのランダムなトークン位置を完全証明し、オンチェーンで検証する]]（2026-12-23）
 
 ## 元の表記（英語）
 

@@ -5,7 +5,7 @@ aliases:
   - EIP-8141 frame transaction
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **フレームトランザクション (Frame Transactions)**
@@ -19,7 +19,9 @@ EIP-8141で導入されたトランザクションタイプ。EIP-8250は、こ�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-25-a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind-26545|攻撃者のいないDoS：2つのインスクリプションミントにより、X Layerが128MB遅延した事例]]（2026-12-25）
 - [[posts/ethresear-2026-12-24-borrowing-code-for-one-transaction-26534|1回のトランザクションのためのコード借用]]（2026-12-24）
+- [[posts/ethresear-2026-12-21-post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts-26508|ポスト量子なコードレスEOAと、既存アカウントのためのシンプルでクリーンな移行パス]]（2026-12-21）
 - [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）
 - [[posts/magicians-2026-12-12-e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum-30740|E-SHRINCS: Ethereum 向けエフェメラル鍵ポスト量子アカウント]]（2026-12-12）
 - [[posts/ethresear-2026-12-06-a-plausible-much-faster-path-towards-pq-el-key-rotation-exists-and-heres-what-itll-cost-us-26356|耐量子EL鍵ローテーションに向けた、現実的かつ圧倒的に高速なパスの存在と、その代償]]（2026-12-06）

@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -396,6 +396,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/code-deposit-gas|code-deposit gas]] — コードデポジットガス
 - [[glossary/code-is-authority-account|code-is-authority account]] — コードが権限となるアカウント
 - [[glossary/Codehash|Codehash]] — コードハッシュ
+- [[glossary/codeless-EOA|codeless EOA]] — コードレスEOA
 - [[glossary/Cohort|Cohort]] — コホート
 - [[glossary/Cohort-Order-Book|Cohort Order Book]] — コホートオーダーブック
 - [[glossary/Cold-SLOADs|Cold SLOADs]] — コールドSLOAD
@@ -669,9 +670,11 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/EIP-3607|EIP-3607]] — EIP-3607
 - [[glossary/EIP-712-attestation-profile|EIP-712 attestation profile]] — EIP-712アテステーションプロファイル
 - [[glossary/EIP-712-consent|EIP-712 consent]] — EIP-712同意
+- [[glossary/EIP-7623|EIP-7623]] — EIP-7623
 - [[glossary/EIP-7702|EIP-7702]] — EIP-7702
 - [[glossary/EIP-7928|EIP-7928]] — EIP-7928
 - [[glossary/EIP-8037|EIP-8037]] — EIP-8037 (二次元ガス)
+- [[glossary/EIP-8141|EIP-8141]] — EIP-8141
 - [[glossary/EIP-8151|EIP-8151]] — EIP-8151
 - [[glossary/EIP-8288|EIP-8288]] — EIP-8288
 - [[glossary/EIP-8363|EIP-8363]] — EIP-8363
@@ -1267,6 +1270,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/missing-state|missing state]] — 不足状態
 - [[glossary/mixhash|mixhash]] — ミックスハッシュ
 - [[glossary/ML-DSA|ML-DSA]] — ML-DSA (格子ベース署名アルゴリズム)
+- [[glossary/ML-DSA-65|ML-DSA-65]] — ML-DSA-65
 - [[glossary/ML-KEM|ML-KEM]] — ML-KEM (モジュール格子ベース鍵カプセル化メカニズム)
 - [[glossary/ML-KEM-768|ML-KEM-768]] — ML-KEM-768
 - [[glossary/Mode-0-wrapper|Mode 0 wrapper]] — モード0ラッパー
@@ -1453,6 +1457,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Payload-Transfer-Time|Payload Transfer Time]] — ペイロード転送時間
 - [[glossary/payloadchunksroot|payload_chunks_root]] — ペイロードチャンクルート
 - [[glossary/Payload-Timeliness-Committee|Payload-Timeliness Committee]] — ペイロード適時性委員会
+- [[glossary/payload-timeliness-votes|payload-timeliness votes]] — ペイロード適時性投票
 - [[glossary/Paymaster|Paymaster]] — ペイマスター
 - [[glossary/Payment-imputation|Payment imputation]] — 支払い充当 (オンチェーン)
 - [[glossary/Payment-Route|Payment Route]] — 支払い経路
@@ -1628,6 +1633,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Protected-Object|Protected Object]] — 保護されたオブジェクト
 - [[glossary/protected-peer-pools|protected peer pools]] — 保護されたピアプール
 - [[glossary/Protocol-Interaction-Manifest|Protocol Interaction Manifest]] — プロトコルインタラクションマニフェスト (PIM)
+- [[glossary/protocol-keystore|protocol keystore]] — プロトコルキーストア
 - [[glossary/Protocol-Maturity|Protocol Maturity]] — プロトコル成熟度
 - [[glossary/Protocol-Maturity-and-Ossification-Framework|Protocol Maturity and Ossification Framework]] — プロトコル成熟度と骨化フレームワーク
 - [[glossary/Protocol-One|Protocol One]] — プロトコル・ワン (Protocol One)
@@ -1928,6 +1934,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Slashing-curves|Slashing curves]] — スラッシング曲線 (Slashing curves)
 - [[glossary/Slashing-backed-finality|Slashing-backed finality]] — スラッシング担保型ファイナリティ
 - [[glossary/SLH-DSA|SLH-DSA]] — SLH-DSA (SPHINCS+)
+- [[glossary/SLH-DSA-SHA2-128s|SLH-DSA-SHA2-128s]] — SLH-DSA-SHA2-128s
 - [[glossary/Slippage-policy|Slippage policy]] — スリッページポリシー
 - [[glossary/SLOAD|SLOAD]] — SLOAD (オペコード)
 - [[glossary/Slot-clock|Slot clock]] — スロットクロック
@@ -1972,6 +1979,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Sponsor-Shielded-Runway-Buffer|Sponsor Shielded Runway Buffer]] — スポンサーシールドランウェイバッファ
 - [[glossary/Sponsored-transaction|Sponsored transaction]] — スポンサードトランザクション
 - [[glossary/Sponsorship|Sponsorship]] — スポンサーシップ
+- [[glossary/spot-check-proof|spot-check proof]] — スポットチェック証明 (Spot-check proof)
 - [[glossary/SPREAD|SPREAD]] — SPREAD (Secure Peer-to-Peer Relay for Efficient Anonymous Dissemination)
 - [[glossary/Squaring-Degree-Engine|Squaring Degree Engine]] — 二乗次数エンジン
 - [[glossary/SSZ-Compact-Multiproofs|SSZ Compact Multiproofs]] — SSZコンパクトマルチプルーフ
@@ -2251,6 +2259,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Vector-commitment|Vector commitment]] — ベクトルコミットメント
 - [[glossary/Velocity-Control|Velocity Control]] — 流動性速度制御
 - [[glossary/verifiable-agent-execution|verifiable agent execution]] — 検証可能なエージェント実行
+- [[glossary/verifiable-ai-inference|verifiable ai inference]] — 検証可能AI推論 (Verifiable AI inference)
 - [[glossary/verifiable-AI-judge|verifiable AI judge]] — 検証可能AIジャッジ（Verifiable AI judge）
 - [[glossary/verifiable-claims|verifiable claims]] — 検証可能なクレーム
 - [[glossary/Verifiable-Execution|Verifiable Execution]] — 検証可能な実行
@@ -2269,6 +2278,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Versioned-Opcodes|Versioned Opcodes]] — バージョン付きオペコード
 - [[glossary/Vietoris-Rips-construction|Vietoris-Rips construction]] — ヴィエトリス・リップス構成
 - [[glossary/Virtual-Black-Box-Obfuscation|Virtual Black-Box Obfuscation (lite)]] — 仮想ブラックボックス難読化 (VBB-lite)
+- [[glossary/virtual-key|virtual key]] — バーチャル鍵
 - [[glossary/virtual-mempools|virtual mempools]] — 仮想メモリプール
 - [[glossary/VOLE-in-the-Head|VOLE-in-the-Head]] — VOLE-in-the-Head (VOLEitH)
 - [[glossary/VOPS-Profiles|VOPS Profiles]] — VOPSプロファイル (Validity-Only Partial Statelessness Profiles)

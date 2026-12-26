@@ -5,7 +5,7 @@ aliases:
   - RCP
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **規制コンプライアンスプロトコル (RCP)**

@@ -4,7 +4,7 @@ aliases:
   - BLS鍵
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **BLS鍵**
@@ -17,6 +17,7 @@ Boneh-Lynn-Shacham (BLS) 署名スキームに基づく公開鍵と秘密鍵の�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-22-efficient-networking-for-a-post-quantum-slot-26514|ポスト量子スロットのための効率的なネットワーキング]]（2026-12-22）
 - [[posts/magicians-2026-12-19-spa-resistant-constant-time-g1-arithmetic-on-even-cofactor-bls12-curves-6m-6s-5m-6s-per-bit-via-differential-jacobi-ladders-30851|偶数コファクター BLS12 曲線における SPA 耐性定数時間 G1 演算（微分ジャコビ・ラダーによる 1bit 当たり 6M+6S / 5M+6S）]]（2026-12-19）
 - [[posts/ethresear-2026-11-19-isopolia-a-three-tier-latency-l1-architecture-for-autonomous-ai-agents-owned-object-fastpay-d4-fencing-day-1-x25519-ml-kem-768-privacy-and-endogenous-amm-liquidation-bounds-26272|Isopolia: 自律AIエージェントのための3層レイテンシーL1アーキテクチャ - 所有オブジェクトFastPay (D4フェンシング)、Day-1 X25519 + ML-KEM-768プライバシー、および内生AMM清算バウンド]]（2026-11-19）
 - [[posts/magicians-2026-10-27-app-layer-input-on-eips-and-the-roadmap-staking-and-oracles-30104|EIPとロードマップに関するアプリケーション層からの意見：ステーキングとオラクル]]（2026-10-27）

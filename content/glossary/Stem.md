@@ -4,7 +4,7 @@ aliases:
   - ステム (EIP-8297)
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **ステム (EIP-8297)**

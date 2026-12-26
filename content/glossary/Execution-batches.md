@@ -4,7 +4,7 @@ aliases:
   - 実行バッチ
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **実行バッチ**

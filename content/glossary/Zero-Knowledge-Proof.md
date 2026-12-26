@@ -6,7 +6,7 @@ aliases:
   - ZK proof
 tags:
   - glossary
-date: '2026-12-25'
+date: '2026-12-26'
 ---
 
 **ゼロ知識証明**
@@ -22,6 +22,7 @@ date: '2026-12-25'
 ## この用語を使っている記事
 
 - [[posts/ethresear-2026-12-23-if-the-principal-has-no-legal-personality-what-sets-an-agents-authority-26526|プリンシパルに法人格がない場合、エージェントの権限を決定するのは何か？]]（2026-12-23）
+- [[posts/ethresear-2026-12-23-spot-check-proofs-for-llm-inference-one-random-token-position-proven-whole-checked-on-chain-26523|LLM推論のスポットチェック証明：1つのランダムなトークン位置を完全証明し、オンチェーンで検証する]]（2026-12-23）
 - [[posts/ethresear-2026-12-22-private-account-abstraction-26517|プライベート・アカウント抽象化]]（2026-12-22）
 - [[posts/ethresear-2026-12-21-native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4-26499|gnark + Lean 4 によるネイティブ secp256k1 R1CS/Plonk 回路（451-R1CS 固定ベース、3,888-R1CS [[glossary/ECDSA-signature|ECDSA]]）と O(1) デサイダー 64-sig Nova IVC]]（2026-12-21）
 - [[posts/ethresear-2026-12-18-leanfaest-faest-post-quantum-signature-in-leanvm-26475|leanFAEST: leanVM 上での FAEST ポスト量子署名]]（2026-12-18）
