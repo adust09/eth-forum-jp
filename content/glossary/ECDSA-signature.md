@@ -5,7 +5,7 @@ aliases:
   - ECDSA
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **ECDSA署名 (楕円曲線デジタル署名アルゴリズム署名)**
@@ -20,6 +20,7 @@ date: '2026-12-26'
 ## この用語を使っている記事
 
 - [[posts/ethresear-2026-12-21-native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4-26499|gnark + Lean 4 によるネイティブ secp256k1 R1CS/Plonk 回路（451-R1CS 固定ベース、3,888-R1CS [[glossary/ECDSA-signature|ECDSA]]）と O(1) デサイダー 64-sig Nova IVC]]（2026-12-21）
+- [[posts/ethresear-2026-12-21-no-need-to-move-out-from-eoa-to-pq-in-one-transaction-26495|引っ越しの必要なし：1回のトランザクションでEOAから耐量子（PQ）へ移行する]]（2026-12-21）
 - [[posts/ethresear-2026-12-21-post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts-26508|ポスト量子なコードレスEOAと、既存アカウントのためのシンプルでクリーンな移行パス]]（2026-12-21）
 - [[posts/ethresear-2026-12-15-who-authorized-the-key-that-signed-this-transaction-26439|このトランザクションに署名した鍵を誰が承認したのか？]]（2026-12-15）
 - [[posts/ethresear-2026-12-06-a-plausible-much-faster-path-towards-pq-el-key-rotation-exists-and-heres-what-itll-cost-us-26356|耐量子EL鍵ローテーションに向けた、現実的かつ圧倒的に高速なパスの存在と、その代償]]（2026-12-06）

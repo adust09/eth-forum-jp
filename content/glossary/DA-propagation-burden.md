@@ -4,7 +4,7 @@ aliases:
   - DA伝播負荷 (Data Availability Propagation Burden)
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **DA伝播負荷 (Data Availability Propagation Burden)**

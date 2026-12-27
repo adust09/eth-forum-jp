@@ -4,7 +4,7 @@ aliases:
   - 固定期間ボルト (Fixed-Period vault)
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **固定期間ボルト (Fixed-Period vault)**

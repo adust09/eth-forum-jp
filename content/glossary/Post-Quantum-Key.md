@@ -5,7 +5,7 @@ aliases:
   - PQ Key
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **耐量子鍵**
@@ -20,7 +20,7 @@ date: '2026-12-26'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-21-no-need-to-move-out-from-eoa-to-pq-in-one-transaction-26495|引っ越しの必要なし：1回のトランザクションでEOAから耐量子（PQ）へ移行する]]（2026-12-21）
 
 ## 元の表記（英語）
 
