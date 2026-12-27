@@ -4,7 +4,7 @@ aliases:
   - RWA開示記録
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **RWA開示記録**

@@ -4,7 +4,7 @@ aliases:
   - 同期委員会
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **同期委員会**

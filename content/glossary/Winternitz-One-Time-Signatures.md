@@ -5,7 +5,7 @@ aliases:
   - WOTS+
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **ウィンターニッツ・ワンタイム署名 (WOTS+)**

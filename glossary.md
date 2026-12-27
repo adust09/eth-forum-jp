@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21538,3 +21538,59 @@ description: |
 - auto_source_url: https://ethresear.ch/t/post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts/26508
 - desc: |
   複数の個別鍵に対するマルチシグやソーシャルリカバリなどの複雑なポリシーをコミットし、単一の鍵として扱えるようにする抽象化された識別子。
+
+## frame transaction
+- ja: フレームトランザクション (frame transaction)
+- related: [eip-8141, proof frame]
+- auto_added: 2026-12-27
+- auto_source_topic_id: 26501
+- auto_source_url: https://ethresear.ch/t/what-does-a-post-quantum-transfer-cost-under-eip-8141-and-how-much-of-it-is-verification/26501
+- desc: |
+  EIP-8141などで提案されている新しいトランザクション形式であり、署名検証やペイロードの構造をモジュール化して処理できるように設計されています。
+
+## proof frame
+- ja: プルーフフレーム (proof frame)
+- related: [frame transaction, verification charge]
+- auto_added: 2026-12-27
+- auto_source_topic_id: 26501
+- auto_source_url: https://ethresear.ch/t/what-does-a-post-quantum-transfer-cost-under-eip-8141-and-how-much-of-it-is-verification/26501
+- desc: |
+  フレームトランザクション内において、暗号学的署名やゼロ知識証明などの検証ロジックを格納・実行するための専用のセクションです。
+
+## verification charge
+- ja: 検証チャージ (verification charge)
+- related: [floor rate, frame transaction]
+- auto_added: 2026-12-27
+- auto_source_topic_id: 26501
+- auto_source_url: https://ethresear.ch/t/what-does-a-post-quantum-transfer-cost-under-eip-8141-and-how-much-of-it-is-verification/26501
+- desc: |
+  トランザクション内で特定のネイティブ署名 verifier やプリコンパイルを実行する際にかかるガス料金のコスト設定です。
+
+## floor rate
+- ja: フロアレート (floor rate)
+- aliases: [floor side]
+- related: [verification charge, eip-8141]
+- auto_added: 2026-12-27
+- auto_source_topic_id: 26501
+- auto_source_url: https://ethresear.ch/t/what-does-a-post-quantum-transfer-cost-under-eip-8141-and-how-much-of-it-is-verification/26501
+- desc: |
+  EIP-8141等のコスト計算において、データサイズ（バイト数）に基づいて課される下限側のガス料金レートです。
+
+## default code
+- ja: デフォルトコード
+- related: [frame transaction, EOA]
+- auto_added: 2026-12-27
+- auto_source_topic_id: 26495
+- auto_source_url: https://ethresear.ch/t/no-need-to-move-out-from-eoa-to-pq-in-one-transaction/26495
+- desc: |
+  EOAがフレームトランザクションを利用できるようプロトコルレベルで仮想的に付与されるコード。従来のECDSA検証やポスト量子鍵の検証を仲介する。
+
+## VOUCH
+- ja: バウチ (VOUCH)
+- aliases: [vouch opcode]
+- related: [ecRecover, ERC-1271]
+- auto_added: 2026-12-27
+- auto_source_topic_id: 26495
+- auto_source_url: https://ethresear.ch/t/no-need-to-move-out-from-eoa-to-pq-in-one-transaction/26495
+- desc: |
+  移行済みのアカウントに対して従来の ecRecover がアドレスを正しく復元できるように、一時的なストレージへ署名情報を書き込んで証明する仕組み（またはオペコード）。

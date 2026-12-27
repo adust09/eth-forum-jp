@@ -5,7 +5,7 @@ aliases:
   - AUTHENTICATOR (0x03)
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **AUTHENTICATOR署名スキーム**

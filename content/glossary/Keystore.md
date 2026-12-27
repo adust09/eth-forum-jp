@@ -4,7 +4,7 @@ aliases:
   - キーストア
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **キーストア**
@@ -19,6 +19,7 @@ EIP-8130で定義されている、アカウントの秘密鍵や認証情報を
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-21-no-need-to-move-out-from-eoa-to-pq-in-one-transaction-26495|引っ越しの必要なし：1回のトランザクションでEOAから耐量子（PQ）へ移行する]]（2026-12-21）
 - [[posts/ethresear-2026-11-02-its-time-to-scale-the-trust-eip-8288-on-op-stack-26208|信頼のスケーリングの時：OP StackにおけるEIP-8288]]（2026-11-02）
 
 ## 元の表記（英語）

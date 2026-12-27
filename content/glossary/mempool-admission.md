@@ -4,7 +4,7 @@ aliases:
   - メンプールアドミッション
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **メンプールアドミッション**
@@ -18,6 +18,7 @@ date: '2026-12-26'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-21-what-does-a-post-quantum-transfer-cost-under-eip-8141-and-how-much-of-it-is-verification-26501|EIP-8141におけるポスト量子送金のコストと検証コストの割合]]（2026-12-21）
 - [[posts/ethresear-2026-11-01-asset-level-spending-limits-and-recovery-should-rate-limiting-live-in-the-asset-rather-than-the-account-26205|資産レベルの支出制限とリカバリー：レート制限はアカウントではなく資産に置かれるべきか？]]（2026-11-01）
 
 ## 元の表記（英語）

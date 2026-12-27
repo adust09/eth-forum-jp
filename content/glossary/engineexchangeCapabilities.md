@@ -4,7 +4,7 @@ aliases:
   - engine_exchangeCapabilities (Engine API)
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **engine_exchangeCapabilities (Engine API)**

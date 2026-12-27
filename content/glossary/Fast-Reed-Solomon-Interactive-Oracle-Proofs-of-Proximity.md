@@ -5,7 +5,7 @@ aliases:
   - FRI
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **高速リード・ソロモン対話型近接性オラクル証明 (FRI)**

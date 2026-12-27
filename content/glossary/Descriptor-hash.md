@@ -5,7 +5,7 @@ aliases:
   - content hash of the descriptor
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **ディスクリプタ・ハッシュ**

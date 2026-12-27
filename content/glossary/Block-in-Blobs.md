@@ -5,7 +5,7 @@ aliases:
   - EIP-8142
 tags:
   - glossary
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 **ブロック・イン・ドロップス (Block-in-Blobs)**

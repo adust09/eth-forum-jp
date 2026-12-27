@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-26'
+date: '2026-12-27'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -559,6 +559,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Decoupled-Consensus|Decoupled Consensus]] — デカップルド・コンセンサス
 - [[glossary/decryption-trilemma|decryption trilemma]] — 復号のトリレンマ
 - [[glossary/DeductionsSkipped|DeductionsSkipped]] — DeductionsSkipped (イベント)
+- [[glossary/default-code|default code]] — デフォルトコード
 - [[glossary/Default-Deny-Permission-Layer|Default-Deny Permission Layer]] — デフォルト拒否パーミッションレイヤー
 - [[glossary/DeFi-Composability|DeFi Composability]] — DeFiコンポーザビリティ
 - [[glossary/Delayed-Role-Activation|Delayed Role Activation]] — 遅延ロール有効化
@@ -874,6 +875,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Flash-loan-manipulation|Flash-loan manipulation]] — フラッシュローン操作
 - [[glossary/Flashblocks|Flashblocks]] — フラッシュブロック
 - [[glossary/Flock|Flock]] — Flock (フロック)
+- [[glossary/floor-rate|floor rate]] — フロアレート (floor rate)
 - [[glossary/Floor-bound-transaction|Floor-bound transaction]] — フロア制約トランザクション
 - [[glossary/Fluid-MPC|Fluid MPC]] — Fluid MPC (流動的マルチパーティ計算)
 - [[glossary/FlyClient-style-light-client|FlyClient-style light client]] — FlyClient型ライトクライアント
@@ -896,6 +898,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Forward-compatible-consensus-data-structures|Forward compatible consensus data structures]] — 前方互換性のあるコンセンサスデータ構造
 - [[glossary/Four-valued-semantics|Four-valued semantics]] — 四値セマンティクス
 - [[glossary/Frame-reverts|Frame reverts]] — フレームリバート
+- [[glossary/frame-transaction|frame transaction]] — フレームトランザクション (frame transaction)
 - [[glossary/Frame-Transactions|Frame Transactions]] — フレームトランザクション (Frame Transactions)
 - [[glossary/Frame-type|Frame type]] — フレームタイプ
 - [[glossary/FRAMEDATACOPY|FRAMEDATACOPY]] — FRAMEDATACOPY（フレームデータコピー）
@@ -1609,6 +1612,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/proof-aggregation|proof aggregation]] — 証明集約
 - [[glossary/Proof-Commitment|Proof Commitment]] — 証明コミットメント（Proof Commitment）
 - [[glossary/Proof-envelope|Proof envelope]] — 証明エンベロープ
+- [[glossary/proof-frame|proof frame]] — プルーフフレーム (proof frame)
 - [[glossary/Proof-Object-Transport|Proof Object Transport]] — プルーフオブジェクト転送
 - [[glossary/proof-of-chain|proof of chain]] — チェーンの証明
 - [[glossary/Proof-of-Cloud|Proof of Cloud]] — プルーフ・オブ・クラウド
@@ -2265,6 +2269,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Verifiable-Execution|Verifiable Execution]] — 検証可能な実行
 - [[glossary/Verifiable-projection|Verifiable projection]] — 検証可能なプロジェクション
 - [[glossary/Verifiably-Decentralized-Blockchain-System|Verifiably Decentralized Blockchain System]] — 検証可能な分散型ブロックチェーンシステム
+- [[glossary/verification-charge|verification charge]] — 検証チャージ (verification charge)
 - [[glossary/Verification-Invariant|Verification Invariant]] — 検証不変条件 (Verification Invariant)
 - [[glossary/Verification-key-churn|Verification key churn]] — 検証キーの頻繁な更新 (Verification key churn)
 - [[glossary/Verification-outcome|Verification outcome]] — 検証結果 (Verification outcome)
@@ -2282,6 +2287,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/virtual-mempools|virtual mempools]] — 仮想メモリプール
 - [[glossary/VOLE-in-the-Head|VOLE-in-the-Head]] — VOLE-in-the-Head (VOLEitH)
 - [[glossary/VOPS-Profiles|VOPS Profiles]] — VOPSプロファイル (Validity-Only Partial Statelessness Profiles)
+- [[glossary/VOUCH|VOUCH]] — バウチ (VOUCH)
 - [[glossary/VRF|VRF]] — 検証可能乱数関数 (VRF)
 - [[glossary/VWU|VWU]] — VWU (Vote Weight Unit)
 - [[glossary/Waggle-Object|Waggle Object]] — ワグルオブジェクト
