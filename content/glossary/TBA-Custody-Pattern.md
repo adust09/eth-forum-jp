@@ -5,7 +5,7 @@ aliases:
   - Token Bound Account Custody Pattern
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **TBAカストディパターン (Token Bound Account Custody Pattern)**

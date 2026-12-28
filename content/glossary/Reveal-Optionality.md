@@ -5,7 +5,7 @@ aliases:
   - Reveal Optionality by the Transaction Sender
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **リビール選択性**

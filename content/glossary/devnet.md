@@ -5,7 +5,7 @@ aliases:
   - development network
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **開発ネットワーク (devnet)**
@@ -18,6 +18,7 @@ Ethereumのプロトコルアップグレードや新機能のテストのため
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-21-same-address-post-quantum-migration-on-hegota-eip-7851-eip-8151-eip-8565-eip-8141-and-eip-8563-26490|Hegotá（グラムステルダム）における同アドレスでのポスト量子移行（EIP-7851、EIP-8151、EIP-8565、EIP-8141、EIP-8563）]]（2026-12-21）
 - [[posts/ethresear-2026-12-16-migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware-26447|Ethereumのステートをライブ移行：午後のひとときで、推奨ハードウェアの半分を使って]]（2026-12-16）
 - [[posts/ethresear-2026-12-06-a-plausible-much-faster-path-towards-pq-el-key-rotation-exists-and-heres-what-itll-cost-us-26356|耐量子EL鍵ローテーションに向けた、現実的かつ圧倒的に高速なパスの存在と、その代償]]（2026-12-06）
 - [[posts/magicians-2026-11-26-a-better-pipeline-toward-pq-and-censorship-resistant-ethereum-30522|PQと検閲耐性イーサリアムに向けたより良いパイプライン]]（2026-11-26）

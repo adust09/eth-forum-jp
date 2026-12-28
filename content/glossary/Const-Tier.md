@@ -4,7 +4,7 @@ aliases:
   - 定数層 (Const Tier)
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **定数層 (Const Tier)**

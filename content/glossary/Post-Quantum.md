@@ -5,7 +5,7 @@ aliases:
   - PQ
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **ポスト量子 (PQ)**
@@ -18,8 +18,10 @@ date: '2026-12-27'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-27-verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout-26565|カスタムSTARK検証者によるEthereumおよびBaseでのFalcon署名済みバリデータヘッダーの検証：設計、ガス計測、再帰的フォローアップ、および段階的L2ロールアウト]]（2026-12-27）
 - [[posts/ethresear-2026-12-25-a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind-26545|攻撃者のいないDoS：2つのインスクリプションミントにより、X Layerが128MB遅延した事例]]（2026-12-25）
 - [[posts/ethresear-2026-12-22-efficient-networking-for-a-post-quantum-slot-26514|ポスト量子スロットのための効率的なネットワーキング]]（2026-12-22）
+- [[posts/ethresear-2026-12-21-cutting-in-line-how-much-does-eip-8483s-registration-fee-buy-26494|割り込み：EIP-8483の登録手数料は何をもたらすのか？]]（2026-12-21）
 - [[posts/ethresear-2026-12-21-post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts-26508|ポスト量子なコードレスEOAと、既存アカウントのためのシンプルでクリーンな移行パス]]（2026-12-21）
 - [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）
 - [[posts/ethresear-2026-12-13-slh-dsa-sha2-128s-on-evm-conformance-negative-vectors-and-a-reproducible-differential-benchmark-pure-solidity-circle-arc-and-draft-eip-8538-26423|EVM上の SLH-DSA-SHA2-128s: 適合性ネガティブベクターと再現可能な差分ベンチマーク（純粋Solidity、Circle Arc、およびドラフトEIP-8538）]]（2026-12-13）

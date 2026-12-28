@@ -4,7 +4,7 @@ aliases:
   - 推論レシート (Inference Receipts)
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **推論レシート (Inference Receipts)**

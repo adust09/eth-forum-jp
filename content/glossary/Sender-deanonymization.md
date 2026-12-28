@@ -5,7 +5,7 @@ aliases:
   - deanonymization
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **送信者匿名性解除**

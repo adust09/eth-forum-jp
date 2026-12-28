@@ -6,7 +6,7 @@ aliases:
   - Snappy-stream
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **ゴシップストリーム圧縮（コンテキスト付き）**

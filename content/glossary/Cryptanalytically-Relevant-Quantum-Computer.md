@@ -5,7 +5,7 @@ aliases:
   - CRQC
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **暗号解読関連量子コンピュータ (CRQC)**
@@ -19,6 +19,7 @@ date: '2026-12-27'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-27-native-post-quantum-stealth-accounts-on-eip-8141-frame-transactions-with-groth16-privacy-pools-proofs-of-innocence-26558|EIP-8141 フレームトランザクション上のネイティブ耐量子ステルスアカウントと Groth16 プライバシープール、および無実証明]]（2026-12-27）
 - [[posts/ethresear-2026-12-02-quantum-recoverability-formally-verified-in-lean-26324|Leanによる量子回復可能性の形式検証]]（2026-12-02）
 
 ## 元の表記（英語）

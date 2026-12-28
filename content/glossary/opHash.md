@@ -5,7 +5,7 @@ aliases:
   - operation hash
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **opHash (操作ハッシュ)**

@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21594,3 +21594,103 @@ description: |
 - auto_source_url: https://ethresear.ch/t/no-need-to-move-out-from-eoa-to-pq-in-one-transaction/26495
 - desc: |
   移行済みのアカウントに対して従来の ecRecover がアドレスを正しく復元できるように、一時的なストレージへ署名情報を書き込んで証明する仕組み（またはオペコード）。
+
+## proof-carrying smart contracts
+- ja: 証明運搬型スマートコントラクト
+- related: [proof-carrying code]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26566
+- auto_source_url: https://ethresear.ch/t/smart-contracts-immutable-specifications-mutable-implementations/26566
+- desc: |
+  スマートコントラクトの実装を更新する際に、新しいコードが特定の仕様や不変条件を満たしていることを示す数学的証明の添付を義務付ける設計パターン。信頼を前提とした従来のプロキシアップグレードの代替として提案されている。
+
+## header mmr
+- ja: ヘッダーMMR (Header MMR)
+- aliases: [header_mmr_root, header MMR root]
+- related: [fraud proof, bridge]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26565
+- auto_source_url: https://ethresear.ch/t/verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout/26565
+- desc: |
+  複数のブロックヘッダーを効率的に検証するため、マークル・マウンテン・レンジ（MMR）構造を用いてチェーン全体の履歴を蓄積する仕組み。履歴の改ざんを防ぎつつ、過去の任意のブロックに対する軽量な証明を可能にする。
+
+## history-rewrite proof
+- ja: 履歴書き換え証明 (History-rewrite proof)
+- related: [fraud proof, header mmr]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26565
+- auto_source_url: https://ethresear.ch/t/verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout/26565
+- desc: |
+  同じブロック高に対して異なるブロックハッシュを指し示す複数の有効なMMR証明を提示することで、不正な履歴の改ざんを検出しオンチェーンで無効化するための不正証明の一種。ブリッジの安全性担保において重要な役割を果たす。
+
+## equivocation proof
+- ja: 二重署名証明 (Equivocation proof)
+- related: [fraud proof]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26565
+- auto_source_url: https://ethresear.ch/t/verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout/26565
+- desc: |
+  同一のコミットメントや委員会が異なる状態に対して複数の矛盾する署名を行った事実を証明し、不正なバリデーターやプロポーザーを検挙・ペナルティ課すために使用される暗号学的証拠。
+
+## checkpoint committee
+- ja: チェックポイント委員会 (Checkpoint committee)
+- related: [bridge]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26565
+- auto_source_url: https://ethresear.ch/t/verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout/26565
+- desc: |
+  頻繁なブロック生成やローテーションを行うコンセンサス層から切り離され、一定期間ごとの状態やチェックポイントに対してのみ署名を行うために選出された専用のバリデーターグループ。L2ブリッジなどのガス効率とセキュリティのバランスを取るために導入される。
+
+## association set
+- ja: アソシエーションセット
+- related: [Privacy Pools, zero-knowledge proof]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26558
+- auto_source_url: https://ethresear.ch/t/native-post-quantum-stealth-accounts-on-eip-8141-frame-transactions-with-groth16-privacy-pools-proofs-of-innocence/26558
+- desc: |
+  プライバシー・プールの文脈において、資金の正当性やコンプライアンス（既知のハッキング等に由来しないこと）をゼロ知識証明で示すために承認されたデポジットの集合。
+
+## EIP-8483
+- ja: EIP-8483（ポスト量子署名向けバリデータ登録・移行メカニズム）
+- related: [validator, consensus layer]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26494
+- auto_source_url: https://ethresear.ch/t/cutting-in-line-how-much-does-eip-8483s-registration-fee-buy/26494
+- desc: |
+  Ethereumのポスト量子署名移行を見据え、バリデータが新しい公開鍵を安全に登録するためのFIFOキューおよび専用コントラクトを定義する提案。
+
+## consolidation spam
+- ja: コンソリデーションスパム
+- related: [FIFO queue, MEV]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26494
+- auto_source_url: https://ethresear.ch/t/cutting-in-line-how-much-does-eip-8483s-registration-fee-buy/26494
+- desc: |
+  バリデータ統合（consolidation）のリクエスト機能の仕様や検証コストの低さを悪用し、大量のダミーデータや同一レコードをキューに送り込んで遅延を発生させる攻撃手法。
+
+## pre-registration window
+- ja: 事前登録期間
+- related: [activation, consensus layer]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26494
+- auto_source_url: https://ethresear.ch/t/cutting-in-line-how-much-does-eip-8483s-registration-fee-buy/26494
+- desc: |
+  コントラクトのデプロイからコンセンサス層でのキュー処理（アクティベーション）が開始されるまでの期間。この間に攻撃者がスパムの準備を行うことができる。
+
+## exposure window
+- ja: エクスポージャーウィンドウ（露出期間）
+- related: [deadline, validator]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26494
+- auto_source_url: https://ethresear.ch/t/cutting-in-line-how-much-does-eip-8483s-registration-fee-buy/26494
+- desc: |
+  攻撃者が予算を費やして発生させうる最大の遅延期間。バリデータはこの期間よりも前に登録を済ませておく必要がある。
+
+## EIP-8563
+- ja: EIP-8563 (Keccak-f[1600] プリコンパイル/価格設定)
+- related: [SLH-DSA, Keccak-256]
+- auto_added: 2026-12-28
+- auto_source_topic_id: 26490
+- auto_source_url: https://ethresear.ch/t/same-address-post-quantum-migration-on-hegota-eip-7851-eip-8151-eip-8565-eip-8141-and-eip-8563/26490
+- desc: |
+  Keccak-f[1600] 順列関数に対する EVM のガス価格設定やプリコンパイルの調整を行う提案。SLH-DSA などのポスト量子署名検証で大量に使用されるハッシュ計算のコストを最適化し、ZK-EVM やクライアントの実装における安全性を維持する。

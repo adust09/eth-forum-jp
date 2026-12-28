@@ -5,7 +5,7 @@ aliases:
   - PCC
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **証明付き計算 (Proof-Carrying Computation)**
@@ -20,7 +20,7 @@ date: '2026-12-27'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-27-smart-contracts-immutable-specifications-mutable-implementations-26566|スマートコントラクト：不変な仕様と可変な実装]]（2026-12-27）
 
 ## 元の表記（英語）
 

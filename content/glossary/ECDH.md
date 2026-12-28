@@ -5,7 +5,7 @@ aliases:
   - Elliptic Curve Diffie-Hellman
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **楕円曲線ディフィー・ヘルマン鍵共有 (ECDH)**

@@ -6,7 +6,7 @@ aliases:
   - contract code-size limit
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **EIP-170 デプロイ済みコントラクトコードサイズ制限**
@@ -21,6 +21,7 @@ EIP-170で導入された、Ethereumブロックチェーンにデプロイで�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-27-verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout-26565|カスタムSTARK検証者によるEthereumおよびBaseでのFalcon署名済みバリデータヘッダーの検証：設計、ガス計測、再帰的フォローアップ、および段階的L2ロールアウト]]（2026-12-27）
 - [[posts/magicians-2026-11-26-erc-xxxx-serial-numbered-fungible-tokens-30519|ERC-XXXX: シリアル番号付きファンジブルトークン]]（2026-11-26）
 - [[posts/magicians-2026-11-10-erc-settlement-deductions-for-task-escrows-30323|ERC: タスクエスクローにおける決済控除]]（2026-11-10）
 

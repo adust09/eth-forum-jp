@@ -5,7 +5,7 @@ aliases:
   - Scalable Transparent ARgument of Knowledge
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **STARK (スケーラブルで透過的な知識の引数)**
@@ -21,6 +21,7 @@ date: '2026-12-27'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-27-verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout-26565|カスタムSTARK検証者によるEthereumおよびBaseでのFalcon署名済みバリデータヘッダーの検証：設計、ガス計測、再帰的フォローアップ、および段階的L2ロールアウト]]（2026-12-27）
 - [[posts/ethresear-2026-12-18-erc-8556-post-quantum-privacy-pool-for-ethereum-26467|ERC-8556：Ethereum 向け耐量子プライバシープール]]（2026-12-18）
 - [[posts/ethresear-2026-12-17-zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even-26464|Zero-DKG ハッシュベース耐量子閾値クォーラムを今日の EVM で実現する（469万ガス、t*=5 で損益分岐）]]（2026-12-17）
 - [[posts/ethresear-2026-12-15-verifying-leanvms-rust-verifier-in-verus-z3-smt-26444|Verus (Z3/SMT) による leanVM の Rust 検証器の検証]]（2026-12-15）

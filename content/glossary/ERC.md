@@ -5,7 +5,7 @@ aliases:
   - Ethereum Request for Comments
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **Ethereum Request for Comments (ERC)**

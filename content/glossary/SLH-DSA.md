@@ -6,7 +6,7 @@ aliases:
   - FIPS 205
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **SLH-DSA (SPHINCS+)**
@@ -22,6 +22,7 @@ NISTによって標準化されたハッシュベースのデジタル署名ス�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-21-same-address-post-quantum-migration-on-hegota-eip-7851-eip-8151-eip-8565-eip-8141-and-eip-8563-26490|Hegotá（グラムステルダム）における同アドレスでのポスト量子移行（EIP-7851、EIP-8151、EIP-8565、EIP-8141、EIP-8563）]]（2026-12-21）
 - [[posts/ethresear-2026-12-18-slh-dsa-capability-fragments-delegated-spending-classes-inside-standard-fips-205-signatures-26471|SLH-DSA ケーパビリティ・フラグメント：標準 FIPS 205 署名内に組み込まれた委任型支出クラス]]（2026-12-18）
 - [[posts/ethresear-2026-12-15-what-should-native-slh-dsa-verification-cost-timings-on-three-cpus-and-hash-counts-for-all-twelve-fips-205-parameter-sets-26443|ネイティブな SLH-DSA 検証のコストはどうあるべきか？ 3 つの CPU における実行時間と 12 通りの FIPS 205 パラメータセットにおけるハッシュ回数]]（2026-12-15）
 - [[posts/ethresear-2026-12-13-slh-dsa-sha2-128s-on-evm-conformance-negative-vectors-and-a-reproducible-differential-benchmark-pure-solidity-circle-arc-and-draft-eip-8538-26423|EVM上の SLH-DSA-SHA2-128s: 適合性ネガティブベクターと再現可能な差分ベンチマーク（純粋Solidity、Circle Arc、およびドラフトEIP-8538）]]（2026-12-13）

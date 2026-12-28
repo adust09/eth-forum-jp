@@ -4,7 +4,7 @@ aliases:
   - スパース・ブローブプール (Sparse blobpool)
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **スパース・ブローブプール (Sparse blobpool)**

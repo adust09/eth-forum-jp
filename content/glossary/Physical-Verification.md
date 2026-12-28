@@ -4,7 +4,7 @@ aliases:
   - 物理的検証
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **物理的検証**
