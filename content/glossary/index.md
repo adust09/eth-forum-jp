@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -161,6 +161,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Asset-scoped|Asset-scoped]] — 資産スコープ
 - [[glossary/Asset-state-layer|Asset-state layer]] — アセット状態レイヤー
 - [[glossary/assetId|assetId]] — 資産ID
+- [[glossary/association-set|association set]] — アソシエーションセット
 - [[glossary/Association-Set-Provider|Association Set Provider]] — アソシエーションセットプロバイダー
 - [[glossary/Async-nonce|Async nonce]] — 非同期Nonce (Async nonce)
 - [[glossary/async-sublayer|async sublayer]] — 非同期サブレイヤー
@@ -371,6 +372,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/charge|charge (MATCHA)]] — charge (MATCHAにおける)
 - [[glossary/Checked-Arithmetic-Types|Checked Arithmetic Types (EthCLLib)]] — チェック済み算術型 (EthCLLib)
 - [[glossary/Checkpoint|Checkpoint]] — チェックポイント
+- [[glossary/checkpoint-committee|checkpoint committee]] — チェックポイント委員会 (Checkpoint committee)
 - [[glossary/Checks-before-effects|Checks-before-effects]] — 事前チェック・事後効果（Checks-before-effects）
 - [[glossary/CICO-Ideal-Degree|CICO Ideal Degree]] — CICO理想次数
 - [[glossary/CL-Block-Retention-Window|CL Block Retention Window]] — CLブロック保持期間
@@ -457,6 +459,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Consequential-State|Consequential State]] — 結果に影響を与える状態
 - [[glossary/Conservation-Property|Conservation Property]] — 保存の特性
 - [[glossary/Conservative-Funding-Check|Conservative Funding Check]] — 保守的な資金調達チェック
+- [[glossary/consolidation-spam|consolidation spam]] — コンソリデーションスパム
 - [[glossary/Const-Tier|Const Tier]] — 定数層 (Const Tier)
 - [[glossary/Constant-function-pool|Constant-function pool]] — 定数関数型プール
 - [[glossary/Constituent|Constituent]] — 構成要素（コンスティチュエント）
@@ -680,6 +683,8 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/EIP-8288|EIP-8288]] — EIP-8288
 - [[glossary/EIP-8363|EIP-8363]] — EIP-8363
 - [[glossary/EIP-8411|EIP-8411]] — EIP-8411
+- [[glossary/EIP-8483|EIP-8483]] — EIP-8483（ポスト量子署名向けバリデータ登録・移行メカニズム）
+- [[glossary/EIP-8563|EIP-8563]] — EIP-8563 (Keccak-f[1600] プリコンパイル/価格設定)
 - [[glossary/EIPIP|EIPIP]] — EIPIP
 - [[glossary/eISA|eISA]] — eISA (Ethereum Instruction Set Architecture)
 - [[glossary/EL-Breakout|EL Breakout]] — ELブレイクアウト（実行層ブレイクアウト）
@@ -724,6 +729,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/equilibrium|equilibrium (exchange economy)]] — 均衡（交換経済）
 - [[glossary/equilibrium-based-decentralized-exchange|equilibrium-based decentralized exchange]] — 均衡ベースの分散型取引所
 - [[glossary/Equivocation-as-a-censorship-channel|Equivocation as a censorship channel]] — 検閲チャネルとしての二重署名（equivocation）
+- [[glossary/equivocation-proof|equivocation proof]] — 二重署名証明 (Equivocation proof)
 - [[glossary/Erasure-code-commitment-scheme|Erasure code commitment scheme]] — 消去符号コミットメントスキーム
 - [[glossary/erasure-coding-threshold|erasure-coding threshold]] — イレイジャーコーディング閾値
 - [[glossary/ERC|ERC]] — Ethereum Request for Comments (ERC)
@@ -831,6 +837,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Executor-module|Executor module]] — エグゼキューターモジュール (Executor Module)
 - [[glossary/existence-probes|existence probes]] — 存在確認プローブ
 - [[glossary/ExperienceDelta|ExperienceDelta]] — エクスペリエンスデルタ
+- [[glossary/exposure-window|exposure window]] — エクスポージャーウィンドウ（露出期間）
 - [[glossary/EXTCODESIZE|EXTCODESIZE]] — EXTCODESIZE (EVMオペコード)
 - [[glossary/eXtended-Merkle-Signature-Scheme|eXtended Merkle Signature Scheme]] — 拡張マークル署名スキーム (XMSS)
 - [[glossary/Extensible-Contract-Metadata|Extensible Contract Metadata]] — 拡張可能なコントラクトメタデータ
@@ -972,6 +979,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Hash-chain-RANDAO|Hash-chain RANDAO]] — ハッシュチェーンRANDAO
 - [[glossary/HAVE-bitmaps|HAVE bitmaps]] — HAVEビットマップ
 - [[glossary/Head-vote-timing-game|Head-vote timing game]] — ヘッド投票タイミングゲーム
+- [[glossary/header-mmr|header mmr]] — ヘッダーMMR (Header MMR)
 - [[glossary/Header-Stem|Header Stem (EIP-8297)]] — ヘッダーステム (EIP-8297)
 - [[glossary/Hegota|Hegota]] — ヘゴタ
 - [[glossary/Hegot|Hegotá]] — ヘゴタ (Hegotá)
@@ -981,6 +989,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/hidden-watchtowers|hidden watchtowers]] — 隠されたウォッチタワー
 - [[glossary/high-custody-nodes|high-custody nodes]] — 高カストディノード
 - [[glossary/highest-bid-rule|highest-bid rule]] — 最高入札ルール
+- [[glossary/history-rewrite-proof|history-rewrite proof]] — 履歴書き換え証明 (History-rewrite proof)
 - [[glossary/holder-controlled-outgoing-transfer-locks|holder-controlled outgoing transfer locks]] — 保有者制御型送金ロック
 - [[glossary/holder-only-scan|holder-only scan]] — ホルダーのみのスキャン
 - [[glossary/holderAsOf|holderAsOf]] — 特定時点のホルダー
@@ -1565,6 +1574,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Pre-ERC|Pre-ERC]] — プレERC（提案段階のERC）
 - [[glossary/Pre-flight|Pre-flight]] — プリフライト（チェック）
 - [[glossary/Pre-Mempool-Validation|Pre-Mempool Validation]] — プレ・メンプール検証
+- [[glossary/pre-registration-window|pre-registration window]] — 事前登録期間
 - [[glossary/Pre-seeded-Encrypted-Execution-Payloads|Pre-seeded Encrypted Execution Payloads]] — 事前シード型暗号化実行ペイロード
 - [[glossary/Pre-seeding|Pre-seeding]] — プリシーディング
 - [[glossary/pre-sign-check|pre-sign check]] — 事前署名チェック
@@ -1621,6 +1631,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Proof-of-Personhood|Proof of Personhood]] — 人間性証明 (Proof of Personhood)
 - [[glossary/Proof-Profile|Proof Profile]] — 証明プロファイル (Proof Profile)
 - [[glossary/proof-carrying-computation|proof-carrying computation]] — 証明付き計算 (Proof-Carrying Computation)
+- [[glossary/proof-carrying-smart-contracts|proof-carrying smart contracts]] — 証明運搬型スマートコントラクト
 - [[glossary/Proof-Gated-Minting|Proof-Gated Minting]] — 証明ゲート付きミント (Proof-Gated Minting)
 - [[glossary/proof-native-protocol|proof-native protocol]] — プルーフネイティブプロトコル
 - [[glossary/Proof-of-Operation-Layer|Proof-of-Operation Layer]] — オペレーション証明レイヤー

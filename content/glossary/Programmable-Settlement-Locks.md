@@ -5,7 +5,7 @@ aliases:
   - ERC-8316
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **プログラマブル決済ロック (Programmable Settlement Locks)**

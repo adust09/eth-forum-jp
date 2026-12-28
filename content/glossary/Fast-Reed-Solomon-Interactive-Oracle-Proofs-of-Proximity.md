@@ -5,7 +5,7 @@ aliases:
   - FRI
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **高速リード・ソロモン対話型近接性オラクル証明 (FRI)**
@@ -19,7 +19,7 @@ STARKsの主要な構成要素であり、多項式が特定の低次数を持�
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-27-verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout-26565|カスタムSTARK検証者によるEthereumおよびBaseでのFalcon署名済みバリデータヘッダーの検証：設計、ガス計測、再帰的フォローアップ、および段階的L2ロールアウト]]（2026-12-27）
 
 ## 元の表記（英語）
 

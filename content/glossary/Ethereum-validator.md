@@ -5,7 +5,7 @@ aliases:
   - validator
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **イーサリアムバリデータ**
@@ -21,6 +21,7 @@ EthereumのProof of Stake (PoS) コンセンサスにおいて、トランザク
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-21-cutting-in-line-how-much-does-eip-8483s-registration-fee-buy-26494|割り込み：EIP-8483の登録手数料は何をもたらすのか？]]（2026-12-21）
 - [[posts/ethresear-2026-12-13-slh-dsa-sha2-128s-on-evm-conformance-negative-vectors-and-a-reproducible-differential-benchmark-pure-solidity-circle-arc-and-draft-eip-8538-26423|EVM上の SLH-DSA-SHA2-128s: 適合性ネガティブベクターと再現可能な差分ベンチマーク（純粋Solidity、Circle Arc、およびドラフトEIP-8538）]]（2026-12-13）
 - [[posts/ethresear-2026-12-10-distributed-validator-middlewares-and-post-quantum-signatures-26391|分散型バリデータミドルウェアとポスト量子署名]]（2026-12-10）
 - [[posts/ethresear-2026-12-10-g3b-the-geth-gigagas-builder-26395|G3B：Geth GigaGasビルダー]]（2026-12-10）

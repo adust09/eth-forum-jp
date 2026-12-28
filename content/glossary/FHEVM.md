@@ -4,7 +4,7 @@ aliases:
   - FHEVM (Fully Homomorphic Encryption Virtual Machine)
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **FHEVM (Fully Homomorphic Encryption Virtual Machine)**

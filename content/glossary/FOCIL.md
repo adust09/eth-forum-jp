@@ -5,7 +5,7 @@ aliases:
   - EIP-7805
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **FOCIL (強制オンチェーンインクルージョンリスト)**
@@ -19,6 +19,7 @@ Ethereumの検閲耐性強化を目的とした提案EIP-7805の略称。特定�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-21-cutting-in-line-how-much-does-eip-8483s-registration-fee-buy-26494|割り込み：EIP-8483の登録手数料は何をもたらすのか？]]（2026-12-21）
 - [[posts/ethresear-2026-12-10-g3b-the-geth-gigagas-builder-26395|G3B：Geth GigaGasビルダー]]（2026-12-10）
 - [[posts/magicians-2026-11-26-a-better-pipeline-toward-pq-and-censorship-resistant-ethereum-30522|PQと検閲耐性イーサリアムに向けたより良いパイプライン]]（2026-11-26）
 - [[posts/ethresear-2026-11-25-focil-and-ethereums-pq-transition-26292|FOCILとイーサリアムのPQ移行]]（2026-11-25）

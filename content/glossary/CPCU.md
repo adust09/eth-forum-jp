@@ -5,7 +5,7 @@ aliases:
   - Cost Per Computational Unit
 tags:
   - glossary
-date: '2026-12-27'
+date: '2026-12-28'
 ---
 
 **CPCU（計算単位あたりのコスト）**
