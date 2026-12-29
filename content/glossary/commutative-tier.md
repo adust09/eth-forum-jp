@@ -4,7 +4,7 @@ aliases:
   - 可換ティア
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **可換ティア**

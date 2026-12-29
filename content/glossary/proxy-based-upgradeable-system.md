@@ -5,7 +5,7 @@ aliases:
   - proxy upgradeable system
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **プロキシベースのアップグレード可能システム**
@@ -20,7 +20,7 @@ date: '2026-12-28'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-28-intent-based-pq-smart-contracts-26571|インテントベースの耐量子スマートコントラクト]]（2026-12-28）
 
 ## 元の表記（英語）
 

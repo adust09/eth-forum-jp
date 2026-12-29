@@ -4,7 +4,7 @@ aliases:
   - チェックポイント委員会 (Checkpoint committee)
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **チェックポイント委員会 (Checkpoint committee)**

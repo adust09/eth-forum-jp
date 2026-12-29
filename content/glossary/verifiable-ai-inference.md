@@ -4,7 +4,7 @@ aliases:
   - 検証可能AI推論 (Verifiable AI inference)
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **検証可能AI推論 (Verifiable AI inference)**

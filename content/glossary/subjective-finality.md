@@ -4,7 +4,7 @@ aliases:
   - 主観的ファイナリティ (subjective finality)
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **主観的ファイナリティ (subjective finality)**

@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21694,3 +21694,32 @@ description: |
 - auto_source_url: https://ethresear.ch/t/same-address-post-quantum-migration-on-hegota-eip-7851-eip-8151-eip-8565-eip-8141-and-eip-8563/26490
 - desc: |
   Keccak-f[1600] 順列関数に対する EVM のガス価格設定やプリコンパイルの調整を行う提案。SLH-DSA などのポスト量子署名検証で大量に使用されるハッシュ計算のコストを最適化し、ZK-EVM やクライアントの実装における安全性を維持する。
+
+## Batch-PLUME
+- ja: Batch-PLUME
+- related: [Poseidon2, GLV, RLC]
+- auto_added: 2026-12-29
+- auto_source_topic_id: 26568
+- auto_source_url: https://ethresear.ch/t/cve-hardened-101k-r1cs-secp256k1-ecdsa-and-poseidon2-glv-rlc-batch-plume-k-8-in-2-21-plonk-fft-on-bn254-in-gnark-lean-4/26568
+- desc: |
+  複数のナリファイアチェックを効率的に集約するためのプロトコルであり、Poseidon2とGLV-RLCを用いて単一の曲線スカラー乗算検証に圧縮する仕組み。
+
+## Fake-GLV
+- ja: Fake-GLV
+- aliases: [4D Fake-GLV]
+- related: [secp256k1, R1CS, PLONK]
+- auto_added: 2026-12-29
+- auto_source_topic_id: 26568
+- auto_source_url: https://ethresear.ch/t/cve-hardened-101k-r1cs-secp256k1-ecdsa-and-poseidon2-glv-rlc-batch-plume-k-8-in-2-21-plonk-fft-on-bn254-in-gnark-lean-4/26568
+- desc: |
+  secp256k1などの曲線において、4D分解や特異なスカラー分解を適用してZKサーキット内でのスカラー乗算の制約数を削減する最適化手法。
+
+## Hash-to-Curve
+- ja: ハッシュ・トゥ・カーブ (Hash-to-Curve)
+- aliases: [H2C]
+- related: [secp256k1, BN254, BLS12-381]
+- auto_added: 2026-12-29
+- auto_source_topic_id: 26568
+- auto_source_url: https://ethresear.ch/t/cve-hardened-101k-r1cs-secp256k1-ecdsa-and-poseidon2-glv-rlc-batch-plume-k-8-in-2-21-plonk-fft-on-bn254-in-gnark-lean-4/26568
+- desc: |
+  任意のバイト列やメッセージを暗号学的ペアリング等で使用する楕円曲線上の有効な点に安全にマッピングするための標準化された変換プロセス。

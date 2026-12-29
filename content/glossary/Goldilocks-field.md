@@ -5,7 +5,7 @@ aliases:
   - G64
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **ゴールディロックス体 (Goldilocks field)**

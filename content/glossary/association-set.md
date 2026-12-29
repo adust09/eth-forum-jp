@@ -4,7 +4,7 @@ aliases:
   - アソシエーションセット
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **アソシエーションセット**
@@ -18,7 +18,7 @@ date: '2026-12-28'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2026-12-27-sponsored-eip-7702-stealth-sweeps-with-an-optional-groth16-proof-of-innocence-26561|オプションの Groth16 [[glossary/Zero-Knowledge-Proof|ゼロ知識証明]]による潔白証明 (POI) を伴う、スポンサー付き EIP-7702 [[glossary/stealth-address|ステルスアドレス]]スイープ]]（2026-12-27）
 
 ## 元の表記（英語）
 

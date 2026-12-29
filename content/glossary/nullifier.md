@@ -5,7 +5,7 @@ aliases:
   - nf
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **ナリファイア**
@@ -19,6 +19,7 @@ ZK-UTXOモデルにおいて、ノートが消費された際に公開される�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-27-sponsored-eip-7702-stealth-sweeps-with-an-optional-groth16-proof-of-innocence-26561|オプションの Groth16 [[glossary/Zero-Knowledge-Proof|ゼロ知識証明]]による潔白証明 (POI) を伴う、スポンサー付き EIP-7702 [[glossary/stealth-address|ステルスアドレス]]スイープ]]（2026-12-27）
 - [[posts/ethresear-2026-12-18-erc-8556-post-quantum-privacy-pool-for-ethereum-26467|ERC-8556：Ethereum 向け耐量子プライバシープール]]（2026-12-18）
 - [[posts/magicians-2026-12-09-eip-8291-post-quantum-privacy-pool-for-ethereum-30705|EIP-8291: イーサリアム向けポスト量子プライバシープール]]（2026-12-09）
 - [[posts/ethresear-2026-11-06-a-privacy-pool-on-frame-transactions-what-works-and-the-case-that-does-not-yet-26223|フレームトランザクション上のプライバシープール: 機能するものと、まだ機能しないもの]]（2026-11-06）

@@ -4,7 +4,7 @@ aliases:
   - 算術回路
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **算術回路**

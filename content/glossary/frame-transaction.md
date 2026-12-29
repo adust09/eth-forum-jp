@@ -4,7 +4,7 @@ aliases:
   - フレームトランザクション (frame transaction)
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **フレームトランザクション (frame transaction)**

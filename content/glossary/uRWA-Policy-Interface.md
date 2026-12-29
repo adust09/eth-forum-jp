@@ -5,7 +5,7 @@ aliases:
   - ERC-7943 Policy Interface
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **uRWAポリシーインターフェース (ERC-7943 Policy Interface)**

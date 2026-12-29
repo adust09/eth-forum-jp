@@ -4,7 +4,7 @@ aliases:
   - 履歴書き換え証明 (History-rewrite proof)
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **履歴書き換え証明 (History-rewrite proof)**
