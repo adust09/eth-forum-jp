@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -231,6 +231,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Batch-hash|Batch hash]] — バッチハッシュ
 - [[glossary/Batch-Publishing|Batch Publishing]] — バッチパブリッシング
 - [[glossary/Batch-FIFO|Batch-FIFO]] — バッチFIFO (Batch-FIFO)
+- [[glossary/Batch-PLUME|Batch-PLUME]] — Batch-PLUME
 - [[glossary/Batched-Hiding|Batched Hiding]] — バッチ隠蔽
 - [[glossary/Beacon-Block-Reporting-Field|Beacon Block Reporting Field]] — ビーコンブロック報告フィールド
 - [[glossary/Beacon-chain-randomness|Beacon chain randomness]] — ビーコンチェーンのランダム性
@@ -851,6 +852,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Failure-Mode|Failure Mode]] — 失敗モード
 - [[glossary/fair-exchange-problem|fair exchange problem]] — フェアエクスチェンジ問題
 - [[glossary/fake-exponential-update-rule|fake-exponential update rule]] — 擬似指数的更新ルール
+- [[glossary/Fake-GLV|Fake-GLV]] — Fake-GLV
 - [[glossary/Fallibility-Term|Fallibility Term]] — 誤謬項
 - [[glossary/False-Green|False Green]] — 偽陽性合意（False Green）
 - [[glossary/False-Red|False Red]] — 偽陰性相違（False Red）
@@ -977,6 +979,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Hash-Based-Key-Derivation|Hash-Based Key Derivation]] — ハッシュベース鍵導出 (HBKD)
 - [[glossary/Hash-based-signatures|Hash-based signatures]] — ハッシュベース署名
 - [[glossary/Hash-chain-RANDAO|Hash-chain RANDAO]] — ハッシュチェーンRANDAO
+- [[glossary/Hash-to-Curve|Hash-to-Curve]] — ハッシュ・トゥ・カーブ (Hash-to-Curve)
 - [[glossary/HAVE-bitmaps|HAVE bitmaps]] — HAVEビットマップ
 - [[glossary/Head-vote-timing-game|Head-vote timing game]] — ヘッド投票タイミングゲーム
 - [[glossary/header-mmr|header mmr]] — ヘッダーMMR (Header MMR)

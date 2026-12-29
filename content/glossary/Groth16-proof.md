@@ -5,7 +5,7 @@ aliases:
   - Groth16
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **Groth16証明**
@@ -20,6 +20,7 @@ date: '2026-12-28'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-27-sponsored-eip-7702-stealth-sweeps-with-an-optional-groth16-proof-of-innocence-26561|オプションの Groth16 [[glossary/Zero-Knowledge-Proof|ゼロ知識証明]]による潔白証明 (POI) を伴う、スポンサー付き EIP-7702 [[glossary/stealth-address|ステルスアドレス]]スイープ]]（2026-12-27）
 - [[posts/ethresear-2026-12-27-verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout-26565|カスタムSTARK検証者によるEthereumおよびBaseでのFalcon署名済みバリデータヘッダーの検証：設計、ガス計測、再帰的フォローアップ、および段階的L2ロールアウト]]（2026-12-27）
 - [[posts/ethresear-2026-12-21-native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4-26499|gnark + Lean 4 によるネイティブ secp256k1 R1CS/Plonk 回路（451-R1CS 固定ベース、3,888-R1CS [[glossary/ECDSA-signature|ECDSA]]）と O(1) デサイダー 64-sig Nova IVC]]（2026-12-21）
 - [[posts/ethresear-2026-12-18-erc-8556-post-quantum-privacy-pool-for-ethereum-26467|ERC-8556：Ethereum 向け耐量子プライバシープール]]（2026-12-18）

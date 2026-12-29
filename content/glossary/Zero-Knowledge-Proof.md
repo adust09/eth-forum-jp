@@ -6,7 +6,7 @@ aliases:
   - ZK proof
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **ゼロ知識証明**
@@ -21,6 +21,7 @@ date: '2026-12-28'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-28-intent-based-pq-smart-contracts-26571|インテントベースの耐量子スマートコントラクト]]（2026-12-28）
 - [[posts/ethresear-2026-12-23-if-the-principal-has-no-legal-personality-what-sets-an-agents-authority-26526|プリンシパルに法人格がない場合、エージェントの権限を決定するのは何か？]]（2026-12-23）
 - [[posts/ethresear-2026-12-23-spot-check-proofs-for-llm-inference-one-random-token-position-proven-whole-checked-on-chain-26523|LLM推論のスポットチェック証明：1つのランダムなトークン位置を完全証明し、オンチェーンで検証する]]（2026-12-23）
 - [[posts/ethresear-2026-12-22-private-account-abstraction-26517|プライベート・アカウント抽象化]]（2026-12-22）

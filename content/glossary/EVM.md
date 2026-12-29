@@ -5,7 +5,7 @@ aliases:
   - Ethereum Virtual Machine
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **EVM (イーサリアム仮想マシン)**
@@ -22,6 +22,7 @@ date: '2026-12-28'
 ## この用語を使っている記事
 
 - [[posts/ethresear-2026-12-27-native-post-quantum-stealth-accounts-on-eip-8141-frame-transactions-with-groth16-privacy-pools-proofs-of-innocence-26558|EIP-8141 フレームトランザクション上のネイティブ耐量子ステルスアカウントと Groth16 プライバシープール、および無実証明]]（2026-12-27）
+- [[posts/ethresear-2026-12-27-sponsored-eip-7702-stealth-sweeps-with-an-optional-groth16-proof-of-innocence-26561|オプションの Groth16 [[glossary/Zero-Knowledge-Proof|ゼロ知識証明]]による潔白証明 (POI) を伴う、スポンサー付き EIP-7702 [[glossary/stealth-address|ステルスアドレス]]スイープ]]（2026-12-27）
 - [[posts/ethresear-2026-12-22-private-account-abstraction-26517|プライベート・アカウント抽象化]]（2026-12-22）
 - [[posts/ethresear-2026-12-17-zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even-26464|Zero-DKG ハッシュベース耐量子閾値クォーラムを今日の EVM で実現する（469万ガス、t*=5 で損益分岐）]]（2026-12-17）
 - [[posts/ethresear-2026-12-16-160-bit-leansphincs-parameter-cliffs-17-vs-18-fors-trees-16-6-6-hypertrees-and-the-5x-calldata-floor-overhang-26451|160ビット leanSPHINCS のパラメータ・クリフ：17対18の FORS ツリー、16+6+6 ハイパーツリー、そして 5倍のコールデータフロア・オーバーハング]]（2026-12-16）

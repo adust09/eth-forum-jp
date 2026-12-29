@@ -4,7 +4,7 @@ aliases:
   - インテントレイヤー
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **インテントレイヤー**
@@ -19,6 +19,7 @@ Protocol Interaction Manifest (PIM) の構成要素の一つで、ユーザー�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-28-intent-based-pq-smart-contracts-26571|インテントベースの耐量子スマートコントラクト]]（2026-12-28）
 - [[posts/ethresear-2026-07-22-positive-sum-microstructure-design-is-the-last-bottleneck-25505|ポジティブサムのマイクロストラクチャ設計が最後のボトルネック]]（2026-07-22）
 
 ## 元の表記（英語）

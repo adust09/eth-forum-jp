@@ -5,7 +5,7 @@ aliases:
   - Post-Quantum P2P
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **量子耐性P2P (Post-Quantum P2P)**

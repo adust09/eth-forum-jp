@@ -5,7 +5,7 @@ aliases:
   - Hot/Cold Storage Separation
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **ホット・コールドストレージ分離**

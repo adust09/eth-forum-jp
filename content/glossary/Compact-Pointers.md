@@ -4,7 +4,7 @@ aliases:
   - コンパクトポインタ（Compact Pointers）
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **コンパクトポインタ（Compact Pointers）**

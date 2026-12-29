@@ -4,7 +4,7 @@ aliases:
   - 鮮度保護
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **鮮度保護**

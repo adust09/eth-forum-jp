@@ -5,7 +5,7 @@ aliases:
   - Proof-of-reserves
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **準備金証明アテステーション**

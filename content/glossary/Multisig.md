@@ -5,7 +5,7 @@ aliases:
   - Multi-signature
 tags:
   - glossary
-date: '2026-12-28'
+date: '2026-12-29'
 ---
 
 **マルチシグ（マルチシグネチャ）**
