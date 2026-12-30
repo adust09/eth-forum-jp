@@ -5,7 +5,7 @@ aliases:
   - spot-check proofs
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **スポットチェック証明 (Spot-check proof)**

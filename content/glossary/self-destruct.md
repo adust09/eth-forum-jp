@@ -4,7 +4,7 @@ aliases:
   - self-destruct (自己破壊)
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **self-destruct (自己破壊)**

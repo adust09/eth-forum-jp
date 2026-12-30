@@ -4,7 +4,7 @@ aliases:
   - 境界付き依存関係DAG（Bounded Dependency DAGs）
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **境界付き依存関係DAG（Bounded Dependency DAGs）**

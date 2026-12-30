@@ -5,7 +5,7 @@ aliases:
   - AA
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **アカウント抽象化**
@@ -20,6 +20,7 @@ Ethereumにおけるユーザーアカウントの概念を抽象化し、スマ
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-29-policy-bound-mandates-for-autonomous-agents-commitment-backed-spend-caps-payee-bound-allowlists-and-epoch-kill-switches-26575|自律エージェント向けポリシーバウンド・マンデート：コミットメント担保型支出上限、受取人バウンドの許可リスト、およびエポックキルスイッチ]]（2026-12-29）
 - [[posts/ethresear-2026-12-27-native-post-quantum-stealth-accounts-on-eip-8141-frame-transactions-with-groth16-privacy-pools-proofs-of-innocence-26558|EIP-8141 フレームトランザクション上のネイティブ耐量子ステルスアカウントと Groth16 プライバシープール、および無実証明]]（2026-12-27）
 - [[posts/ethresear-2026-12-25-a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind-26545|攻撃者のいないDoS：2つのインスクリプションミントにより、X Layerが128MB遅延した事例]]（2026-12-25）
 - [[posts/ethresear-2026-12-22-private-account-abstraction-26517|プライベート・アカウント抽象化]]（2026-12-22）

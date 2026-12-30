@@ -5,7 +5,7 @@ aliases:
   - Ethereum Instruction Set Architecture
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **eISA (Ethereum Instruction Set Architecture)**

@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -204,6 +204,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Auto-Stagnant-Bot|Auto Stagnant Bot]] — 自動停滞ボット
 - [[glossary/Auto-Activation-Pattern|Auto-Activation Pattern]] — 自動有効化パターン
 - [[glossary/Autonomous-Agent|Autonomous Agent]] — 自律エージェント
+- [[glossary/autonomous-agent-mandate|autonomous agent mandate]] — 自律エージェントのマンデート（資金使用権限委任）
 - [[glossary/Autonomous-Refund-Path|Autonomous Refund Path]] — 自律型返金パス
 - [[glossary/Autonomous-Self-Refunding-Merchant-Settlement|Autonomous Self-Refunding Merchant Settlement]] — 自律型自己返金マーチャント決済（ERC-8482）
 - [[glossary/Available-Chain|Available Chain]] — 利用可能なチェーン（Available Chain）
@@ -616,6 +617,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Disclosure-View|Disclosure View]] — 開示ビュー
 - [[glossary/discrete-logarithm|discrete logarithm]] — 離散対数
 - [[glossary/discv5|discv5]] — discv5 (ディスカバリーv5)
+- [[glossary/Disjoint-Leaf-Partitions|Disjoint Leaf Partitions]] — 素なリーフ分割
 - [[glossary/Dislocation-value|Dislocation value]] — ディスロケーション・バリュー（乖離価値）
 - [[glossary/Disposable-Stealth-Accounts|Disposable Stealth Accounts]] — 使い捨てステルスアカウント (Disposable Stealth Accounts)
 - [[glossary/Dispute-Binding|Dispute Binding]] — 紛争バインディング
@@ -726,6 +728,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Ephemeral-Rollup|Ephemeral Rollup]] — エフェメラルロールアップ (Ephemeral Rollup)
 - [[glossary/epoch-boundary|epoch boundary]] — エポック境界
 - [[glossary/Epoch-Boundary-Block|Epoch Boundary Block]] — エポック境界ブロック
+- [[glossary/epoch-kill-switch|epoch kill-switch]] — エポック・キースイッチ
 - [[glossary/Epoch-Based-Fixed-Rate-Vault|Epoch-Based Fixed-Rate Vault]] — エポックベース固定金利ボルト (Epoch-Based Fixed-Rate Vault)
 - [[glossary/equilibrium|equilibrium (exchange economy)]] — 均衡（交換経済）
 - [[glossary/equilibrium-based-decentralized-exchange|equilibrium-based decentralized exchange]] — 均衡ベースの分散型取引所
@@ -1396,6 +1399,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/one-person-one-identity-polling|one-person-one-identity polling]] — 1人1投票型投票（one-person-one-identity polling）
 - [[glossary/One-sided-add|One-sided add]] — 片側流動性追加 (One-sided add)
 - [[glossary/One-sided-Uniswap-v4-Position|One-sided Uniswap v4 Position]] — 片側Uniswap v4ポジション
+- [[glossary/One-Way-Activation-Mutex|One-Way Activation Mutex]] — 一方向アクティベーション・ミューテックス
 - [[glossary/One-way-state|One-way state]] — 一方向状態
 - [[glossary/online-migration|online migration]] — オンライン移行
 - [[glossary/Opaque-Domain|Opaque Domain]] — 不透明ドメイン (Opaque Domain)
@@ -1522,6 +1526,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Pointer-Map|Pointer Map]] — ポインタマップ
 - [[glossary/Pointer-based-Confidentiality-System|Pointer-based Confidentiality System]] — ポインタベースの機密性システム
 - [[glossary/Poisoned-Address|Poisoned Address]] — ポイズンドアドレス
+- [[glossary/policy-commitment|policy commitment]] — ポリシー・コミットメント
 - [[glossary/Policy-commitments|Policy commitments]] — ポリシーコミットメント
 - [[glossary/Policy-Domain|Policy Domain]] — ポリシードメイン (Policy Domain)
 - [[glossary/Policy-interpreter|Policy interpreter]] — ポリシーインタープリター (Policy interpreter)
@@ -1974,6 +1979,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Solvency-without-escrow|Solvency without escrow]] — エスクローなしの支払い能力 (SwE)
 - [[glossary/Solver|Solver]] — ソルバー
 - [[glossary/Source-attributed-Runoff|Source-attributed Runoff]] — ソース帰属型ランオフ
+- [[glossary/Source-Floor-Epoch-Fencing|Source-Floor Epoch Fencing]] — ソースフロア・エポックフェンシング
 - [[glossary/Source-Token-Agent-Binding|Source-Token Agent Binding]] — ソーストークン・エージェントバインディング
 - [[glossary/Sourcify|Sourcify]] — Sourcify（ソーシファイ）
 - [[glossary/Sovereign-Checkout|Sovereign Checkout]] — ソブリンチェックアウト
@@ -1986,6 +1992,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/sparse-blobpool|sparse blobpool]] — スパース・ブローブプール (Sparse blobpool)
 - [[glossary/Sparse-blobpools|Sparse blobpools]] — スパースブロブプール
 - [[glossary/Specialized-Builder-Network|Specialized Builder Network]] — 特殊化されたビルダーネットワーク
+- [[glossary/spend-accumulator|spend accumulator]] — 支出アキュムレータ
 - [[glossary/Spending-policy|Spending policy]] — 支出ポリシー
 - [[glossary/spent-bit|spent bit]] — 使用済みビット
 - [[glossary/SPHINCS|SPHINCS-]] — SPHINCS-（SPHINCSマイナス）
@@ -2219,6 +2226,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/TSTORE|TSTORE]] — TSTORE (オペコード)
 - [[glossary/turnstiles|turnstiles]] — ターンスタイル
 - [[glossary/Twin|Twin (of an existing instruction)]] — ツイン（既存命令の）
+- [[glossary/Two-Axis-Orthogonal-Fenced-HA|Two-Axis Orthogonal Fenced HA]] — 二軸直交フェンス型高可用性アーキテクチャ
 - [[glossary/two-dimensional-gas|two-dimensional gas]] — 二次元ガス
 - [[glossary/Two-Phase-Asset-Transfers|Two-Phase Asset Transfers]] — 二段階資産転送
 - [[glossary/Two-way-Fixed-Effects-Analysis|Two-way Fixed Effects Analysis]] — 双方向固定効果分析

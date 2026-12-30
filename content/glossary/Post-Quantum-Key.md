@@ -5,7 +5,7 @@ aliases:
   - PQ Key
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **耐量子鍵**
