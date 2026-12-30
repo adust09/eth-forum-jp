@@ -5,7 +5,7 @@ aliases:
   - ZKSP
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **ゼロ知識支出ポリシー**

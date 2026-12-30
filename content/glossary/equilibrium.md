@@ -5,7 +5,7 @@ aliases:
   - equilibrium
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **均衡（交換経済）**

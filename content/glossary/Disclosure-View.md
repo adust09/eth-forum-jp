@@ -4,7 +4,7 @@ aliases:
   - 開示ビュー
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **開示ビュー**

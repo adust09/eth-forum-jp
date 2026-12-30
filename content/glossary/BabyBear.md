@@ -4,7 +4,7 @@ aliases:
   - BabyBear素数体
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **BabyBear素数体**

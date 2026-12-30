@@ -5,7 +5,7 @@ aliases:
   - 'role.{category}.{action}'
 tags:
   - glossary
-date: '2026-12-29'
+date: '2026-12-30'
 ---
 
 **コントラクトロール命名パターン**

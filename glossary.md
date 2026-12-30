@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21723,3 +21723,81 @@ description: |
 - auto_source_url: https://ethresear.ch/t/cve-hardened-101k-r1cs-secp256k1-ecdsa-and-poseidon2-glv-rlc-batch-plume-k-8-in-2-21-plonk-fft-on-bn254-in-gnark-lean-4/26568
 - desc: |
   任意のバイト列やメッセージを暗号学的ペアリング等で使用する楕円曲線上の有効な点に安全にマッピングするための標準化された変換プロセス。
+
+## autonomous agent mandate
+- ja: 自律エージェントのマンデート（資金使用権限委任）
+- aliases: [mandate]
+- related: [account abstraction, session keys, erc-7710]
+- auto_added: 2026-12-30
+- auto_source_topic_id: 26575
+- auto_source_url: https://ethresear.ch/t/policy-bound-mandates-for-autonomous-agents-commitment-backed-spend-caps-payee-bound-allowlists-and-epoch-kill-switches/26575
+- desc: |
+  自律型AIエージェントに与える、日次やエポックごとの上限キャップ、許可された受取人リスト、および即時無効化機能（キースイッチ）を伴うコミットメントベースの支出方針。
+
+## spend accumulator
+- ja: 支出アキュムレータ
+- related: [spend caps, policy commitment]
+- auto_added: 2026-12-30
+- auto_source_topic_id: 26575
+- auto_source_url: https://ethresear.ch/t/policy-bound-mandates-for-autonomous-agents-commitment-backed-spend-caps-payee-bound-allowlists-and-epoch-kill-switches/26575
+- desc: |
+  エージェントの現在のエポックや日次での累積支出額を追跡・検証するために、スマートコントラクト外で状態を管理しつつコミットメントで保護する仕組み。
+
+## policy commitment
+- ja: ポリシー・コミットメント
+- related: [spend accumulator, mandate]
+- auto_added: 2026-12-30
+- auto_source_topic_id: 26575
+- auto_source_url: https://ethresear.ch/t/policy-bound-mandates-for-autonomous-agents-commitment-backed-spend-caps-payee-bound-allowlists-and-epoch-kill-switches/26575
+- desc: |
+  エージェントに課される支出上限や許可された宛先などのルール群を、ハッシュ値としてコントラクトに記録・検証するための仕組み。
+
+## epoch kill-switch
+- ja: エポック・キースイッチ
+- aliases: [kill-switch]
+- related: [revocation, guard contract]
+- auto_added: 2026-12-30
+- auto_source_topic_id: 26575
+- auto_source_url: https://ethresear.ch/t/policy-bound-mandates-for-autonomous-agents-commitment-backed-spend-caps-payee-bound-allowlists-and-epoch-kill-switches/26575
+- desc: |
+  オーナーやガーディアンがインシデント発生時に即座に有効なエポックを更新し、それ以前に署名されたエージェントの未処理トランザクションや認可をすべて無効化する仕組み。
+
+## Two-Axis Orthogonal Fenced HA
+- ja: 二軸直交フェンス型高可用性アーキテクチャ
+- aliases: [Two-Axis Orthogonal Fenced High Availability]
+- related: [leanXMSS, Casper FFG, DVT]
+- auto_added: 2026-12-30
+- auto_source_topic_id: 26574
+- auto_source_url: https://ethresear.ch/t/two-axis-orthogonal-fenced-high-availability-for-stateful-leanxmss-validators-with-tla-tlc-proof/26574
+- desc: |
+  ステートフルなポスト量子バリデータ（leanXMSS等）向けの高可用性（HA）構成。暗号学的リーフ分割と時間的コンセンサスフェンスを組み合わせることで、スプリットブレイン時におけるスラッシングリスクを排除する。
+
+## Disjoint Leaf Partitions
+- ja: 素なリーフ分割
+- aliases: [leaf partitions]
+- related: [leanXMSS, WOTS+]
+- auto_added: 2026-12-30
+- auto_source_topic_id: 26574
+- auto_source_url: https://ethresear.ch/t/two-axis-orthogonal-fenced-high-availability-for-stateful-leanxmss-validators-with-tla-tlc-proof/26574
+- desc: |
+  プライマリとスタンバイのハードウェア署名の間で、署名用ツリーのリーフ空間を完全に分離（L_A ∩ L_B = ∅）する仕組み。WOTS+などのステートフル署名における状態競合や再利用を防ぐ。
+
+## Source-Floor Epoch Fencing
+- ja: ソースフロア・エポックフェンシング
+- aliases: [source-floor epoch fencing]
+- related: [Casper FFG, Two-Axis Orthogonal Fenced HA]
+- auto_added: 2026-12-30
+- auto_source_topic_id: 26574
+- auto_source_url: https://ethresear.ch/t/two-axis-orthogonal-fenced-high-availability-for-stateful-leanxmss-validators-with-tla-tlc-proof/26574
+- desc: |
+  スタンバイ側がアクティブ化する際に、ソースエポックおよびターゲットエポックの下限（フロア）を厳格に課す時間的制約。カスパーFFGのサラウンド投票などのスラッシングを引き起こす二重投票を防止する。
+
+## One-Way Activation Mutex
+- ja: 一方向アクティベーション・ミューテックス
+- aliases: [One-Way Activation Mutex]
+- related: [Two-Axis Orthogonal Fenced HA]
+- auto_added: 2026-12-30
+- auto_source_topic_id: 26574
+- auto_source_url: https://ethresear.ch/t/two-axis-orthogonal-fenced-high-availability-for-stateful-leanxmss-validators-with-tla-tlc-proof/26574
+- desc: |
+  スタンバイからアクティブフェイルオーバーへの状態遷移を不可逆とする仕組み。一度アクティブ化した後は、再送された古いリース更新要求をすべて拒否し、セキュリティ境界を固定する。
