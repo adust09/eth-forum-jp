@@ -5,7 +5,7 @@ aliases:
   - T+n Maturity Settlement Queue
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **満期決済キュー**

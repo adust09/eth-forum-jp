@@ -4,7 +4,7 @@ aliases:
   - 受信フロア
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **受信フロア**

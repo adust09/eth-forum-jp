@@ -4,7 +4,7 @@ aliases:
   - コールドキー・イグジット (Cold-key exit)
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **コールドキー・イグジット (Cold-key exit)**

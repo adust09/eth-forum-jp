@@ -5,7 +5,7 @@ aliases:
   - CL
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **コンセンサス層**
@@ -18,6 +18,7 @@ Ethereumの2つの主要な層のうちの1つで、ブロックのファイナ�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2027-01-01-how-much-of-l1-reaches-the-pairing-precompiles-a-one-week-sample-26586|L1のどれくらいがペアリングプリコンパイルに到達しているか？：1週間のサンプル調査]]（2027-01-01）
 - [[posts/ethresear-2026-12-29-two-axis-orthogonal-fenced-high-availability-for-stateful-leanxmss-validators-with-tla-tlc-proof-26574|ステートフルな leanXMSS バリデータの二軸直交フェンス付き高可用性（TLA+/TLC 証明付き）]]（2026-12-29）
 - [[posts/ethresear-2026-12-10-g3b-the-geth-gigagas-builder-26395|G3B：Geth GigaGasビルダー]]（2026-12-10）
 - [[posts/ethresear-2026-12-10-sha3-384-vs-shake256-384-and-40b-vs-48b-for-100-year-ethereum-state-trees-sponge-cliffs-evm-spill-and-benchmarks-26397|SHA3-384 vs. SHAKE256-384 および 40B vs. 48B（100年イーサリアムステートツリーに向けて）：スポンジクリフ、EVMスピル、ベンチマーク]]（2026-12-10）

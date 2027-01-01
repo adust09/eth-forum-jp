@@ -4,7 +4,7 @@ aliases:
   - SLH-DSA-SHA2-128s
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **SLH-DSA-SHA2-128s**

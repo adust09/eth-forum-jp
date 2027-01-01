@@ -5,7 +5,7 @@ aliases:
   - PQTS
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **ポスト量子トランザクション署名 (PQTS)**

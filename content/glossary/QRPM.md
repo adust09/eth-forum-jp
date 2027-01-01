@@ -5,7 +5,7 @@ aliases:
   - quantum random permutation model
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **量子ランダム順列モデル (Quantum Random Permutation Model)**

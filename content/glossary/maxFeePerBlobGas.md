@@ -4,7 +4,7 @@ aliases:
   - maxFeePerBlobGas (ブロブガス最大手数料)
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **maxFeePerBlobGas (ブロブガス最大手数料)**

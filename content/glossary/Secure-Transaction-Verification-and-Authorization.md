@@ -5,7 +5,7 @@ aliases:
   - STVA
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **安全なトランザクション検証と認可 (STVA)**

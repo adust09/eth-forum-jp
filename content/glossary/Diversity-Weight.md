@@ -4,7 +4,7 @@ aliases:
   - 多様性重み
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **多様性重み**

@@ -5,7 +5,7 @@ aliases:
   - VOLEitH
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **VOLE-in-the-Head (VOLEitH)**

@@ -4,7 +4,7 @@ aliases:
   - IProjectionSettlement（プロジェクション決済インターフェース）
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **IProjectionSettlement（プロジェクション決済インターフェース）**

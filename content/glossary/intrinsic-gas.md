@@ -4,7 +4,7 @@ aliases:
   - 固有ガス
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **固有ガス**

@@ -7,7 +7,7 @@ aliases:
   - InDefault
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **オンチェーン延滞ティア**

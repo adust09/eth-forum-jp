@@ -4,7 +4,7 @@ aliases:
   - NFT紐付け型予測市場
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **NFT紐付け型予測市場**

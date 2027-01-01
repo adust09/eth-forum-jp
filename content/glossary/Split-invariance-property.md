@@ -4,7 +4,7 @@ aliases:
   - 分割不変性
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **分割不変性**

@@ -4,7 +4,7 @@ aliases:
   - Bitcoinヘッダー由来決済インデックス
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **Bitcoinヘッダー由来決済インデックス**

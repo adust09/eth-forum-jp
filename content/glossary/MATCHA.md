@@ -5,7 +5,7 @@ aliases:
   - Mempool Account Transaction Capacity from Historical Activity
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **MATCHA (Mempool Account Transaction Capacity from Historical Activity)**

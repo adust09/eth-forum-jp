@@ -5,7 +5,7 @@ aliases:
   - Flash loan manipulation
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **フラッシュローン操作**

@@ -5,7 +5,7 @@ aliases:
   - Honest-but-Curious Observers
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **好奇心旺盛なノード (Honest-but-Curious Observers)**

@@ -4,7 +4,7 @@ aliases:
   - 再価格設定
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **再価格設定**

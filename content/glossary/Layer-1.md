@@ -5,7 +5,7 @@ aliases:
   - L1
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **レイヤー1**
@@ -20,6 +20,7 @@ date: '2026-12-30'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2027-01-01-how-much-of-l1-reaches-the-pairing-precompiles-a-one-week-sample-26586|L1のどれくらいがペアリングプリコンパイルに到達しているか？：1週間のサンプル調査]]（2027-01-01）
 - [[posts/ethresear-2026-12-25-a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind-26545|攻撃者のいないDoS：2つのインスクリプションミントにより、X Layerが128MB遅延した事例]]（2026-12-25）
 - [[posts/ethresear-2026-12-22-private-account-abstraction-26517|プライベート・アカウント抽象化]]（2026-12-22）
 - [[posts/ethresear-2026-12-15-nova-a-proof-of-human-work-protocol-26440|Nova : 人間の労働による証明プロトコル]]（2026-12-15）

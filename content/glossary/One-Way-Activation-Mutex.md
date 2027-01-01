@@ -5,7 +5,7 @@ aliases:
   - One-Way Activation Mutex
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **一方向アクティベーション・ミューテックス**
