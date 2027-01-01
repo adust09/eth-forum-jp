@@ -5,7 +5,7 @@ aliases:
   - PCC
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **証明付き計算 (Proof-Carrying Computation)**

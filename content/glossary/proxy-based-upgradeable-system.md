@@ -5,7 +5,7 @@ aliases:
   - proxy upgradeable system
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **プロキシベースのアップグレード可能システム**

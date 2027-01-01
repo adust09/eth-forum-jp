@@ -4,7 +4,7 @@ aliases:
   - 人間性証明 (Proof of Personhood)
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **人間性証明 (Proof of Personhood)**

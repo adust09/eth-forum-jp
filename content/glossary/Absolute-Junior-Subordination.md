@@ -4,7 +4,7 @@ aliases:
   - 絶対劣後（Absolute Junior Subordination）
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **絶対劣後（Absolute Junior Subordination）**

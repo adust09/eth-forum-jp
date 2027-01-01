@@ -4,7 +4,7 @@ aliases:
   - 分散型仲裁
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **分散型仲裁**

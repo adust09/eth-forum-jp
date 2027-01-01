@@ -5,7 +5,7 @@ aliases:
   - Stealth ABBE
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **ステルス属性ベースブロードキャスト暗号 (Stealth ABBE)**

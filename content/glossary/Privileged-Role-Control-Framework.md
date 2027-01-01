@@ -5,7 +5,7 @@ aliases:
   - PRCF
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **特権ロール制御フレームワーク**

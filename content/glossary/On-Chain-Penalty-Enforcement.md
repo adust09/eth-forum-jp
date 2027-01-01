@@ -5,7 +5,7 @@ aliases:
   - Penalty Execution
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **オンチェーンペナルティ執行**

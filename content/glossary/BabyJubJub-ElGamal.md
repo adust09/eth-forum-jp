@@ -4,7 +4,7 @@ aliases:
   - BabyJubJubエルガマル暗号 (BabyJubJub ElGamal)
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **BabyJubJubエルガマル暗号 (BabyJubJub ElGamal)**

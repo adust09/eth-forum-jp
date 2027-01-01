@@ -6,7 +6,7 @@ aliases:
   - Incremental Verifiable Computation
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **Nova IVC (Nova Incremental Verifiable Computation)**

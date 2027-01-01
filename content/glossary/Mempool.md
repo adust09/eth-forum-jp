@@ -4,7 +4,7 @@ aliases:
   - メムプール (Mempool)
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **メムプール (Mempool)**
@@ -17,6 +17,7 @@ date: '2026-12-30'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2026-12-31-pq-orbit-networking-making-room-for-larger-messages-with-gossipsub-plus-and-gossipsub-pushpull-26582|PQ-Orbitのネットワーキング：Gossipsub-PlusとGossipsub-PushPullによる大型メッセージへの対応]]（2026-12-31）
 - [[posts/ethresear-2026-12-23-rebuilding-ethereum-blocks-and-payloads-from-data-the-network-already-holds-26525|ネットワークがすでに保持しているデータからの Ethereum ブロックおよびペイロードの再構築]]（2026-12-23）
 - [[posts/ethresear-2026-12-22-efficient-networking-for-a-post-quantum-slot-26514|ポスト量子スロットのための効率的なネットワーキング]]（2026-12-22）
 - [[posts/ethresear-2026-12-14-transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier-26431|今日のEVMにおけるポスト量子ERC-4337スマートアカウント向けの透明なハッシュベースSTARK集約（ゼロ依存Rustプルーバー＋Solidityベリファイアー）]]（2026-12-14）

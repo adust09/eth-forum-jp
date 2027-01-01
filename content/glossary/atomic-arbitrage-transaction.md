@@ -5,7 +5,7 @@ aliases:
   - atomic arbitrage
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **アトミック裁定取引**

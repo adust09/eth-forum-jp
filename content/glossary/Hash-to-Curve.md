@@ -5,7 +5,7 @@ aliases:
   - H2C
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **ハッシュ・トゥ・カーブ (Hash-to-Curve)**

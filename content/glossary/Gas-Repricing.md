@@ -5,7 +5,7 @@ aliases:
   - forward-compatible gas repricing
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **ガス再価格設定**

@@ -5,7 +5,7 @@ aliases:
   - Event-view consistency
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **イベント履歴とビューの一貫性**

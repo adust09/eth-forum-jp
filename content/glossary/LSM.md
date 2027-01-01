@@ -5,7 +5,7 @@ aliases:
   - Log-Structured Merge-tree
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **LSM（ログ構造化マージツリー）**

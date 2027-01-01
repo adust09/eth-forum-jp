@@ -5,7 +5,7 @@ aliases:
   - CREL
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **反実仮想拒否イベントログ (CREL)**

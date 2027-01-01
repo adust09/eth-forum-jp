@@ -5,7 +5,7 @@ aliases:
   - rebasing token (downward)
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **下方リベース型トークン**

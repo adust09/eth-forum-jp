@@ -4,7 +4,7 @@ aliases:
   - v(S)推定ギャップ
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **v(S)推定ギャップ**

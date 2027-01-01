@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2026-12-30
+last_updated: 2027-01-01
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21801,3 +21801,32 @@ description: |
 - auto_source_url: https://ethresear.ch/t/two-axis-orthogonal-fenced-high-availability-for-stateful-leanxmss-validators-with-tla-tlc-proof/26574
 - desc: |
   スタンバイからアクティブフェイルオーバーへの状態遷移を不可逆とする仕組み。一度アクティブ化した後は、再送された古いリース更新要求をすべて拒否し、セキュリティ境界を固定する。
+
+## pairing precompile
+- ja: ペアリングプリコンパイル
+- related: [BN254, BLS12-381, precompile]
+- auto_added: 2027-01-01
+- auto_source_topic_id: 26586
+- auto_source_url: https://ethresear.ch/t/how-much-of-l1-reaches-the-pairing-precompiles-a-one-week-sample/26586
+- desc: |
+  Ethereumなどのブロックチェーンにおいて、ペアリング演算（BN254やBLS12-381など）を効率的に実行するために用意された事前コンパイル済みコントラクト。
+
+## KZG point evaluation
+- ja: KZGポイント評価
+- aliases: [KZG point evaluation precompile]
+- related: [kzg, precompile]
+- auto_added: 2027-01-01
+- auto_source_topic_id: 26586
+- auto_source_url: https://ethresear.ch/t/how-much-of-l1-reaches-the-pairing-precompiles-a-one-week-sample/26586
+- desc: |
+  KZG多項式コミットメントスキームを用いて、指定された点における多項式の評価値が正しいことを検証する仕組み。イーサリアムのデータ可用性（DA）層などで利用される。
+
+## go-ethereum
+- ja: Go Ethereum (Geth)
+- aliases: [geth]
+- related: [execution client]
+- auto_added: 2027-01-01
+- auto_source_topic_id: 26585
+- auto_source_url: https://ethresear.ch/t/a-build-receipt-for-go-ethereum-v1-17-12/26585
+- desc: |
+  Ethereumプロトコルの公式なGo言語実装であり、最も広く使用されている実行層クライアントの一つ。

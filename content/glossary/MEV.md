@@ -6,7 +6,7 @@ aliases:
   - Miner Extractable Value
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **MEV（最大抽出可能価値）**

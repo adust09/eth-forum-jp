@@ -4,7 +4,7 @@ aliases:
   - 解決層
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **解決層**

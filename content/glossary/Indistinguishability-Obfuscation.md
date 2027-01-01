@@ -5,7 +5,7 @@ aliases:
   - iO
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **識別不能性難読化 (iO)**

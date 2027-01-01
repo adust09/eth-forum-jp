@@ -4,7 +4,7 @@ aliases:
   - 実行入札
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **実行入札**

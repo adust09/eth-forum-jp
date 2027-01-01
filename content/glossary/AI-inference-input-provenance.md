@@ -4,7 +4,7 @@ aliases:
   - AI推論入力の来歴
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **AI推論入力の来歴**

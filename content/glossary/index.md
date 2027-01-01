@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -953,6 +953,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Glamsterdam|Glamsterdam]] — グラムステルダム
 - [[glossary/Gloas|Gloas]] — グロアス (Gloas)
 - [[glossary/gnark|gnark]] — gnark
+- [[glossary/go-ethereum|go-ethereum]] — Go Ethereum (Geth)
 - [[glossary/Goldilocks-field|Goldilocks field]] — ゴールディロックス体 (Goldilocks field)
 - [[glossary/Gossip-Stream-Compression|Gossip Stream Compression]] — ゴシップストリーム圧縮（コンテキスト付き）
 - [[glossary/gossipsub|gossipsub]] — ゴシップサブ
@@ -1135,6 +1136,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/KYA-Scheme|KYA Scheme]] — KYAスキーム
 - [[glossary/KYC-Transfer-Registry|KYC Transfer Registry]] — KYC移転登録簿
 - [[glossary/KZG-commitment|KZG commitment]] — KZGコミットメント
+- [[glossary/KZG-point-evaluation|KZG point evaluation]] — KZGポイント評価
 - [[glossary/L-hard-fork|L* hard fork]] — L* ハードフォーク
 - [[glossary/L0-behavioral-biometrics|L0 behavioral biometrics]] — L0行動生体認証
 - [[glossary/L1-feature-fork|L1 feature fork]] — L1機能フォーク
@@ -1451,6 +1453,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Packed-flag-lanes|Packed flag lanes]] — パックドフラッグレーン
 - [[glossary/Page-based-Storage-Scheme|Page-based Storage Scheme]] — ページベースストレージスキーム
 - [[glossary/Pair-wise-KEM-SAP|Pair-wise-KEM-SAP]] — ペアワイズKEM-SAP
+- [[glossary/pairing-precompile|pairing precompile]] — ペアリングプリコンパイル
 - [[glossary/Pairing-friendly-curve|Pairing-friendly curve]] — ペアリングフレンドリー曲線
 - [[glossary/Panic-State|Panic State]] — パニック状態
 - [[glossary/Panini-Standard|Panini Standard]] — Panini標準

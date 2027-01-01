@@ -5,7 +5,7 @@ aliases:
   - Encode + Prove paradigm
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **エンコード＋証明DAS**

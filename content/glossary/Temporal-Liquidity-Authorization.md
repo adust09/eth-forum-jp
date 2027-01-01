@@ -5,7 +5,7 @@ aliases:
   - TLA
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **テンポラル・リクイディティ承認 (TLA)**

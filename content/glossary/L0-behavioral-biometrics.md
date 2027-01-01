@@ -4,7 +4,7 @@ aliases:
   - L0行動生体認証
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **L0行動生体認証**

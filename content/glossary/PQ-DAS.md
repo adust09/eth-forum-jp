@@ -5,7 +5,7 @@ aliases:
   - Post-Quantum Data Availability Sampling
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **量子耐性データ可用性サンプリング (PQ-DAS)**

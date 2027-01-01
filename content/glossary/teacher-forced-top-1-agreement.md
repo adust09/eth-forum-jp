@@ -4,7 +4,7 @@ aliases:
   - 教示的トップ1一致率 (teacher-forced top-1 agreement)
 tags:
   - glossary
-date: '2026-12-30'
+date: '2027-01-01'
 ---
 
 **教示的トップ1一致率 (teacher-forced top-1 agreement)**
