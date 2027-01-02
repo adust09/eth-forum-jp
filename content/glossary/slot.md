@@ -4,7 +4,7 @@ aliases:
   - '(subjectId, role) スロット'
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **(subjectId, role) スロット**

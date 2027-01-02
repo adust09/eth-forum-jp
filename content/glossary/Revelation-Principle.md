@@ -4,7 +4,7 @@ aliases:
   - 啓示原理
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **啓示原理**

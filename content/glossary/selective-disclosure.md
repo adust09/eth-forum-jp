@@ -4,7 +4,7 @@ aliases:
   - 選択的開示
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **選択的開示**

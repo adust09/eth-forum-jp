@@ -5,7 +5,7 @@ aliases:
   - FHE
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **完全準同型暗号 (FHE)**

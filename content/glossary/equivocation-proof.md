@@ -4,7 +4,7 @@ aliases:
   - 二重署名証明 (Equivocation proof)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **二重署名証明 (Equivocation proof)**

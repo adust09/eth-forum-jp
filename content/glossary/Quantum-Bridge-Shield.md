@@ -5,7 +5,7 @@ aliases:
   - ERC-8443
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **量子ブリッジシールド**

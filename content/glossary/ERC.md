@@ -5,7 +5,7 @@ aliases:
   - Ethereum Request for Comments
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **Ethereum Request for Comments (ERC)**
@@ -19,6 +19,7 @@ date: '2027-01-01'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2027-01-01-pqz-with-mlwe-lazer-and-ligero-post-quantum-confidential-tokens-and-an-anonymity-pool-for-the-evm-with-measured-prover-and-verifier-cost-26591|MLWE、LaZer、LigeroによるPQZ：EVM向け耐量子プライベートトークンと匿名性プール、およびプルーバー・ベリファイアコストの測定]]（2027-01-01）
 - [[posts/ethresear-2026-12-22-private-account-abstraction-26517|プライベート・アカウント抽象化]]（2026-12-22）
 - [[posts/ethresear-2026-12-12-order-matters-formal-verification-of-regulatory-actions-on-security-tokens-26406|順序の重要性：セキュリティトークンにおける規制アクションの形式検証]]（2026-12-12）
 - [[posts/magicians-2026-11-28-erc-8523-ai-cell-completeness-framework-accf-30539|ERC-8523: AIセル完全性フレームワーク (ACCF)]]（2026-11-28）

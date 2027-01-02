@@ -4,7 +4,7 @@ aliases:
   - プロトコル・ワン (Protocol One)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **プロトコル・ワン (Protocol One)**

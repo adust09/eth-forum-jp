@@ -4,7 +4,7 @@ aliases:
   - 入力ルール (Input rule)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **入力ルール (Input rule)**

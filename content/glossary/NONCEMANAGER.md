@@ -4,7 +4,7 @@ aliases:
   - ノンスマネージャー (NONCE_MANAGER)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ノンスマネージャー (NONCE_MANAGER)**

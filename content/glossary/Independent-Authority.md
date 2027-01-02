@@ -4,7 +4,7 @@ aliases:
   - 独立権限
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **独立権限**

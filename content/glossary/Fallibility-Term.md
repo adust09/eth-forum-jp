@@ -4,7 +4,7 @@ aliases:
   - 誤謬項
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **誤謬項**

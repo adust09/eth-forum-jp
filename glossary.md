@@ -1,6 +1,6 @@
 ---
 title: Ethereum Research 用語集（編集ソース）
-last_updated: 2027-01-01
+last_updated: 2027-01-02
 description: |
   用語集の編集源です。人手編集に加え、翻訳パイプラインが新出の専門用語を自動追記します
   （自動追加分は auto_added / auto_source_topic_id / auto_source_url マーカー付き）。
@@ -21830,3 +21830,12 @@ description: |
 - auto_source_url: https://ethresear.ch/t/a-build-receipt-for-go-ethereum-v1-17-12/26585
 - desc: |
   Ethereumプロトコルの公式なGo言語実装であり、最も広く使用されている実行層クライアントの一つ。
+
+## Ethotype
+- ja: Ethotype
+- related: [proof-carrying code, formal verification]
+- auto_added: 2027-01-02
+- auto_source_topic_id: 26578
+- auto_source_url: https://ethresear.ch/t/the-3-party-problem/26578
+- desc: |
+  Leanを検証言語として用いた、Ethereumエコシステム向けの証明付きコードのオープンプロトコル。ルール、環境、証明をIPFS上で管理し誰でも検証可能にする。

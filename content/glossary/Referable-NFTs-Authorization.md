@@ -4,7 +4,7 @@ aliases:
   - 参照可能NFT承認
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **参照可能NFT承認**

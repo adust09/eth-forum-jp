@@ -4,7 +4,7 @@ aliases:
   - アイデンティティリーフ（identity leaf）
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **アイデンティティリーフ（identity leaf）**

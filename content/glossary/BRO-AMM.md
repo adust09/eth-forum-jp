@@ -5,7 +5,7 @@ aliases:
   - Bonded Reconciliation Oracle AMM
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **BRO-AMM（Bonded Reconciliation Oracle AMM）**

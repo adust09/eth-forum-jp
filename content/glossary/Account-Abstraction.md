@@ -5,7 +5,7 @@ aliases:
   - AA
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **アカウント抽象化**

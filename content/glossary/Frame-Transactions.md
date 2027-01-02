@@ -5,7 +5,7 @@ aliases:
   - EIP-8141 frame transaction
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **フレームトランザクション (Frame Transactions)**

@@ -4,7 +4,7 @@ aliases:
   - NAVの鮮度/陳腐度
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **NAVの鮮度/陳腐度**

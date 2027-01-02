@@ -5,7 +5,7 @@ aliases:
   - T_acc
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **リスク期間積分 (T_acc)**

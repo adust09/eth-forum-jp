@@ -5,7 +5,7 @@ aliases:
   - Proof of Work network
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **PoWネットワーク (Proof of Workネットワーク)**

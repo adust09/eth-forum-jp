@@ -5,7 +5,7 @@ aliases:
   - Optimistic Machine Learning
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **オプティミスティック機械学習 (opML)**

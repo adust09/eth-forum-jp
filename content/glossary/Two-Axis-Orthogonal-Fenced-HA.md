@@ -5,7 +5,7 @@ aliases:
   - Two-Axis Orthogonal Fenced High Availability
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **二軸直交フェンス型高可用性アーキテクチャ**

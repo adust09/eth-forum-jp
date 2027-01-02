@@ -4,7 +4,7 @@ aliases:
   - N分の1の正直性
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **N分の1の正直性**

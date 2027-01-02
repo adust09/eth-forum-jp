@@ -4,7 +4,7 @@ aliases:
   - 制限基準値
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **制限基準値**

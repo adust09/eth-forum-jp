@@ -5,7 +5,7 @@ aliases:
   - supply function
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **供給関数（交換経済）**

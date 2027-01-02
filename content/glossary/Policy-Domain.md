@@ -4,7 +4,7 @@ aliases:
   - ポリシードメイン (Policy Domain)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ポリシードメイン (Policy Domain)**

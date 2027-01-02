@@ -4,7 +4,7 @@ aliases:
   - 準同型集計 (Homomorphic tallying)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **準同型集計 (Homomorphic tallying)**

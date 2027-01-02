@@ -5,7 +5,7 @@ aliases:
   - indifferentiability framework
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **非識別性 (indifferentiability)**

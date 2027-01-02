@@ -4,7 +4,7 @@ aliases:
   - 委任の継承
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **委任の継承**

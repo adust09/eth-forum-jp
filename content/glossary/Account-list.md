@@ -5,7 +5,7 @@ aliases:
   - Client-submitted account list
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **アカウントリスト（トランザクションペイロード内）**

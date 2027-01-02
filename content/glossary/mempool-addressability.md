@@ -5,7 +5,7 @@ aliases:
   - protocol-level mempool addressability
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **メムプールアドレス可能性 (mempool addressability)**

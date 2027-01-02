@@ -4,7 +4,7 @@ aliases:
   - SDEBIT（ストレージデビット）
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **SDEBIT（ストレージデビット）**

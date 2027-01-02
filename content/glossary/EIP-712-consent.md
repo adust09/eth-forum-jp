@@ -4,7 +4,7 @@ aliases:
   - EIP-712同意
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **EIP-712同意**

@@ -4,7 +4,7 @@ aliases:
   - Bハイブリッドメタデータレイアウト（B-hybrid Metadata Layout）
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **Bハイブリッドメタデータレイアウト（B-hybrid Metadata Layout）**

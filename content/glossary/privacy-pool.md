@@ -4,7 +4,7 @@ aliases:
   - プライバシープール (privacy pool)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **プライバシープール (privacy pool)**
@@ -19,7 +19,7 @@ date: '2027-01-01'
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2027-01-01-pqz-with-mlwe-lazer-and-ligero-post-quantum-confidential-tokens-and-an-anonymity-pool-for-the-evm-with-measured-prover-and-verifier-cost-26591|MLWE、LaZer、LigeroによるPQZ：EVM向け耐量子プライベートトークンと匿名性プール、およびプルーバー・ベリファイアコストの測定]]（2027-01-01）
 
 ## 元の表記（英語）
 

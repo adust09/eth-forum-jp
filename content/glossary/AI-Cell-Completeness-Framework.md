@@ -5,7 +5,7 @@ aliases:
   - ACCF
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **AIセル完全性フレームワーク (ACCF)**

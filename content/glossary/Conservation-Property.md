@@ -4,7 +4,7 @@ aliases:
   - 保存の特性
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **保存の特性**

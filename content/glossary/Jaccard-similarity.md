@@ -4,7 +4,7 @@ aliases:
   - Jaccard類似度 (ジャカード類似度)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **Jaccard類似度 (ジャカード類似度)**

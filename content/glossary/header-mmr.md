@@ -6,7 +6,7 @@ aliases:
   - header MMR root
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ヘッダーMMR (Header MMR)**

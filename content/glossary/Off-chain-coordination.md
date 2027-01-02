@@ -5,7 +5,7 @@ aliases:
   - The coalition beyond mechanism reach
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **オフチェーン調整**

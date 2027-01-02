@@ -4,7 +4,7 @@ aliases:
   - NFT向けウォレットパス拡張
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **NFT向けウォレットパス拡張**

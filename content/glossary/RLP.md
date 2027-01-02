@@ -5,7 +5,7 @@ aliases:
   - Recursive Length Prefix
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **RLP (Recursive Length Prefix)**

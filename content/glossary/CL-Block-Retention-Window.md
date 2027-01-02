@@ -4,7 +4,7 @@ aliases:
   - CLブロック保持期間
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **CLブロック保持期間**

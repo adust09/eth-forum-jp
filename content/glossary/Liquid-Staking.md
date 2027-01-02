@@ -8,7 +8,7 @@ aliases:
   - LSD
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **リキッドステーキング**
@@ -23,6 +23,7 @@ ETH をステーキングしつつ、ロックされたポジションを示す�
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2027-01-01-pqz-with-mlwe-lazer-and-ligero-post-quantum-confidential-tokens-and-an-anonymity-pool-for-the-evm-with-measured-prover-and-verifier-cost-26591|MLWE、LaZer、LigeroによるPQZ：EVM向け耐量子プライベートトークンと匿名性プール、およびプルーバー・ベリファイアコストの測定]]（2027-01-01）
 - [[posts/ethresear-2026-12-10-distributed-validator-middlewares-and-post-quantum-signatures-26391|分散型バリデータミドルウェアとポスト量子署名]]（2026-12-10）
 - [[posts/ethresear-2026-12-06-protocol-one-interop-without-added-trust-assumptions-26352|Protocol One: 追加の信頼仮定なしの相互運用性]]（2026-12-06）
 - [[posts/magicians-2026-10-27-app-layer-input-on-eips-and-the-roadmap-staking-and-oracles-30104|EIPとロードマップに関するアプリケーション層からの意見：ステーキングとオラクル]]（2026-10-27）

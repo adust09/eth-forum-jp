@@ -4,7 +4,7 @@ aliases:
   - MEV機会帰属問題
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **MEV機会帰属問題**

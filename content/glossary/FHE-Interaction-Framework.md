@@ -5,7 +5,7 @@ aliases:
   - FHE-IF
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **FHEインタラクションフレームワーク (FHE-IF)**

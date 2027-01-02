@@ -4,7 +4,7 @@ aliases:
   - EOA委任の永続的オプトアウト
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **EOA委任の永続的オプトアウト**

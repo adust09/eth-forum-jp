@@ -4,7 +4,7 @@ aliases:
   - NFTの正準資産
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **NFTの正準資産**

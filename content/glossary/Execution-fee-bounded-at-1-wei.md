@@ -4,7 +4,7 @@ aliases:
   - 1 weiに制限された実行手数料
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **1 weiに制限された実行手数料**

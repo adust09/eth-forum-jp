@@ -5,7 +5,7 @@ aliases:
   - AI as notary
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **公証人モデル (AIを公証人とする)**

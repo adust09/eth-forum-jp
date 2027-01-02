@@ -4,7 +4,7 @@ aliases:
   - 予約会計
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **予約会計**

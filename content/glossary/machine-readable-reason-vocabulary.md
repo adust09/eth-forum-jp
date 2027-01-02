@@ -6,7 +6,7 @@ aliases:
   - byte-pinned reason vocabulary
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **機械可読な理由語彙**

@@ -4,7 +4,7 @@ aliases:
   - 担保識別子
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **担保識別子**

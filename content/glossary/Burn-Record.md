@@ -4,7 +4,7 @@ aliases:
   - バーン記録
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **バーン記録**

@@ -5,7 +5,7 @@ aliases:
   - cost per state byte
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **CPSB (ステートバイトあたりのコスト)**

@@ -5,7 +5,7 @@ aliases:
   - Zero-Knowledge Ethereum Virtual Machine
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **zkEVM (ゼロ知識イーサリアム仮想マシン)**

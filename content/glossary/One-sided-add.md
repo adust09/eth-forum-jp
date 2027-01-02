@@ -5,7 +5,7 @@ aliases:
   - one-sided liquidity add
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **片側流動性追加 (One-sided add)**

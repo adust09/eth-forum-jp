@@ -4,7 +4,7 @@ aliases:
   - エグゼキューターモジュール (Executor Module)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **エグゼキューターモジュール (Executor Module)**

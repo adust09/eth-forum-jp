@@ -5,7 +5,7 @@ aliases:
   - concentrated liquidity AMMs
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **集中流動性メカニズム**
