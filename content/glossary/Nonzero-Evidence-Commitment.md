@@ -4,7 +4,7 @@ aliases:
   - ゼロでない証拠コミットメント (Nonzero Evidence Commitment)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ゼロでない証拠コミットメント (Nonzero Evidence Commitment)**

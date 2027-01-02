@@ -4,7 +4,7 @@ aliases:
   - eth_createAccessList (アクセスリスト作成RPC)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **eth_createAccessList (アクセスリスト作成RPC)**

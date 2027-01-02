@@ -4,7 +4,7 @@ aliases:
   - ステーク型加重検証ゲート (Staked Weighted Verification Gate)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ステーク型加重検証ゲート (Staked Weighted Verification Gate)**

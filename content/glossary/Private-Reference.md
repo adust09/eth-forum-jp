@@ -4,7 +4,7 @@ aliases:
   - プライベート参照 (Private Reference)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **プライベート参照 (Private Reference)**

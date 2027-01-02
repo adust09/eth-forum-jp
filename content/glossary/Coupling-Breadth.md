@@ -4,7 +4,7 @@ aliases:
   - 結合の広さ (Coupling Breadth)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **結合の広さ (Coupling Breadth)**

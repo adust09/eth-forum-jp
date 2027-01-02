@@ -5,7 +5,7 @@ aliases:
   - HBKD
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ハッシュベース鍵導出 (HBKD)**

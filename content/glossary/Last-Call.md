@@ -4,7 +4,7 @@ aliases:
   - ラストコール (EIP/ERC)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ラストコール (EIP/ERC)**

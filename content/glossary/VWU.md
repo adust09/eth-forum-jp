@@ -5,7 +5,7 @@ aliases:
   - Vote Weight Unit
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **VWU (Vote Weight Unit)**

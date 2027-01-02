@@ -4,7 +4,7 @@ aliases:
   - ステートツリー (State Trie)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ステートツリー (State Trie)**
@@ -18,7 +18,7 @@ Ethereumの全アカウントの状態を効率的に保存・検証するため
 
 ## この用語を使っている記事
 
-(なし)
+- [[posts/ethresear-2027-01-01-pqz-with-mlwe-lazer-and-ligero-post-quantum-confidential-tokens-and-an-anonymity-pool-for-the-evm-with-measured-prover-and-verifier-cost-26591|MLWE、LaZer、LigeroによるPQZ：EVM向け耐量子プライベートトークンと匿名性プール、およびプルーバー・ベリファイアコストの測定]]（2027-01-01）
 
 ## 元の表記（英語）
 

@@ -5,7 +5,7 @@ aliases:
   - ECDSA
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ECDSA署名 (楕円曲線デジタル署名アルゴリズム署名)**

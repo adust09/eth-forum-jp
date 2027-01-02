@@ -4,7 +4,7 @@ aliases:
   - 逆操作ウィンドウ (counter-manipulation window)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **逆操作ウィンドウ (counter-manipulation window)**

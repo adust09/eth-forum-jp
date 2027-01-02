@@ -5,7 +5,7 @@ aliases:
   - CL-driven EL sync
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **CL主導型EL同期**

@@ -6,7 +6,7 @@ aliases:
   - ZK proof
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **ゼロ知識証明**
@@ -21,6 +21,7 @@ date: '2027-01-01'
 
 ## この用語を使っている記事
 
+- [[posts/ethresear-2027-01-01-pqz-with-mlwe-lazer-and-ligero-post-quantum-confidential-tokens-and-an-anonymity-pool-for-the-evm-with-measured-prover-and-verifier-cost-26591|MLWE、LaZer、LigeroによるPQZ：EVM向け耐量子プライベートトークンと匿名性プール、およびプルーバー・ベリファイアコストの測定]]（2027-01-01）
 - [[posts/ethresear-2026-12-29-policy-bound-mandates-for-autonomous-agents-commitment-backed-spend-caps-payee-bound-allowlists-and-epoch-kill-switches-26575|自律エージェント向けポリシーバウンド・マンデート：コミットメント担保型支出上限、受取人バウンドの許可リスト、およびエポックキルスイッチ]]（2026-12-29）
 - [[posts/ethresear-2026-12-28-intent-based-pq-smart-contracts-26571|インテントベースの耐量子スマートコントラクト]]（2026-12-28）
 - [[posts/ethresear-2026-12-23-if-the-principal-has-no-legal-personality-what-sets-an-agents-authority-26526|プリンシパルに法人格がない場合、エージェントの権限を決定するのは何か？]]（2026-12-23）

@@ -4,7 +4,7 @@ aliases:
   - 会計期間
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **会計期間**

@@ -4,7 +4,7 @@ aliases:
   - extra.erc8004 (支払い要求のメタデータフィールド)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **extra.erc8004 (支払い要求のメタデータフィールド)**

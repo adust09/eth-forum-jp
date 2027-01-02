@@ -4,7 +4,7 @@ aliases:
   - EIP-1967プロキシ
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **EIP-1967プロキシ**

@@ -4,7 +4,7 @@ aliases:
   - インテントベース (intent-based)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **インテントベース (intent-based)**

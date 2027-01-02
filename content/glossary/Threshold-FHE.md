@@ -4,7 +4,7 @@ aliases:
   - 閾値FHE (Threshold Fully Homomorphic Encryption)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **閾値FHE (Threshold Fully Homomorphic Encryption)**

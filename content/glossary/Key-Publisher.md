@@ -4,7 +4,7 @@ aliases:
   - 鍵発行者
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **鍵発行者**

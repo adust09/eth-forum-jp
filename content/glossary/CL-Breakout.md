@@ -5,7 +5,7 @@ aliases:
   - Consensus Layer Breakout
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **CLブレイクアウト（コンセンサス層ブレイクアウト）**

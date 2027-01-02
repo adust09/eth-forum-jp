@@ -5,7 +5,7 @@ aliases:
   - RAM
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **関係性アンカー型マネー**

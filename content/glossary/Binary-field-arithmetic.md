@@ -5,7 +5,7 @@ aliases:
   - GF(2^n) arithmetic
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **二元体演算 (Binary-field Arithmetic)**

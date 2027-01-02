@@ -4,7 +4,7 @@ aliases:
   - KoalaBear五次拡大体
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **KoalaBear五次拡大体**

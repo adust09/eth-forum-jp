@@ -5,7 +5,7 @@ aliases:
   - emissions
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **発行済み引き出しリクエスト**

@@ -5,7 +5,7 @@ aliases:
   - spend gate
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **転送適格性ゲート**

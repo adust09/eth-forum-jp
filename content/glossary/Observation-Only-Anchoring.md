@@ -5,7 +5,7 @@ aliases:
   - OOA
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **観測のみアンカリング (OOA)**

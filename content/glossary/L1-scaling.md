@@ -4,7 +4,7 @@ aliases:
   - L1スケーリング (L1 scaling)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **L1スケーリング (L1 scaling)**

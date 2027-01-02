@@ -4,7 +4,7 @@ aliases:
   - 再帰的減衰型EIP-712委任許可 (EIP-712 Delegation Grants)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **再帰的減衰型EIP-712委任許可 (EIP-712 Delegation Grants)**

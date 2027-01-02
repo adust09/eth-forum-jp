@@ -5,7 +5,7 @@ aliases:
   - AIFP
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **エージェント情報フローパラダイム (AIFP)**

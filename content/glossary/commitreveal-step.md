@@ -5,7 +5,7 @@ aliases:
   - commit-reveal scheme
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **コミット・リビール方式（コミット・リビールステップ）**

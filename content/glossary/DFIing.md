@@ -5,7 +5,7 @@ aliases:
   - Deferred for Inclusion
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **DFI中 (Deferred for Inclusion中)**

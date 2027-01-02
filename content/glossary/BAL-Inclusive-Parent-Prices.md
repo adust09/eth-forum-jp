@@ -6,7 +6,7 @@ aliases:
   - BAL-inclusive state price
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **BAL込みの親価格 (BAL-Inclusive Parent Prices)**

@@ -5,7 +5,7 @@ aliases:
   - Rank-1 Constraint System constraint
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **R1CS制約**

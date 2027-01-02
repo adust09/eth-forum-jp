@@ -3,7 +3,7 @@ title: 用語集
 tags:
   - glossary
   - index
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 Ethereum Research 翻訳で使用している専門用語の一覧です。各記事中に出てくる英語表記は、ここで定義された日本語表記とウィキリンクされます。
@@ -779,6 +779,7 @@ Ethereum Research 翻訳で使用している専門用語の一覧です。各�
 - [[glossary/Ethereum-Transparency-Layer|Ethereum Transparency Layer]] — イーサリアム透明性レイヤー (ETL)
 - [[glossary/Ethereum-validator|Ethereum validator]] — イーサリアムバリデータ
 - [[glossary/Ethereum-only-focused-wallet|Ethereum-only focused wallet]] — イーサリアム特化型ウォレット
+- [[glossary/Ethotype|Ethotype]] — Ethotype
 - [[glossary/Ethp2p|Ethp2p]] — Ethp2p (イーサリアムP2Pプロトコル)
 - [[glossary/ETNL-Semantic-Layer|ETNL Semantic Layer]] — ETNLセマンティックレイヤー (実行トレース正規化レイヤー)
 - [[glossary/etxseen-bitfield|etx_seen bitfield]] — etx_seenビットフィールド

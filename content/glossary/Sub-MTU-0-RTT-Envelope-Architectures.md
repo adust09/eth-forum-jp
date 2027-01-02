@@ -4,7 +4,7 @@ aliases:
   - サブMTU 0-RTTエンベロープアーキテクチャ
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **サブMTU 0-RTTエンベロープアーキテクチャ**

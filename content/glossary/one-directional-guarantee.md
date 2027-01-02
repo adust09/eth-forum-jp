@@ -4,7 +4,7 @@ aliases:
   - 一方向保証
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **一方向保証**

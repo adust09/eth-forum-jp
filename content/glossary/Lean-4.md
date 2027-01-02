@@ -4,7 +4,7 @@ aliases:
   - Lean 4
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **Lean 4**

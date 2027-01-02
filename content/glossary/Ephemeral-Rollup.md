@@ -4,7 +4,7 @@ aliases:
   - エフェメラルロールアップ (Ephemeral Rollup)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **エフェメラルロールアップ (Ephemeral Rollup)**

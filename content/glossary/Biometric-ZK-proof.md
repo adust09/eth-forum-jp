@@ -4,7 +4,7 @@ aliases:
   - 生体認証ZK証明
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **生体認証ZK証明**

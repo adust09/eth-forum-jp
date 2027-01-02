@@ -4,7 +4,7 @@ aliases:
   - 単一命令Groth16証明
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **単一命令Groth16証明**

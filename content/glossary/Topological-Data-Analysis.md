@@ -5,7 +5,7 @@ aliases:
   - TDA
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **位相的データ解析 (TDA)**

@@ -4,7 +4,7 @@ aliases:
   - STARK-LDE NTT (STARK低次拡張数論変換)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **STARK-LDE NTT (STARK低次拡張数論変換)**

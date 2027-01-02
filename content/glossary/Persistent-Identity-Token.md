@@ -5,7 +5,7 @@ aliases:
   - PIP
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **永続的アイデンティティトークン (PIP)**

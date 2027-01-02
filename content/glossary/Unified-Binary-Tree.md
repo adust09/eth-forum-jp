@@ -5,7 +5,7 @@ aliases:
   - UBT
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **統合バイナリツリー**

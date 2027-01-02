@@ -4,7 +4,7 @@ aliases:
   - 二次元ガス
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **二次元ガス**

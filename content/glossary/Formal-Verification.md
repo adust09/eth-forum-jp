@@ -4,7 +4,7 @@ aliases:
   - 形式検証
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **形式検証**

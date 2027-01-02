@@ -5,7 +5,7 @@ aliases:
   - EIP-7805
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **FOCIL (強制オンチェーンインクルージョンリスト)**

@@ -4,7 +4,7 @@ aliases:
   - 再実行
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **再実行**

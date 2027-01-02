@@ -5,7 +5,7 @@ aliases:
   - δ threshold exclusion
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **閾値除外**

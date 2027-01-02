@@ -4,7 +4,7 @@ aliases:
   - REVM (Rust Ethereum Virtual Machine)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **REVM (Rust Ethereum Virtual Machine)**

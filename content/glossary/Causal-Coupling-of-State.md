@@ -5,7 +5,7 @@ aliases:
   - causal coupling
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **状態の因果的結合**

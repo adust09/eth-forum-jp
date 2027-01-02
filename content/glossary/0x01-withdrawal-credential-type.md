@@ -5,7 +5,7 @@ aliases:
   - Execution Layer withdrawal credential type
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **0x01出金資格タイプ**

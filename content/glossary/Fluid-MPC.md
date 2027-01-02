@@ -4,7 +4,7 @@ aliases:
   - Fluid MPC (流動的マルチパーティ計算)
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **Fluid MPC (流動的マルチパーティ計算)**

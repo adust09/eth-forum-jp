@@ -5,7 +5,7 @@ aliases:
   - PoE
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **プラットフォーム所有権保証 (PoE)**

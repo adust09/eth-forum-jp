@@ -5,7 +5,7 @@ aliases:
   - mandate
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **自律エージェントのマンデート（資金使用権限委任）**

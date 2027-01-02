@@ -4,7 +4,7 @@ aliases:
   - EIPの単位化
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **EIPの単位化**

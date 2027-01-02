@@ -4,7 +4,7 @@ aliases:
   - 委員会署名
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **委員会署名**

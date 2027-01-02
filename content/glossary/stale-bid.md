@@ -5,7 +5,7 @@ aliases:
   - outdated bid
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **古い入札（ステール・ビット）**

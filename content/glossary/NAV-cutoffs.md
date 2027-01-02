@@ -5,7 +5,7 @@ aliases:
   - Net Asset Value cutoffs
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **NAVカットオフ**

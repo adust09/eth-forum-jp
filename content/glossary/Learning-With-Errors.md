@@ -5,7 +5,7 @@ aliases:
   - LWE
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **学習誤差問題 (LWE)**

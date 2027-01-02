@@ -5,7 +5,7 @@ aliases:
   - common-value auctions
 tags:
   - glossary
-date: '2027-01-01'
+date: '2027-01-02'
 ---
 
 **共通価値オークションモデル**
